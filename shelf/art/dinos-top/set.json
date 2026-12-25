@@ -1,0 +1,1220 @@
+{
+ "set": "dinos-top",
+ "title": "Dinosaurs from above",
+ "about": "Dinosaurs large and small, eggs, bones and people of the Stone Age",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "top",
+ "density": 4,
+ "items": [
+  {
+   "id": "t-rex",
+   "kind": "thing",
+   "name": "Tyrannosaurus",
+   "description": "A huge green dinosaur with sharp teeth and tiny arms. It is a very large picture: one or two are enough for a game",
+   "words": "dinosaur dino t rex trex monster big boss roar enemy",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "t-rex.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "t-rex-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "t-rex-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "t-rex-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "t-rex-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 70
+     }
+    }
+   ],
+   "anchor": [
+    54,
+    85
+   ],
+   "body": [
+    38.5,
+    73.25,
+    31,
+    21.5
+   ]
+  },
+  {
+   "id": "raptor",
+   "kind": "thing",
+   "name": "Raptor",
+   "description": "A quick orange dinosaur with stripes and claws",
+   "words": "dinosaur dino velociraptor fast enemy hunt",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "raptor.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "raptor-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "raptor-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "raptor-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "raptor-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 110
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    44
+   ],
+   "body": [
+    26.25,
+    39.5,
+    11.75,
+    8
+   ]
+  },
+  {
+   "id": "baby-dino",
+   "kind": "thing",
+   "name": "Baby dinosaur",
+   "description": "A small green dinosaur with big eyes",
+   "words": "dinosaur dino baby pet cute hero small",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "facings": {
+      "sheet": "baby-dino.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "baby-dino-walk.png",
+      "columns": 8,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "baby-dino-attack.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "facings": {
+      "sheet": "baby-dino-hurt.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "baby-dino-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    17,
+    27
+   ],
+   "body": [
+    11.25,
+    22.5,
+    11.75,
+    8
+   ]
+  },
+  {
+   "id": "triceratops",
+   "kind": "thing",
+   "name": "Triceratops",
+   "description": "A blue dinosaur with three horns and a frill",
+   "words": "dinosaur dino three horns plants",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "triceratops.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "facings": {
+      "sheet": "triceratops-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "triceratops-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "triceratops-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "triceratops-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    39,
+    51
+   ],
+   "body": [
+    23.5,
+    39.25,
+    31,
+    21.5
+   ]
+  },
+  {
+   "id": "stegosaurus",
+   "kind": "thing",
+   "name": "Stegosaurus",
+   "description": "A green dinosaur with red plates on its back",
+   "words": "dinosaur dino plates spikes plants",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "stegosaurus.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "stegosaurus-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "stegosaurus-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "stegosaurus-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "stegosaurus-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 46,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    45,
+    46
+   ],
+   "body": [
+    29.5,
+    34.25,
+    31,
+    21.5
+   ]
+  },
+  {
+   "id": "long-neck",
+   "kind": "thing",
+   "name": "Long-neck dinosaur",
+   "description": "A very tall violet dinosaur that eats leaves",
+   "words": "dino brontosaurus brachiosaurus diplodocus huge friendly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "long-neck.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "long-neck-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "long-neck-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "long-neck-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 44,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    46,
+    75
+   ],
+   "body": [
+    30.25,
+    63,
+    31.5,
+    21.75
+   ]
+  },
+  {
+   "id": "pterodactyl",
+   "kind": "thing",
+   "name": "Pterodactyl",
+   "description": "A flying dinosaur with a long beak",
+   "words": "dinosaur dino fly wings bird enemy sky",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "pterodactyl.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "pterodactyl-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pterodactyl-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    37,
+    53
+   ],
+   "body": [
+    25.25,
+    44.25,
+    23.5,
+    16
+   ]
+  },
+  {
+   "id": "cave-man",
+   "kind": "thing",
+   "name": "Caveman",
+   "description": "A strong man in a fur with a club",
+   "words": "stone age caveman person people man club fur",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "cave-man.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "cave-man-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "cave-man-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "cave-man-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cave-man-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    30,
+    52
+   ],
+   "body": [
+    18.75,
+    43.5,
+    22.25,
+    15.5
+   ]
+  },
+  {
+   "id": "cave-girl",
+   "kind": "thing",
+   "name": "Cave girl",
+   "description": "A girl in a grey fur with a spear",
+   "words": "stone age caveman person people girl child spear fur hunter",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "cave-girl.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "cave-girl-walk.png",
+      "columns": 6,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "cave-girl-attack.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "cave-girl-hurt.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cave-girl-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    39,
+    58
+   ],
+   "body": [
+    31.25,
+    52.25,
+    15.5,
+    10.75
+   ]
+  },
+  {
+   "id": "dino-egg",
+   "kind": "thing",
+   "name": "Dinosaur egg",
+   "description": "A green egg with spots",
+   "words": "dino egg hatch collect baby",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "dino-egg.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    18
+   ],
+   "body": [
+    2.75,
+    2.25,
+    16.5,
+    19
+   ]
+  },
+  {
+   "id": "big-bone",
+   "kind": "thing",
+   "name": "Big bone",
+   "description": "A large white bone",
+   "words": "bone dinosaur fossil dog skeleton",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "big-bone.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    19
+   ],
+   "body": [
+    2.25,
+    2.75,
+    23.5,
+    19.75
+   ]
+  },
+  {
+   "id": "ammonite",
+   "kind": "thing",
+   "name": "Fossil",
+   "description": "A curled shell turned to stone",
+   "words": "fossil ammonite shell stone old museum",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ammonite.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    18
+   ],
+   "body": [
+    2.75,
+    2.25,
+    18.75,
+    18.5
+   ]
+  },
+  {
+   "id": "stone-axe",
+   "kind": "thing",
+   "name": "Stone axe",
+   "description": "An axe of stone and wood",
+   "words": "axe tool weapon stone age caveman",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-axe.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    23
+   ],
+   "body": [
+    2,
+    2.75,
+    21.75,
+    22.5
+   ]
+  },
+  {
+   "id": "nest",
+   "kind": "thing",
+   "name": "Nest with eggs",
+   "description": "A round nest with three large eggs",
+   "words": "nest eggs dinosaur dino baby",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "nest.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    24
+   ],
+   "body": [
+    2.5,
+    8.25,
+    40.75,
+    31.25
+   ]
+  },
+  {
+   "id": "dino-skull",
+   "kind": "thing",
+   "name": "Dinosaur skull",
+   "description": "The huge skull of a dinosaur",
+   "words": "skull dinosaur bones fossil t rex skeleton museum",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "dino-skull.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    29,
+    28
+   ],
+   "body": [
+    9.5,
+    21,
+    45,
+    13
+   ]
+  },
+  {
+   "id": "rib-cage",
+   "kind": "thing",
+   "name": "Dinosaur ribs",
+   "description": "Great ribs that stick out of the ground",
+   "words": "bones ribs skeleton fossil dinosaur desert",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rib-cage.png"
+     ]
+    }
+   ],
+   "anchor": [
+    44,
+    42
+   ],
+   "body": "none"
+  },
+  {
+   "id": "stone-house",
+   "kind": "thing",
+   "name": "Stone Age hut",
+   "description": "A round hut of stone and hide with bones",
+   "words": "house home cave stone age caveman tent",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-house.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    49,
+    62
+   ],
+   "body": [
+    4,
+    27.5,
+    90,
+    71.5
+   ]
+  },
+  {
+   "id": "stone-wheel",
+   "kind": "thing",
+   "name": "Stone wheel",
+   "description": "A wheel cut out of stone",
+   "words": "wheel roll stone age caveman round",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-wheel.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    25
+   ],
+   "body": "round"
+  },
+  {
+   "id": "stone-table",
+   "kind": "thing",
+   "name": "Stone table",
+   "description": "A flat stone on two others",
+   "words": "table stone age caveman furniture rock",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-table.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    30,
+    27
+   ],
+   "body": [
+    9.5,
+    19.5,
+    41,
+    15
+   ]
+  },
+  {
+   "id": "tar-pit",
+   "kind": "thing",
+   "name": "Tar pit",
+   "description": "A black, sticky pool with bubbles",
+   "words": "tar swamp sticky danger pool trap mud",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "tar-pit.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    39,
+    21
+   ],
+   "body": [
+    8,
+    5.25,
+    62,
+    31.25
+   ]
+  },
+  {
+   "id": "meteor",
+   "kind": "thing",
+   "name": "Meteor",
+   "description": "A burning rock that falls from the sky",
+   "words": "meteor comet fire rock space falling danger asteroid",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "meteor.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    19,
+    53
+   ],
+   "body": [
+    9.5,
+    45.5,
+    21.25,
+    10
+   ]
+  }
+ ]
+}

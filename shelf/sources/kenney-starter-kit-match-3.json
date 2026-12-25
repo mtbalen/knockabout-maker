@@ -1,0 +1,21 @@
+{
+  "id": "kenney-starter-kit-match-3",
+  "title": "Kenney Starter Kit Match 3",
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-Match-3",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "Assets included in this package (2D sprites, 3D models and sound effects) are [CC0 licensed](https://creativecommons.org/publicdomain/zero/1.0/)",
+    "pageCapture": "",
+    "archiveLicence": "README.md",
+    "archiveSha256": "fcc9758a7487733f7c0d756b73a51618f1ac79628f12d1f2d38fe4249ba8b0b7",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

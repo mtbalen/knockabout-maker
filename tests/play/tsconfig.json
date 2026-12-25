@@ -1,0 +1,25 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "jsx": "react-jsx",
+    "outDir": "dist/types",
+    "rootDir": "../..",
+    "tsBuildInfoFile": "dist/page.tsbuildinfo"
+  },
+  "include": [
+    "*.ts",
+    "page/*.ts",
+    "page/*.tsx",
+    "../../packages/editor/src/css.d.ts",
+    "../../packages/model/fixtures/*.json",
+    "../../packages/model/src/testing.ts"
+  ],
+  "references": [
+    { "path": "../../packages/model" },
+    { "path": "../../packages/editor" },
+    { "path": "../../packages/player/build" },
+    { "path": ".." }
+  ]
+}

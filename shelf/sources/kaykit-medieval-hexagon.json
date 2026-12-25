@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-medieval-hexagon",
+  "title": "KayKit Medieval Hexagon Pack",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Medieval-Hexagon-Pack-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_medieval_hexagon_pack/LICENSE.txt",
+    "archiveSha256": "4c7975c98465a6adc2f4b2ca26fd94cc5158dcbff2fe122ed3da1108e9ed79be",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

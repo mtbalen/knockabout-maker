@@ -1,0 +1,192 @@
+{
+  "id": "flinger-ready",
+  "thing": "Flinger",
+  "look": {
+    "name": "ready",
+    "madeFor": "isometric",
+    "fps": 5,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 22,
+      "y": 34
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 12
+    },
+    "solidHeight": 28,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 176,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 352,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 528,
+            "y": 0,
+            "w": 176,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 176,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 352,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 528,
+            "y": 176,
+            "w": 176,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 352,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 176,
+            "y": 352,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 352,
+            "y": 352,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 528,
+            "y": 352,
+            "w": 176,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 528,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 176,
+            "y": 528,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 352,
+            "y": 528,
+            "w": 176,
+            "h": 176
+          },
+          {
+            "x": 528,
+            "y": 528,
+            "w": 176,
+            "h": 176
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "flinger-ready.webp",
+    "bytes": 74000,
+    "sha256": "69ab7fa53ca862d6a01b86965c98797dd837abfa45c6364c91ba62e6d12a388b",
+    "width": 704,
+    "height": 704,
+    "drawnAs": {
+      "file": "flinger-ready.png",
+      "sha256": "376e0b1e66082d1bb4fc1a383833c7794d6360245a55d7ebad36166d79300911"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Flinger",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/machines.mjs",
+        "sha256": "e7835b552853c3797a91e1664fff05a6365365fe60d4d39e8f68faa3182395e7"
+      },
+      {
+        "file": "tools/render/models/yard.mjs",
+        "sha256": "080f0d29f679004e888c4eaf0ba31b95e7bb46fa8fab67a32b4e9258b72c0375"
+      },
+      {
+        "file": "tools/render/models/names.mjs",
+        "sha256": "eb94b3653d1d1f5e9af255144e1c55d004b71cd42fde539ddd6f5afe8fa83b98"
+      },
+      {
+        "file": "tools/render/models/letterforms.mjs",
+        "sha256": "95c2e1dd250a7e182627ba433c8dc281d2a779c476f4adf44d141a371e7bd3fa"
+      },
+      {
+        "file": "tools/render/models/title.mjs",
+        "sha256": "9a0eeadca9d79f244dacd7cac43008a75f0ff8aad46eddcf1edfb8ed4eea0565"
+      },
+      {
+        "file": "tools/render/models/shooter-ui.mjs",
+        "sha256": "f94e139689fd71b9d8b7b79db8072ba2ff165f5aa8fbb00e47ba1890fb21108e"
+      },
+      {
+        "file": "tools/render/models/finish.mjs",
+        "sha256": "9dc424431f1628c01722106fff5e8c7118dad7c3af7a53d40c97ec2cd0f5d013"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "files": {
+    "includes": [
+      "**",
+      "!docs",
+      "!assets-src",
+      "!packages/model/fixtures",
+      "!packages/soundmaker/demo/sound-maker.html",
+      "!**/dist",
+      "!shelf/built",
+      "!shelf/art",
+      "!package-lock.json"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 110 },
+  "javascript": {
+    "formatter": { "quoteStyle": "single", "semicolons": "asNeeded", "trailingCommas": "all" }
+  },
+  "linter": {
+    "rules": {
+      "preset": "recommended",
+      "security": { "noGlobalEval": "error" },
+      "style": { "noNonNullAssertion": "off", "useImportType": "error" },
+      "complexity": { "noImplicitCoercions": "off" },
+      "suspicious": { "noExplicitAny": "error" },
+      "nursery": { "noFloatingPromises": "error" }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["packages/model/src/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  { "group": ["@knockabout/*", "**/runtime/**"], "message": "model imports nothing of ours." }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/runtime/src/view/**", "!**/*.test.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["**/sim/**", "**/presenter/**", "../*"],
+                    "message": "view imports neither sim nor presenter."
+                  },
+                  {
+                    "group": ["pixi.js", "pixi.js/*", "@pixi/*"],
+                    "message": "Only presenter/render may import PixiJS."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["packages/runtime/src/sim/**", "!**/*.test.ts"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  { "group": ["**/presenter/**"], "message": "sim may not import presenter." },
+                  {
+                    "group": ["pixi.js", "pixi.js/*", "@pixi/*"],
+                    "message": "Only presenter/render may import PixiJS."
+                  }
+                ]
+              }
+            }
+          },
+          "correctness": { "noUndeclaredVariables": "error" }
+        }
+      }
+    },
+    {
+      "includes": [
+        "packages/runtime/src/*.ts",
+        "packages/runtime/src/presenter/input/**",
+        "packages/runtime/src/presenter/audio/**"
+      ],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["pixi.js", "pixi.js/*", "@pixi/*"],
+                    "message": "Only presenter/render may import PixiJS."
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

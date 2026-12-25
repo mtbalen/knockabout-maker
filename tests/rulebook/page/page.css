@@ -1,0 +1,43 @@
+/* The page is only a stand-in for the bench: a plain Stage on the left, and the Rulebook at its usual width. */
+.bench {
+  display: grid;
+  grid-template: 44px minmax(0, 1fr) / minmax(0, 1fr) 484px;
+  height: 100vh;
+}
+.top {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  background: var(--panel);
+  border-bottom: 3px solid var(--court-1);
+}
+.stage {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: start;
+  gap: 16px;
+  padding: 20px;
+}
+.stage.asking {
+  outline: 8px solid var(--live);
+  outline-offset: -8px;
+}
+.stage button {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 10px;
+}
+.stage p {
+  flex: 1 0 100%;
+  min-height: 1.4em;
+}
+.told {
+  color: var(--bad);
+}
+.side {
+  min-height: 0;
+  border-left: 3px solid var(--court-3);
+}

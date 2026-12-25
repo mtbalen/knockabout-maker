@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 368
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "moon-thirsty.png",
+    "sha256": "12da835e476b45e230da559660c03c531e0296ddaee00102119213a2d60fa227",
+    "width": 224,
+    "height": 368
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

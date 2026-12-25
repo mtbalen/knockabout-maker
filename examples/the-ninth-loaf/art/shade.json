@@ -1,0 +1,38 @@
+{
+  "id": "shade",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 1,
+    "anchor": {
+      "x": 200,
+      "y": 17
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 400,
+            "h": 34
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "shade.png",
+    "sha256": "6e131838d2d29cd6177c9143868ee26f501bdbb16f44e3a193f682522d452bbd",
+    "width": 400,
+    "height": 34
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

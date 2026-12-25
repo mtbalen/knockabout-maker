@@ -1,0 +1,159 @@
+{
+  "pack": {
+    "id": "knockabout-made-sounds",
+    "title": "Knockabout made sounds",
+    "author": {
+      "name": "Knockabout contributors",
+      "url": ""
+    },
+    "sourceUrl": "",
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": {
+      "quote": "Made for Knockabout from recipes.json by packages/soundmaker. No recording or outside preset was used. Released under CC0 1.0.",
+      "checkedOn": "2026-12-24"
+    },
+    "authorship": "original",
+    "ai": "disclosed",
+    "aiNote": "The recipes and the synthesiser code were written by an AI coding agent. The sounds are plain synthesis, not the output of an audio model.",
+    "status": "active",
+    "statusNote": "The project owner listened and approved these on 24 December 2026, except rain takes 2 and 3, which were not played. Use rain take 1."
+  },
+  "items": [
+    {
+      "id": "clunk-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Clunk 1",
+      "description": "A gear drops onto its peg",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/clunk-1.wav",
+          "sha256": "360229eb6266fd63e3012230fd4d2ff7555391992a1f52e1424a1f0799aa3715",
+          "bytes": 20410
+        }
+      ],
+      "audio": {
+        "seconds": 0.23090702947845804,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19.5,
+        "centreHertz": 475,
+        "centreFirstThird": 482,
+        "centreLastThird": 221
+      }
+    },
+    {
+      "id": "scrape-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Scrape 1",
+      "description": "A gear that does not fit slides off",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/scrape-1.wav",
+          "sha256": "425de46eb211469df3500a42c9ecc8f2fba2067455ab02af1d8fec2ae58ea3a9",
+          "bytes": 39078
+        }
+      ],
+      "audio": {
+        "seconds": 0.442562358276644,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 2740,
+        "centreFirstThird": 2712,
+        "centreLastThird": 2845
+      }
+    },
+    {
+      "id": "gate-grind-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the sluice gate) 1",
+      "description": "Wooden gears turn and a stone gate rises",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/gate-grind-1.wav",
+          "sha256": "22d41022a8463de9cda00e5af4c2d0743f372c65f17bb55d57ae661fa272143c",
+          "bytes": 108278
+        }
+      ],
+      "audio": {
+        "seconds": 1.227142857142857,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 350,
+        "centreFirstThird": 326,
+        "centreLastThird": 456
+      }
+    },
+    {
+      "id": "bun-munch-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (a bun) 1",
+      "description": "A crusty bite, then two softer chews",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/bun-munch-1.wav",
+          "sha256": "c9ccdc50ff8e916f6614bd7396cfb3995896239fe49207ec062d013f94661f76",
+          "bytes": 50710
+        }
+      ],
+      "audio": {
+        "seconds": 0.5744444444444444,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -20.6,
+        "centreHertz": 1081,
+        "centreFirstThird": 1513,
+        "centreLastThird": 571
+      }
+    },
+    {
+      "id": "drip-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Drip 1",
+      "description": "One drop into water",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/drip-1.wav",
+          "sha256": "396602ca5b5f4dd168ad32d0c0912c947e473df0f48b0519d806f434ece57be1",
+          "bytes": 11526
+        }
+      ],
+      "audio": {
+        "seconds": 0.1301814058956916,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.4,
+        "centreHertz": 1049,
+        "centreFirstThird": 977,
+        "centreLastThird": 1331
+      }
+    }
+  ]
+}

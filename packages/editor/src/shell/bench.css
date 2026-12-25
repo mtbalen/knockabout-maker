@@ -1,0 +1,339 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: grouped by part, and no two of these meet */
+.bench-page {
+  /* A third of a small window, for as many lines as the Stage can spare. */
+  --details: 230px;
+  --beside: calc(8px + clamp(480px, 37.5vw, 700px));
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.bench-page .messages {
+  position: relative;
+  flex: none;
+}
+.bench-page:has(> .panes-stage, > .panes-rulebook) .floating {
+  right: 10px;
+}
+.bench-page:has(> .docked) .floating {
+  left: 250px;
+}
+.bench-page .messages > .strip {
+  border-bottom: var(--stroke) solid var(--hair);
+}
+/* A word about what was just done goes with the next edit. It must not push the Stage away under the pointer, nor cover
+   a button: it lies on the top of the Stage. */
+.messages > .floating:empty {
+  display: none;
+}
+.messages > .floating {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 54px);
+  left: 82px;
+  right: calc(var(--beside) + 10px);
+  width: fit-content;
+  max-width: 720px;
+  margin-inline: auto;
+  border: var(--stroke) solid var(--line);
+  box-shadow: 0 6px 24px var(--shade);
+}
+.crumbs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  margin: 0 4px 0 6px;
+  font-weight: 600;
+}
+.crumbs .button {
+  min-width: 0;
+  padding: 0 6px;
+}
+.crumbs .cut {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.crumbs .icon {
+  width: 14px;
+  height: 14px;
+}
+.top-bar .play svg {
+  width: 20px;
+  height: 20px;
+}
+.top-bar .square {
+  width: 32px;
+}
+.bench {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template: minmax(0, 1fr) / 72px minmax(0, 1fr) 8px clamp(480px, 37.5vw, 700px);
+}
+.bench.docked {
+  grid-template-columns: 240px minmax(0, 1fr) 8px clamp(480px, 37.5vw, 700px);
+}
+.bench > * {
+  min-width: 0;
+  min-height: 0;
+}
+.middle {
+  display: grid;
+  grid-template: minmax(0, 1fr) var(--details) / minmax(0, 1fr);
+}
+.bench.folded .middle {
+  grid-template-rows: minmax(0, 1fr) 40px;
+}
+.divider {
+  background: var(--floor);
+  border-left: 3px solid var(--court-3);
+  border-right: var(--stroke) solid var(--hair);
+  cursor: col-resize;
+  touch-action: none;
+}
+.bench.panes-stage {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+.bench.panes-stage.docked {
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+.bench.panes-rulebook {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+.bench.panes-rulebook.docked {
+  grid-template-columns: 240px minmax(0, 1fr);
+}
+.panes-stage > .divider,
+.panes-stage > [data-pane="rulebook"],
+.panes-rulebook > .divider,
+.panes-rulebook > .middle {
+  display: none;
+}
+
+/* ---- Sheets */
+.scenes {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 0;
+  list-style: none;
+}
+.scenes li {
+  display: flex;
+  gap: 14px;
+  border: var(--stroke) solid var(--line);
+}
+.scenes li.current {
+  box-shadow: inset 5px 0 var(--when);
+}
+.scenes .picture {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 176px;
+  aspect-ratio: 16 / 9;
+}
+.scenes .picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.scenes .sketch {
+  background: var(--panel);
+}
+.scenes .stack {
+  flex: 1;
+  padding: 10px 12px 10px 0;
+}
+.sketch {
+  width: 120px;
+  height: 72px;
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 2;
+}
+.kinds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+.kinds .button {
+  flex-direction: column;
+  height: auto;
+  padding: 10px 18px;
+  font: 700 1.05rem / 1.2 var(--font-head);
+}
+.before-after {
+  display: flex;
+  gap: 24px;
+}
+.before-after figure {
+  margin: 0;
+  text-align: center;
+}
+.before-after .sketch {
+  border: var(--stroke) solid var(--hair);
+}
+.dialog ul {
+  padding-left: 20px;
+}
+.project {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr));
+  gap: 26px 32px;
+}
+.project > section {
+  align-content: start;
+}
+.controls th {
+  padding: 2px 12px 2px 0;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+}
+.controls td {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px 0;
+}
+.finder {
+  display: grid;
+  gap: 8px;
+}
+.finder .list {
+  height: 330px;
+  overflow: auto;
+  border: var(--stroke) solid var(--hair);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .button[data-hovered] .moving.hop,
+  .button[data-focus-visible] .moving.hop {
+    animation: hop 700ms ease-in-out infinite alternate;
+  }
+  .button[data-hovered] .moving.walk,
+  .button[data-focus-visible] .moving.walk {
+    animation: walk 900ms ease-in-out infinite alternate;
+  }
+}
+@keyframes hop {
+  to {
+    transform: translateY(-14px);
+  }
+}
+@keyframes walk {
+  to {
+    transform: translate(22px, 12px);
+  }
+}
+
+/* ---- Narrow windows: one pane at a time. Very narrow, or zoomed to 400%: one column that scrolls. */
+@media (max-width: 1023px) {
+  .top-bar .find span,
+  .top-bar .find kbd,
+  .top-bar > .logo {
+    display: none;
+  }
+}
+@media (max-width: 760px) {
+  .bench-page {
+    height: auto;
+    min-height: 100%;
+  }
+  .top-bar {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 6px 10px;
+  }
+  .bench,
+  .bench.docked,
+  .bench.panes-stage,
+  .bench.panes-both,
+  .bench.panes-both.docked,
+  .bench.panes-rulebook {
+    display: block;
+  }
+  .middle {
+    display: block;
+  }
+  .bench .stage {
+    height: 420px;
+  }
+  .bench .pane-head {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 44px;
+    padding: 6px 10px;
+  }
+  .bench .details .body,
+  .bench .placement .table {
+    overflow: auto visible;
+  }
+  .bench .columns {
+    flex-direction: column;
+  }
+  .bench .things ul {
+    display: flex;
+    overflow: auto hidden;
+  }
+  .bench .things li {
+    flex: none;
+    width: 70px;
+  }
+}
+/* Whole pixels only: a fraction would blur the Stage above it. */
+@media (max-height: 679px) {
+  .bench-page {
+    --details: 204px;
+  }
+}
+@media (min-height: 800px) {
+  .bench-page {
+    --details: 256px;
+  }
+}
+@media (min-height: 900px) {
+  .bench-page {
+    --details: 280px;
+  }
+}
+/* ---- "Kept in this browser as you work." */
+.kept-note {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: none;
+  color: var(--quiet);
+  font-size: 12.5px;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.kept-note p {
+  margin: 0;
+}
+.kept-note .button.link {
+  min-height: 0;
+  height: auto;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+.top-bar:has(.kept-note) .find :is(span, kbd) {
+  display: none;
+}
+/* No room in the bar: a small card right under the button of the file. */
+@media (max-width: 1239px) {
+  .kept-note {
+    position: absolute;
+    top: 100%;
+    right: 10px;
+    margin-top: 6px;
+    padding: 6px 4px 6px 10px;
+    background: var(--panel);
+    border: var(--stroke) solid var(--line);
+  }
+}

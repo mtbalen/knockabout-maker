@@ -1,0 +1,120 @@
+{
+  "id": "loose-bolt",
+  "thing": "Loose Bolt",
+  "look": {
+    "name": "glinting",
+    "madeFor": "isometric",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 15,
+      "y": 14
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 9
+    },
+    "solidHeight": 6,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          },
+          {
+            "x": 96,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          },
+          {
+            "x": 192,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          },
+          {
+            "x": 288,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          },
+          {
+            "x": 384,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          },
+          {
+            "x": 480,
+            "y": 0,
+            "w": 96,
+            "h": 56
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "loose-bolt.webp",
+    "bytes": 4218,
+    "sha256": "c5dde15705e02286eb490c149e0c4646708485a23a65122c2b8927165c6ea7d8",
+    "width": 576,
+    "height": 56,
+    "drawnAs": {
+      "file": "loose-bolt.png",
+      "sha256": "2f0c238397746ab518382d1db639fca4afc6e4ac6ac27f9fdd5cc7ce0f03e0a4"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Loose Bolt",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/machines.mjs",
+        "sha256": "e7835b552853c3797a91e1664fff05a6365365fe60d4d39e8f68faa3182395e7"
+      },
+      {
+        "file": "tools/render/models/yard.mjs",
+        "sha256": "080f0d29f679004e888c4eaf0ba31b95e7bb46fa8fab67a32b4e9258b72c0375"
+      },
+      {
+        "file": "tools/render/models/names.mjs",
+        "sha256": "eb94b3653d1d1f5e9af255144e1c55d004b71cd42fde539ddd6f5afe8fa83b98"
+      },
+      {
+        "file": "tools/render/models/letterforms.mjs",
+        "sha256": "95c2e1dd250a7e182627ba433c8dc281d2a779c476f4adf44d141a371e7bd3fa"
+      },
+      {
+        "file": "tools/render/models/title.mjs",
+        "sha256": "9a0eeadca9d79f244dacd7cac43008a75f0ff8aad46eddcf1edfb8ed4eea0565"
+      },
+      {
+        "file": "tools/render/models/shooter-ui.mjs",
+        "sha256": "f94e139689fd71b9d8b7b79db8072ba2ff165f5aa8fbb00e47ba1890fb21108e"
+      },
+      {
+        "file": "tools/render/models/finish.mjs",
+        "sha256": "9dc424431f1628c01722106fff5e8c7118dad7c3af7a53d40c97ec2cd0f5d013"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 122,
+    "outline": "outer"
+  }
+}

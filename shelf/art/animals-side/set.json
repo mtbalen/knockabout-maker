@@ -1,0 +1,3545 @@
+{
+ "set": "animals-side",
+ "title": "Animals side-on",
+ "about": "Pets, farm animals, wild animals, birds, insects and whoever lives in the sea",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "cat",
+   "kind": "thing",
+   "name": "Cat",
+   "description": "A grey striped cat",
+   "words": "animal pet kitten meow",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "cat.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "cat-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "cat-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cat-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    35.5
+   ],
+   "body": [
+    14.75,
+    20.25,
+    14.5,
+    15.25
+   ]
+  },
+  {
+   "id": "dog",
+   "kind": "thing",
+   "name": "Dog",
+   "description": "A friendly brown dog",
+   "words": "animal pet puppy woof",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "dog.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "dog-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "dog-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dog-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 90
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    32.5
+   ],
+   "body": [
+    10.25,
+    14.75,
+    15.5,
+    17.75
+   ]
+  },
+  {
+   "id": "fish",
+   "kind": "thing",
+   "name": "Fish",
+   "description": "A green fish with violet spots and fins",
+   "words": "animal sea swim water goldfish pet",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "fish.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "fish-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "fish-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fish-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    26.25
+   ],
+   "body": [
+    16,
+    7.5,
+    20,
+    18.75
+   ]
+  },
+  {
+   "id": "gull",
+   "kind": "thing",
+   "name": "Gull",
+   "description": "A white sea bird with grey wings",
+   "words": "animal bird seagull sea fly beach",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "gull.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "gull-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gull-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    34.5
+   ],
+   "body": [
+    10,
+    4.5,
+    18,
+    30
+   ]
+  },
+  {
+   "id": "crab",
+   "kind": "thing",
+   "name": "Crab",
+   "description": "A red crab that lifts its claws",
+   "words": "animal sea beach claws pinch enemy",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "crab.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "crab-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "crab-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "crab-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "crab-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 30
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    33.75
+   ],
+   "body": [
+    10,
+    15.75,
+    24,
+    18
+   ]
+  },
+  {
+   "id": "lobster",
+   "kind": "thing",
+   "name": "Lobster",
+   "description": "An orange lobster with big claws and long feelers",
+   "words": "animal sea ocean claws pinch enemy shellfish crayfish",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "lobster.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "lobster-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "lobster-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "lobster-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "lobster-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 26
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    35.25
+   ],
+   "body": [
+    13,
+    19.25,
+    34,
+    16
+   ]
+  },
+  {
+   "id": "cow",
+   "kind": "thing",
+   "name": "Cow",
+   "description": "A black and white cow",
+   "words": "animal farm milk moo",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "cow.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "frames": {
+      "strip": "cow-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "cow-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cow-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    44
+   ],
+   "body": [
+    14.5,
+    9,
+    35,
+    35
+   ]
+  },
+  {
+   "id": "horse",
+   "kind": "thing",
+   "name": "Horse",
+   "description": "A brown horse with a dark mane",
+   "words": "animal farm pony ride",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "horse.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "horse-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "horse-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "horse-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    36,
+    61.5
+   ],
+   "body": [
+    19.25,
+    23.25,
+    33.5,
+    38.25
+   ]
+  },
+  {
+   "id": "unicorn",
+   "kind": "thing",
+   "name": "Unicorn",
+   "description": "A white horse with a golden horn and a pink mane",
+   "words": "animal magic horse pony fairy pink horn",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "unicorn.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "unicorn-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "unicorn-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "unicorn-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    37,
+    64.5
+   ],
+   "body": [
+    20.25,
+    26.25,
+    33.5,
+    38.25
+   ]
+  },
+  {
+   "id": "pig",
+   "kind": "thing",
+   "name": "Pig",
+   "description": "A round pink pig",
+   "words": "animal farm piggy oink",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "pig.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "pig-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "pig-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pig-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    28.5
+   ],
+   "body": [
+    9.5,
+    6.25,
+    16.75,
+    22.25
+   ]
+  },
+  {
+   "id": "sheep",
+   "kind": "thing",
+   "name": "Sheep",
+   "description": "A woolly sheep with a dark face",
+   "words": "animal farm lamb wool baa",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "sheep.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "sheep-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "sheep-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "sheep-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 45
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    32.5
+   ],
+   "body": [
+    10,
+    7,
+    16,
+    25.5
+   ]
+  },
+  {
+   "id": "goat",
+   "kind": "thing",
+   "name": "Goat",
+   "description": "A cream goat with horns and a beard",
+   "words": "animal farm billy horns milk",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "goat.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "goat-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "goat-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "goat-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    42
+   ],
+   "body": [
+    9.5,
+    18.75,
+    19.25,
+    23.25
+   ]
+  },
+  {
+   "id": "chicken",
+   "kind": "thing",
+   "name": "Chicken",
+   "description": "A white hen with a red comb",
+   "words": "animal farm hen bird egg cluck rooster",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "chicken.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "chicken-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "chicken-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "chicken-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    27
+   ],
+   "body": [
+    6,
+    4.75,
+    14,
+    22.25
+   ]
+  },
+  {
+   "id": "duck",
+   "kind": "thing",
+   "name": "Duck",
+   "description": "A white duck",
+   "words": "animal farm bird pond quack",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "duck.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "duck-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "duck-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "duck-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    14,
+    24
+   ],
+   "body": [
+    7,
+    4.25,
+    14,
+    19.75
+   ]
+  },
+  {
+   "id": "goose",
+   "kind": "thing",
+   "name": "Goose",
+   "description": "A white goose with a long neck",
+   "words": "animal farm bird honk swan",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "goose.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "goose-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "goose-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "goose-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    36.25
+   ],
+   "body": [
+    8,
+    4.5,
+    18,
+    31.75
+   ]
+  },
+  {
+   "id": "penguin",
+   "kind": "thing",
+   "name": "Penguin",
+   "description": "A blue and white penguin that waddles",
+   "words": "animal bird snow ice cold",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "penguin.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "penguin-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "penguin-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "penguin-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "penguin-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 26
+     }
+    }
+   ],
+   "anchor": [
+    21,
+    34.5
+   ],
+   "body": [
+    12,
+    4.75,
+    18,
+    29.75
+   ]
+  },
+  {
+   "id": "eagle",
+   "kind": "thing",
+   "name": "Eagle",
+   "description": "A brown eagle with a white head",
+   "words": "animal bird fly hawk prey",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "eagle.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "eagle-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "eagle-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 100,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    47.25
+   ],
+   "body": [
+    12,
+    17.25,
+    26.25,
+    30
+   ]
+  },
+  {
+   "id": "parrot",
+   "kind": "thing",
+   "name": "Parrot",
+   "description": "A red parrot with blue and yellow wings",
+   "words": "animal bird pirate jungle pet fly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "parrot.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "parrot-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "parrot-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    26.75
+   ],
+   "body": [
+    9,
+    0,
+    16,
+    26.75
+   ]
+  },
+  {
+   "id": "songbird",
+   "kind": "thing",
+   "name": "Little bird",
+   "description": "A small blue bird with an orange belly",
+   "words": "animal bird robin fly tweet sing sparrow",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "songbird.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "songbird-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "songbird-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    15,
+    22.25
+   ],
+   "body": [
+    8.5,
+    0,
+    13,
+    22.25
+   ]
+  },
+  {
+   "id": "rabbit",
+   "kind": "thing",
+   "name": "Rabbit",
+   "description": "A small rabbit with long ears",
+   "words": "animal bunny hop pet forest",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "rabbit.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "rabbit-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "rabbit-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "rabbit-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    28.75
+   ],
+   "body": [
+    5,
+    4.5,
+    16,
+    24.25
+   ]
+  },
+  {
+   "id": "hamster",
+   "kind": "thing",
+   "name": "Hamster",
+   "description": "A round golden hamster",
+   "words": "animal pet guinea pig small",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "hamster.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "hamster-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "hamster-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "hamster-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    12,
+    20.75
+   ],
+   "body": [
+    4,
+    4.25,
+    16,
+    16.5
+   ]
+  },
+  {
+   "id": "mouse",
+   "kind": "thing",
+   "name": "Mouse",
+   "description": "A small grey mouse with big ears",
+   "words": "animal rat pet cheese small squeak",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "mouse.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "mouse-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "mouse-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mouse-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    24.5
+   ],
+   "body": [
+    11,
+    5,
+    16,
+    19.5
+   ]
+  },
+  {
+   "id": "squirrel",
+   "kind": "thing",
+   "name": "Squirrel",
+   "description": "A red squirrel with a bushy tail",
+   "words": "animal forest nut tree",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "squirrel.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "squirrel-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "squirrel-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "squirrel-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 70
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    33.75
+   ],
+   "body": [
+    11,
+    4.75,
+    16,
+    29
+   ]
+  },
+  {
+   "id": "hedgehog",
+   "kind": "thing",
+   "name": "Hedgehog",
+   "description": "A small hedgehog with brown spines",
+   "words": "animal forest garden spiky prickly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "hedgehog.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "hedgehog-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "hedgehog-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "hedgehog-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 30
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    23
+   ],
+   "body": [
+    9,
+    4.25,
+    16,
+    18.75
+   ]
+  },
+  {
+   "id": "fox",
+   "kind": "thing",
+   "name": "Fox",
+   "description": "An orange fox with a white-tipped tail",
+   "words": "animal forest clever red",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "fox.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "fox-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "fox-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fox-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    31.5
+   ],
+   "body": [
+    22,
+    14,
+    18,
+    17.5
+   ]
+  },
+  {
+   "id": "deer",
+   "kind": "thing",
+   "name": "Deer",
+   "description": "A deer with antlers",
+   "words": "animal forest stag reindeer",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "deer.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "deer-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "deer-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "deer-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 90
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    57
+   ],
+   "body": [
+    10.5,
+    27.5,
+    22.75,
+    29.5
+   ]
+  },
+  {
+   "id": "wolf",
+   "kind": "thing",
+   "name": "Wolf",
+   "description": "A grey wolf with yellow eyes",
+   "words": "animal forest enemy monster howl bad",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "wolf.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "wolf-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "wolf-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "wolf-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "wolf-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 90
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    47
+   ],
+   "body": [
+    21,
+    22.25,
+    23.75,
+    24.75
+   ]
+  },
+  {
+   "id": "bear",
+   "kind": "thing",
+   "name": "Bear",
+   "description": "A huge brown bear",
+   "words": "animal forest boss big enemy growl",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "bear.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "bear-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "bear-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "bear-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "bear-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    55.25
+   ],
+   "body": [
+    15,
+    16,
+    25.75,
+    39.25
+   ]
+  },
+  {
+   "id": "panda",
+   "kind": "thing",
+   "name": "Panda",
+   "description": "A black and white panda",
+   "words": "animal bear bamboo zoo cute",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "panda.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "frames": {
+      "strip": "panda-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "panda-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "panda-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    37.25
+   ],
+   "body": [
+    11.25,
+    7.25,
+    17.5,
+    30
+   ]
+  },
+  {
+   "id": "koala",
+   "kind": "thing",
+   "name": "Koala",
+   "description": "A grey koala with big round ears",
+   "words": "animal bear zoo tree cute",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "koala.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 14,
+     "frames": {
+      "strip": "koala-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "koala-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "koala-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 30
+     }
+    }
+   ],
+   "anchor": [
+    14,
+    28.25
+   ],
+   "body": [
+    6,
+    5.5,
+    16,
+    22.75
+   ]
+  },
+  {
+   "id": "tiger",
+   "kind": "thing",
+   "name": "Tiger",
+   "description": "An orange tiger with black stripes",
+   "words": "animal cat jungle zoo wild roar",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "tiger.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "tiger-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "tiger-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "tiger-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "tiger-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    46
+   ],
+   "body": [
+    19,
+    12.75,
+    22,
+    33.25
+   ]
+  },
+  {
+   "id": "lion",
+   "kind": "thing",
+   "name": "Lion",
+   "description": "A golden lion with a brown mane",
+   "words": "animal cat jungle zoo wild roar king",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "lion.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "lion-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "lion-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "lion-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "lion-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    49
+   ],
+   "body": [
+    12,
+    14,
+    22,
+    35
+   ]
+  },
+  {
+   "id": "elephant",
+   "kind": "thing",
+   "name": "Elephant",
+   "description": "A big grey elephant with tusks",
+   "words": "animal zoo jungle trunk africa",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "elephant.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "elephant-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "elephant-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "elephant-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 45
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    63.25
+   ],
+   "body": [
+    17.75,
+    12.5,
+    32.75,
+    50.75
+   ]
+  },
+  {
+   "id": "giraffe",
+   "kind": "thing",
+   "name": "Giraffe",
+   "description": "A tall giraffe with brown spots",
+   "words": "animal zoo africa long neck",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "giraffe.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "giraffe-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "giraffe-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "giraffe-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    83.25
+   ],
+   "body": [
+    12.75,
+    42.25,
+    26.75,
+    41
+   ]
+  },
+  {
+   "id": "zebra",
+   "kind": "thing",
+   "name": "Zebra",
+   "description": "A black and white striped zebra",
+   "words": "animal zoo africa horse stripes",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "zebra.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "zebra-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "zebra-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "zebra-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    56.5
+   ],
+   "body": [
+    12,
+    20.25,
+    31.75,
+    36.25
+   ]
+  },
+  {
+   "id": "monkey",
+   "kind": "thing",
+   "name": "Monkey",
+   "description": "A brown monkey with long arms and a curled tail",
+   "words": "animal jungle zoo ape banana chimp",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "monkey.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "monkey-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "monkey-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "monkey-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "monkey-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "monkey-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    43.5
+   ],
+   "body": [
+    11,
+    7.5,
+    16,
+    36
+   ]
+  },
+  {
+   "id": "gorilla",
+   "kind": "thing",
+   "name": "Gorilla",
+   "description": "A big dark gorilla",
+   "words": "animal ape monkey jungle zoo strong",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "gorilla.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "gorilla-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "gorilla-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "gorilla-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gorilla-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    52.75
+   ],
+   "body": [
+    13.5,
+    12.75,
+    18.75,
+    40
+   ]
+  },
+  {
+   "id": "kangaroo",
+   "kind": "thing",
+   "name": "Kangaroo",
+   "description": "A brown kangaroo that leaps",
+   "words": "animal zoo hop jump australia pouch",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "kangaroo.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "frames": {
+      "strip": "kangaroo-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "kangaroo-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "kangaroo-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    62.75
+   ],
+   "body": [
+    20,
+    14.75,
+    20,
+    48
+   ]
+  },
+  {
+   "id": "camel",
+   "kind": "thing",
+   "name": "Camel",
+   "description": "A yellow camel with two humps",
+   "words": "animal desert zoo hump sand",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "camel.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "camel-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "camel-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "camel-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    50.5
+   ],
+   "body": [
+    11.5,
+    14.75,
+    31.25,
+    35.75
+   ]
+  },
+  {
+   "id": "crocodile",
+   "kind": "thing",
+   "name": "Crocodile",
+   "description": "A long green crocodile",
+   "words": "animal alligator river swamp enemy teeth",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "crocodile.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "crocodile-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "crocodile-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "crocodile-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "crocodile-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    40,
+    32.75
+   ],
+   "body": [
+    28,
+    10.75,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "snake",
+   "kind": "thing",
+   "name": "Snake",
+   "description": "A green snake that winds along",
+   "words": "animal cobra python viper hiss enemy poison",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "snake.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "frames": {
+      "strip": "snake-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "snake-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "snake-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snake-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    17.25
+   ],
+   "body": [
+    17,
+    5.25,
+    26,
+    12
+   ]
+  },
+  {
+   "id": "frog",
+   "kind": "thing",
+   "name": "Frog",
+   "description": "A green frog that hops",
+   "words": "animal toad pond hop jump water",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "frog.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "frog-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "frog-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "frog-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    32.25
+   ],
+   "body": [
+    12,
+    16.25,
+    20,
+    16
+   ]
+  },
+  {
+   "id": "turtle",
+   "kind": "thing",
+   "name": "Turtle",
+   "description": "A turtle with a green shell",
+   "words": "animal tortoise shell slow sea pond",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "turtle.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "frames": {
+      "strip": "turtle-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "turtle-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "turtle-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 24
+     }
+    }
+   ],
+   "anchor": [
+    15,
+    22
+   ],
+   "body": [
+    7,
+    4.5,
+    16,
+    17.5
+   ]
+  },
+  {
+   "id": "snail",
+   "kind": "thing",
+   "name": "Snail",
+   "description": "A snail with a round shell",
+   "words": "animal slow shell garden slime",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "snail.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "snail-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "snail-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snail-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 12
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    26.75
+   ],
+   "body": [
+    9,
+    6.75,
+    22,
+    20
+   ]
+  },
+  {
+   "id": "ladybird",
+   "kind": "thing",
+   "name": "Ladybird",
+   "description": "A red ladybird with black spots",
+   "words": "animal ladybug beetle insect bug",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "ladybird.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "ladybird-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "ladybird-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ladybird-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 26
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    24.5
+   ],
+   "body": [
+    7,
+    12.5,
+    18,
+    12
+   ]
+  },
+  {
+   "id": "ant",
+   "kind": "thing",
+   "name": "Ant",
+   "description": "A red ant with six legs",
+   "words": "animal insect bug small worker garden",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "ant.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "ant-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "ant-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ant-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    23
+   ],
+   "body": [
+    6,
+    9,
+    24,
+    14
+   ]
+  },
+  {
+   "id": "slug",
+   "kind": "thing",
+   "name": "Slug",
+   "description": "An orange slug with eyes on stalks",
+   "words": "animal slow slime garden snail worm",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "slug.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "frames": {
+      "strip": "slug-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "slug-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "slug-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 12
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    24
+   ],
+   "body": [
+    8,
+    6,
+    28,
+    18
+   ]
+  },
+  {
+   "id": "spider",
+   "kind": "thing",
+   "name": "Spider",
+   "description": "A purple spider with yellow eyes",
+   "words": "animal web insect creepy enemy monster legs",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "spider.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "spider-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "spider-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "spider-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "spider-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    31.75
+   ],
+   "body": [
+    12,
+    13.75,
+    26,
+    18
+   ]
+  },
+  {
+   "id": "bee",
+   "kind": "thing",
+   "name": "Bee",
+   "description": "A cross bee",
+   "words": "animal wasp insect fly sting enemy buzz",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 16,
+     "frames": {
+      "strip": "bee.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "bee-hurt.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 70,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    25.25
+   ],
+   "body": [
+    4,
+    0,
+    18,
+    25.25
+   ]
+  },
+  {
+   "id": "butterfly",
+   "kind": "thing",
+   "name": "Butterfly",
+   "description": "An orange butterfly",
+   "words": "animal insect fly flower garden pretty moth",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "butterfly.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "butterfly-hurt.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    22.25
+   ],
+   "body": [
+    10,
+    0,
+    16,
+    22.25
+   ]
+  },
+  {
+   "id": "shark",
+   "kind": "thing",
+   "name": "Shark",
+   "description": "A grey shark with sharp teeth",
+   "words": "animal fish sea enemy danger teeth jaws",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "shark.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "shark-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "shark-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "shark-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "shark-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    56,
+    41.25
+   ],
+   "body": [
+    35.25,
+    23.75,
+    41.5,
+    17.5
+   ]
+  },
+  {
+   "id": "whale",
+   "kind": "thing",
+   "name": "Whale",
+   "description": "A huge blue whale",
+   "words": "animal sea big ocean fish",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "whale.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "whale-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "whale-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "whale-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    66,
+    52.25
+   ],
+   "body": [
+    34.75,
+    14.75,
+    62.5,
+    37.5
+   ]
+  },
+  {
+   "id": "dolphin",
+   "kind": "thing",
+   "name": "Dolphin",
+   "description": "A light blue dolphin",
+   "words": "animal sea ocean jump swim friendly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "dolphin.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "dolphin-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "dolphin-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dolphin-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    38,
+    26.75
+   ],
+   "body": [
+    21.25,
+    12.5,
+    33.5,
+    14.25
+   ]
+  },
+  {
+   "id": "octopus",
+   "kind": "thing",
+   "name": "Octopus",
+   "description": "A purple octopus with eight arms",
+   "words": "animal sea squid arms ocean tentacles",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "octopus.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "frames": {
+      "strip": "octopus-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "octopus-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "octopus-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 30
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    38.5
+   ],
+   "body": [
+    12,
+    10.5,
+    26,
+    28
+   ]
+  },
+  {
+   "id": "jellyfish",
+   "kind": "thing",
+   "name": "Jellyfish",
+   "description": "A pink jellyfish that floats",
+   "words": "animal sea sting ocean float",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "jellyfish.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "jellyfish-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "jellyfish-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    15,
+    40
+   ],
+   "body": [
+    5,
+    6,
+    20,
+    34
+   ]
+  },
+  {
+   "id": "seal",
+   "kind": "thing",
+   "name": "Seal",
+   "description": "A grey seal with a white face",
+   "words": "animal sea ice snow sea lion zoo",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "seal.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "seal-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "seal-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "seal-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 24
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    27.5
+   ],
+   "body": [
+    20.25,
+    6.75,
+    17.5,
+    20.75
+   ]
+  }
+ ]
+}

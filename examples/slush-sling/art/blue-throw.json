@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "blue-throw.png",
+    "sha256": "fbd35cd25a9d2727a4d7d19e16d3f962235d5540e0bb8fb0946ccea425bd4826",
+    "width": 160,
+    "height": 160
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

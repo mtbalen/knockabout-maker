@@ -1,0 +1,46 @@
+{
+  "look": {
+    "fps": 6,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 22,
+      "y": 23
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 13
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 176,
+            "h": 168
+          },
+          {
+            "x": 176,
+            "y": 0,
+            "w": 176,
+            "h": 168
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "sock-shy.png",
+    "sha256": "f44bae0d869a51e1fa2ac23225930749d8b328b89aecc2c523aa7ff008d68fc9",
+    "width": 352,
+    "height": 168
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,1197 @@
+{
+  "set": "snow-side",
+  "title": "Snow and ice from the side",
+  "about": "A palace of ice, a ski slope and animals of the north",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "side",
+  "density": 4,
+  "items": [
+    {
+      "id": "ice-skater",
+      "kind": "thing",
+      "name": "Ice skater",
+      "description": "A child on ice skates with a pink coat, a green woolly hat and a scarf that flies",
+      "words": "hero player girl boy child winter skate",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ice-skater.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "ice-skater-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Jump",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "ice-skater-jump.png",
+            "count": 3
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "ice-skater-hurt.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Down",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "ice-skater-down.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        27.5,
+        12.25,
+        16,
+        36
+      ],
+      "anchor": [
+        35.5,
+        48.25
+      ]
+    },
+    {
+      "id": "skier",
+      "kind": "thing",
+      "name": "Skier",
+      "description": "A skier in yellow with a red helmet, who leans forward and shoots downhill",
+      "words": "winter sport slope race person player",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "skier.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 8,
+          "frames": {
+            "strip": "skier-walk.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "skier-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        25.5,
+        6.5,
+        20,
+        46
+      ],
+      "anchor": [
+        35.5,
+        52.5
+      ]
+    },
+    {
+      "id": "ice-giant",
+      "kind": "thing",
+      "name": "Ice giant",
+      "description": "A huge ice cube on legs, rather puzzled, with a frozen fish in the belly",
+      "words": "monster enemy golem boss cold winter",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ice-giant.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 11,
+          "frames": {
+            "strip": "ice-giant-walk.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ice-giant-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 30
+          }
+        }
+      ],
+      "body": [
+        6.75,
+        17.5,
+        38,
+        56
+      ],
+      "anchor": [
+        25.75,
+        73.5
+      ]
+    },
+    {
+      "id": "polar-bear",
+      "kind": "thing",
+      "name": "Polar bear",
+      "description": "A big white bear that walks slowly",
+      "words": "animal arctic white winter ice",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "polar-bear.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 11,
+          "frames": {
+            "strip": "polar-bear-walk.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "polar-bear-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        6.75,
+        1,
+        48,
+        35.5
+      ],
+      "anchor": [
+        30.75,
+        36.5
+      ]
+    },
+    {
+      "id": "reindeer",
+      "kind": "thing",
+      "name": "Reindeer",
+      "description": "A brown reindeer with antlers, a red blanket and a golden bell",
+      "words": "animal deer winter christmas sleigh",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "reindeer.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 11,
+          "frames": {
+            "strip": "reindeer-walk.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "reindeer-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        10.25,
+        22.5,
+        34,
+        42
+      ],
+      "anchor": [
+        27.25,
+        64.5
+      ]
+    },
+    {
+      "id": "husky",
+      "kind": "thing",
+      "name": "Husky",
+      "description": "A grey and white sledge dog with a red collar",
+      "words": "dog animal pet sled winter wolf",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "husky.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "husky-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "husky-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        16.75,
+        13.75,
+        30,
+        30
+      ],
+      "anchor": [
+        31.75,
+        43.75
+      ]
+    },
+    {
+      "id": "arctic-fox",
+      "kind": "thing",
+      "name": "Arctic fox",
+      "description": "A small white fox with a thick tail",
+      "words": "animal white winter snow cute",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "arctic-fox.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "arctic-fox-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "arctic-fox-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        26.25,
+        13.25,
+        24,
+        22
+      ],
+      "anchor": [
+        38.25,
+        35.25
+      ]
+    },
+    {
+      "id": "walrus",
+      "kind": "thing",
+      "name": "Walrus",
+      "description": "A heavy walrus with long teeth and whiskers",
+      "words": "animal sea arctic tusk seal winter",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "walrus.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 11,
+          "frames": {
+            "strip": "walrus-walk.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "walrus-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        18.5,
+        6,
+        46,
+        38
+      ],
+      "anchor": [
+        41.5,
+        44
+      ]
+    },
+    {
+      "id": "ice-palace",
+      "kind": "thing",
+      "name": "Ice palace",
+      "description": "A great castle of ice blocks with round towers under scoops of snow",
+      "words": "castle frozen king queen building winter",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ice-palace.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        117.75,
+        216.5
+      ]
+    },
+    {
+      "id": "log-cabin",
+      "kind": "thing",
+      "name": "Log cabin",
+      "description": "A small house of logs with snow on its roof and smoke from the chimney",
+      "words": "house home hut winter wood building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "log-cabin.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        60.75,
+        154.5
+      ]
+    },
+    {
+      "id": "ice-cave",
+      "kind": "thing",
+      "name": "Ice cave",
+      "description": "A way into blue ice, with icicles and purple crystals",
+      "words": "hole tunnel entrance frozen secret door",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ice-cave.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        65.75,
+        69.5
+      ]
+    },
+    {
+      "id": "snow-fort",
+      "kind": "thing",
+      "name": "Snow fort",
+      "description": "A wall of snow blocks to hide behind",
+      "words": "castle wall snowball fight hide winter",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "snow-fort.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        50,
+        46.5
+      ]
+    },
+    {
+      "id": "ski-lift",
+      "kind": "thing",
+      "name": "Ski lift",
+      "description": "A red chair for two that hangs from a cable; lay the cables end to end",
+      "words": "chair cable mountain ride platform",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ski-lift.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": [
+        30.75,
+        72,
+        50,
+        6.25
+      ],
+      "traits": [
+        "oneWayLedge"
+      ],
+      "anchor": [
+        55.75,
+        98.25
+      ]
+    },
+    {
+      "id": "ski-lift-post",
+      "kind": "thing",
+      "name": "Ski lift post",
+      "description": "A tall post with wheels that carries the cable of the ski lift",
+      "words": "pole tower cable mountain",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ski-lift-post.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        20.75,
+        155.75
+      ]
+    },
+    {
+      "id": "snow-machine",
+      "kind": "thing",
+      "name": "Snow machine",
+      "description": "A green blower on wheels that shoots out snow",
+      "words": "cannon wind fan blow winter",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "snow-machine.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "fps": 10,
+          "frames": {
+            "strip": "snow-machine-attack.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        17.5,
+        47.5
+      ]
+    },
+    {
+      "id": "winter-tree",
+      "kind": "thing",
+      "name": "Winter tree",
+      "description": "A bare tree with snow on its branches and a red bird",
+      "words": "snow cold branch robin nature",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "winter-tree.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        49.25,
+        114
+      ]
+    },
+    {
+      "id": "frozen-waterfall",
+      "kind": "thing",
+      "name": "Frozen waterfall",
+      "description": "A waterfall that has turned to ice and glitters",
+      "words": "ice wall cliff cold climb",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "frozen-waterfall.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        52,
+        125.75
+      ]
+    },
+    {
+      "id": "ice-floe",
+      "kind": "thing",
+      "name": "Ice floe",
+      "description": "A flat piece of ice that floats in the water",
+      "words": "iceberg platform sea float jump",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ice-floe.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": [
+        7.75,
+        4.5,
+        69,
+        6.75
+      ],
+      "traits": [
+        "oneWayLedge"
+      ],
+      "anchor": [
+        42.25,
+        14.75
+      ]
+    },
+    {
+      "id": "fishing-hole",
+      "kind": "thing",
+      "name": "Fishing hole",
+      "description": "A round hole in the ice with a rod and a stool",
+      "words": "fish ice water winter danger",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "fishing-hole.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        21.25,
+        30.75
+      ]
+    },
+    {
+      "id": "snow-ramp",
+      "kind": "thing",
+      "name": "Snow ramp",
+      "description": "A slope of snow for skis and sledges",
+      "words": "hill jump ski slide",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "snow-ramp.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        52.5,
+        38
+      ]
+    },
+    {
+      "id": "ice-spikes",
+      "kind": "thing",
+      "name": "Ice spikes",
+      "description": "Sharp points of ice that grow from the ground",
+      "words": "danger hurt sharp cold crystal trap",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ice-spikes.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        26,
+        36.75
+      ]
+    },
+    {
+      "id": "falling-icicle",
+      "kind": "thing",
+      "name": "Falling icicle",
+      "description": "A long icicle that waits to drop, and breaks",
+      "words": "danger ice hurt trap drop spike",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "falling-icicle.png"
+          ]
+        },
+        {
+          "name": "Broken",
+          "fps": 8,
+          "repeats": "once",
+          "letsThrough": true,
+          "frames": {
+            "strip": "falling-icicle-broken.png",
+            "count": 2
+          }
+        }
+      ],
+      "anchor": [
+        23.5,
+        40.5
+      ]
+    },
+    {
+      "id": "giant-snowball",
+      "kind": "thing",
+      "name": "Giant snowball",
+      "description": "A huge snowball that rolls and has picked up a hat, a plank and a branch",
+      "words": "roll danger boulder avalanche winter",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 12,
+          "frames": {
+            "strip": "giant-snowball.png",
+            "count": 8
+          }
+        }
+      ],
+      "anchor": [
+        42.75,
+        68
+      ]
+    },
+    {
+      "id": "icy-wind",
+      "kind": "thing",
+      "name": "Icy wind",
+      "description": "A puff of cold wind with snow in it",
+      "words": "blow cold effect winter storm",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 10,
+          "frames": {
+            "strip": "icy-wind.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "traits": [
+        "fades"
+      ],
+      "anchor": [
+        24.75,
+        34.5
+      ]
+    },
+    {
+      "id": "snow-lantern",
+      "kind": "thing",
+      "name": "Snow lantern",
+      "description": "Snowballs built round a warm light",
+      "words": "lamp glow candle winter night",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "snow-lantern.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        19.25,
+        30.75
+      ]
+    },
+    {
+      "id": "ice-throne",
+      "kind": "thing",
+      "name": "Ice throne",
+      "description": "A seat of ice with a purple cushion and golden knobs",
+      "words": "chair king queen palace frozen",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ice-throne.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        18.75,
+        65.5
+      ]
+    },
+    {
+      "id": "pair-of-skis",
+      "kind": "thing",
+      "name": "Pair of skis",
+      "description": "Green skis and their poles, stuck in the snow",
+      "words": "sport winter slope sticks",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "pair-of-skis.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        21.25,
+        58.5
+      ]
+    },
+    {
+      "id": "stack-of-firewood",
+      "kind": "thing",
+      "name": "Stack of firewood",
+      "description": "Sawn logs in a heap with snow on them",
+      "words": "wood logs fire warm winter",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "stack-of-firewood.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        25,
+        30.75
+      ]
+    },
+    {
+      "id": "snow-shovel",
+      "kind": "thing",
+      "name": "Snow shovel",
+      "description": "A red shovel for clearing snow",
+      "words": "spade dig tool winter",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "snow-shovel.png"
+          ]
+        }
+      ],
+      "anchor": [
+        11,
+        39
+      ]
+    },
+    {
+      "id": "winter-bunting",
+      "kind": "thing",
+      "name": "String of flags",
+      "description": "Small red, gold and green flags between two posts",
+      "words": "bunting party race finish winter",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "winter-bunting.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        43.25,
+        57
+      ]
+    },
+    {
+      "id": "ice-star",
+      "kind": "thing",
+      "name": "Ice star",
+      "description": "A shining blue star of ice, turning",
+      "words": "collect points frozen magic",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "ice-star.png",
+            "count": 4
+          }
+        }
+      ],
+      "anchor": [
+        13.5,
+        23
+      ]
+    },
+    {
+      "id": "ice-skate",
+      "kind": "thing",
+      "name": "Ice skate",
+      "description": "A white boot with a blade and pink laces",
+      "words": "shoe sport winter collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ice-skate.png"
+          ]
+        }
+      ],
+      "anchor": [
+        9.75,
+        21.75
+      ]
+    },
+    {
+      "id": "woolly-hat",
+      "kind": "thing",
+      "name": "Woolly hat",
+      "description": "A red knitted hat with a white bobble",
+      "words": "clothes warm winter collect beanie",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "woolly-hat.png"
+          ]
+        }
+      ],
+      "anchor": [
+        10.75,
+        15.25
+      ]
+    },
+    {
+      "id": "striped-scarf",
+      "kind": "thing",
+      "name": "Striped scarf",
+      "description": "A green and white scarf",
+      "words": "clothes warm winter collect wool",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "striped-scarf.png"
+          ]
+        }
+      ],
+      "anchor": [
+        11.5,
+        18.75
+      ]
+    },
+    {
+      "id": "frozen-fish",
+      "kind": "thing",
+      "name": "Frozen fish",
+      "description": "An orange fish in a block of ice",
+      "words": "food ice cube collect cold",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "frozen-fish.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12,
+        17.5
+      ]
+    },
+    {
+      "id": "snowy-ground",
+      "kind": "tiles",
+      "name": "Snowy ground",
+      "description": "Frozen earth under thick snow, and slabs of ice to jump on",
+      "words": "snow winter platform floor cold",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "snowy-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "solid-ice",
+      "kind": "tiles",
+      "name": "Solid ice",
+      "description": "Blue shining ice with cracks, ledges and dark ice behind",
+      "words": "frozen slippery platform cave winter",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "solid-ice.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "snowy-mountains",
+      "kind": "backdrop",
+      "name": "Snowy mountains",
+      "description": "White peaks and fir woods under a pale sky",
+      "words": "winter alps sky background ski",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#b3d6ec",
+      "layers": [
+        {
+          "file": "snowy-mountains-1.png",
+          "follows": 0
+        },
+        {
+          "file": "snowy-mountains-2.png",
+          "follows": 0.15
+        },
+        {
+          "file": "snowy-mountains-3.png",
+          "follows": 0.35
+        },
+        {
+          "file": "snowy-mountains-4.png",
+          "follows": 0.55
+        }
+      ]
+    },
+    {
+      "id": "northern-lights",
+      "kind": "backdrop",
+      "name": "Northern lights",
+      "description": "Green and purple lights over dark snowy hills",
+      "words": "night aurora sky winter stars background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#26315a",
+      "layers": [
+        {
+          "file": "northern-lights-1.png",
+          "follows": 0
+        },
+        {
+          "file": "northern-lights-2.png",
+          "follows": 0.2
+        },
+        {
+          "file": "northern-lights-3.png",
+          "follows": 0.5
+        }
+      ]
+    }
+  ]
+}

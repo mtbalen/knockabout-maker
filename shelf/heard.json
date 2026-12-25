@@ -1,0 +1,15 @@
+{
+  "about": "What a person said after listening, copied out of the page of tools/shelf/listen.ts. no: it is left out. yes: it comes first. mood: where a track belongs. waiting: made by us and likely to sound wrong, so it is left out until its id is under yes",
+  "yes": [],
+  "no": [],
+  "mood": {},
+  "waiting": [
+    "sound:laugh",
+    "sound:giggle",
+    "sound:evil-laugh",
+    "sound:scream",
+    "sound:dog",
+    "sound:cat",
+    "sound:cow"
+  ]
+}

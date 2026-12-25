@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 42,
+      "y": 36
+    },
+    "shape": {
+      "kind": "box",
+      "x": -30,
+      "y": -8,
+      "w": 60,
+      "h": 28
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 336,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "basket-red-half.png",
+    "sha256": "585a657fe6695abd358150782d2aec4038c77aea6e67130578f35866861bac66",
+    "width": 336,
+    "height": 256
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

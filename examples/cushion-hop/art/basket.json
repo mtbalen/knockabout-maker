@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 36,
+      "y": 56
+    },
+    "shape": {
+      "kind": "box",
+      "x": -28,
+      "y": -34,
+      "w": 56,
+      "h": 34
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 288,
+            "h": 240
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "basket.png",
+    "sha256": "ed9c12ef64d0ae06c5b53c9a500e5f86e34384cb9fc32c07b26084abf6d36518",
+    "width": 288,
+    "height": 240
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

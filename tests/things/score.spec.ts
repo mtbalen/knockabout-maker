@@ -1,0 +1,85 @@
+// A score without a rule, and without knowing about brackets.
+import { begin } from '../shell/bench.ts'
+import { expect, test } from '../shell/test.ts'
+
+test('a Score counter: made, placed, and counting as soon as a rule adds to it', async ({ page }) => {
+  const { click, details, undoes } = await begin(page, 'Empty')
+  await page.getByRole('button', { name: 'New', exact: true }).click()
+  await page.getByRole('button', { name: 'Score counter' }).click()
+  await undoes('add Score counter')
+  const says = details.getByRole('textbox', { name: 'It says' })
+  await expect(says).toHaveValue('Score [Score]')
+  await expect(details.getByText('Rules change a Value: “add 10 to Score”.')).toBeVisible()
+  await click(320, 180)
+  await undoes('place Score counter')
+  // The Value is there, for the rules.
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: /^Find/ }).click()
+  await page.keyboard.type('Project')
+  await page.getByRole('menuitem', { name: /^Project/ }).click()
+  await expect(page.getByRole('dialog').getByText('Score', { exact: true }).first()).toBeVisible()
+  await page.keyboard.press('Escape')
+  // Counter and Value come, and go, together.
+  await page.keyboard.press('ControlOrMeta+z')
+  await page.keyboard.press('ControlOrMeta+z')
+  await expect(page.getByRole('button', { name: /^(Undo|Nothing to undo)/ }).first()).toBeDisabled()
+})
+
+test('typed [Points] offers to become a Value, as one step', async ({ page }) => {
+  const { details, undoes } = await begin(page, 'Empty')
+  await page.getByRole('button', { name: 'New', exact: true }).click()
+  await page.getByRole('button', { name: 'Words', exact: true }).click()
+  const says = details.getByRole('textbox', { name: 'It says' })
+  const make = details.getByRole('button', { name: 'Make a Value called Points' })
+  await says.fill('You have [Points')
+  await expect(make).toHaveCount(0)
+  await says.press('End')
+  await says.press(']')
+  await expect(says).toHaveValue('You have [Points]')
+  await make.click()
+  await undoes('make the Value Points, and show it')
+  await expect(says).toHaveValue('You have [Points]')
+  await expect(make).toHaveCount(0)
+  // Now it is known, so the next one needs no question.
+  await says.fill('[points] points')
+  await says.press('Enter')
+  await expect(says).toHaveValue('[Points] points')
+  await page.keyboard.press('Escape')
+  await page.getByRole('button', { name: /^Undo/ }).click()
+  await page.getByRole('button', { name: /^Undo/ }).click()
+  // Back to plain words, and the offer with them.
+  await expect(says).toHaveValue('You have [Points]')
+  await expect(make).toBeVisible()
+})
+
+test('a Value from the list, without a bracket typed', async ({ page }) => {
+  const { details } = await begin(page, 'Moth Supper')
+  await page.getByRole('navigation', { name: 'Things' }).getByRole('button', { name: 'Message' }).click()
+  await details.getByRole('button', { name: 'Show a Value' }).click()
+  await page.getByRole('menuitem', { name: 'Score' }).click()
+  await expect(details.getByRole('textbox', { name: 'It says' })).toHaveValue('Eat every jumper [Score]')
+  // It is the Score that was there, not another.
+  await page.getByRole('button', { name: /^Find/ }).click()
+  await page.keyboard.type('Project')
+  await page.getByRole('menuitem', { name: /^Project/ }).click()
+  const sheet = page.getByRole('dialog')
+  await expect(sheet.getByRole('button', { name: 'About Supper is over' })).toHaveCount(1)
+  await expect(sheet.getByRole('button', { name: /^About Score/ })).toHaveCount(1)
+})
+
+test('one Copy can show a Value in words of its own', async ({ page }) => {
+  const { click, details, undoes } = await begin(page, 'Moth Supper')
+  await click(320, 338)
+  await details.getByRole('button', { name: 'More about what is selected' }).click()
+  const own = details.getByRole('textbox', { name: 'Its own words' })
+  await own.fill('Eaten: [Score]')
+  await own.press('Enter')
+  await expect(own).toHaveValue('Eaten: [Score]')
+  await expect(details.getByText('is worked out while the game runs')).toBeVisible()
+  await page.keyboard.press('Escape')
+  await own.fill('[Eaten]')
+  await own.press('Enter')
+  await details.getByRole('button', { name: 'Make a Value called Eaten' }).click()
+  await undoes('make the Value Eaten, and show it')
+  await expect(own).toHaveValue('[Eaten]')
+})

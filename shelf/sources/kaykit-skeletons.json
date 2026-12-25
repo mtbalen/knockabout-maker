@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-skeletons",
+  "title": "KayKit Character Pack Skeletons",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_character_pack_skeletons/LICENSE.txt",
+    "archiveSha256": "077a601a7e8310f3672755586d738e3627af2966e288189a05be52d216df76a6",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

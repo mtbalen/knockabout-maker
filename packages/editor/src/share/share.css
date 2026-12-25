@@ -1,0 +1,30 @@
+.share {
+  display: grid;
+  gap: 22px;
+}
+.share .stack {
+  display: grid;
+  gap: 8px;
+}
+.share p,
+.share ul {
+  margin: 0;
+}
+.share .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.share .who {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+  margin: 0;
+  padding: 10px;
+  border: var(--stroke) solid var(--hair);
+}
+.share .saved:empty {
+  display: none;
+}

@@ -1,0 +1,144 @@
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+}
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+}
+.speech .words {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.speech .choices {
+  position: absolute;
+  inset: auto 8px 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  opacity: 0;
+  pointer-events: none;
+}
+.speech .choices:focus-within {
+  opacity: 1;
+  pointer-events: auto;
+}
+.speech button {
+  padding: 6px 12px;
+  border: 2px solid #14231e;
+  background: #fff;
+  color: #14231e;
+  font:
+    600 16px system-ui,
+    sans-serif;
+}
+.speech button:focus-visible {
+  outline: 3px solid #ffd23f;
+}
+/* "You stopped here", and the still scene after it. */
+.going-on {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  box-sizing: border-box;
+  overflow: auto;
+  padding: 12px;
+  background: rgb(20 35 30 / 60%);
+  color: #14231e;
+  font:
+    16px / 1.4 system-ui,
+    sans-serif;
+}
+:is(.going-on, .ready)[hidden] {
+  display: none;
+}
+.going-on-card {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 420px;
+  margin: auto;
+  padding: 16px 20px;
+  border: 4px solid #14231e;
+  border-radius: 10px;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
+.going-on h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  line-height: 1.2;
+}
+.going-on p {
+  margin: 0 0 10px;
+}
+.going-on .hint {
+  margin: 8px 0 0;
+}
+.going-on .small {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 40vh;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  background: #14231e;
+  object-fit: contain;
+}
+.going-on .choice {
+  min-height: 44px;
+  margin-right: 8px;
+  padding: 8px 16px;
+  border: 2px solid #14231e;
+  border-radius: 6px;
+  background: #fff;
+  color: #14231e;
+  font:
+    600 16px system-ui,
+    sans-serif;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.going-on .choice.main {
+  min-width: 140px;
+  background: #ffd23f;
+  font-size: 20px;
+}
+.going-on .choice:focus-visible {
+  outline: 3px solid #1d5fd1;
+  outline-offset: 2px;
+}
+.ready {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  padding: 48px 16px;
+  border: 0;
+  background: none;
+  font:
+    600 16px system-ui,
+    sans-serif;
+  touch-action: manipulation;
+}
+.ready:focus-visible {
+  outline: 3px solid #1d5fd1;
+  outline-offset: -4px;
+}
+.ready span {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #14231e;
+  color: #fff;
+}

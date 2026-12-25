@@ -1,0 +1,47 @@
+{
+  "look": {
+    "fps": 6,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 19,
+      "y": 15
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -7,
+      "w": 20,
+      "h": 14
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 112
+          },
+          {
+            "x": 160,
+            "y": 0,
+            "w": 160,
+            "h": 112
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pigeon.png",
+    "sha256": "38611dacf8361544386fb3b6d73e94393eebfa540c59f50cc3ab04078c84aa30",
+    "width": 320,
+    "height": 112
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

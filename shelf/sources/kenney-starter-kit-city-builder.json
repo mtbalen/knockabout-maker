@@ -1,0 +1,21 @@
+{
+  "id": "kenney-starter-kit-city-builder",
+  "title": "Kenney Starter Kit City Builder",
+  "author": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "sourceUrl": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "Assets included in this package (2D sprites, 3D models and sound effects) are [CC0 licensed](https://creativecommons.org/publicdomain/zero/1.0/)",
+    "pageCapture": "",
+    "archiveLicence": "README.md",
+    "archiveSha256": "71f910a0b73a79c752ecf4bfad6d418dc0a7c20492db170056093bb150c46e7a",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

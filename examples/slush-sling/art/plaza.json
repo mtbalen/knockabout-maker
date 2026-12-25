@@ -1,0 +1,37 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 2560,
+            "h": 1440
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "plaza.png",
+    "sha256": "14df220ea69f440893aaedbee455c7e7d45fd841e4d35194052f1db2a9b980ee",
+    "width": 2560,
+    "height": 1440
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

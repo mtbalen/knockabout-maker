@@ -1,0 +1,90 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 26,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 192
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 224,
+            "y": 0,
+            "w": 224,
+            "h": 192
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 448,
+            "y": 0,
+            "w": 224,
+            "h": 192
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 192
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 192
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "frog-sit.png",
+    "sha256": "2c4ea1308165f28363afe828590cb4d41b9f523cd906002e23c991363e7bd8f0",
+    "width": 672,
+    "height": 192
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background: #1c1626;
+  color: #fff6e0;
+  font:
+    15px / 1.4 system-ui,
+    sans-serif;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  outline: none;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+#cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+  background: rgb(28 22 38 / 75%);
+  color: inherit;
+  font:
+    600 24px system-ui,
+    sans-serif;
+}
+#cover[hidden] {
+  display: none;
+}
+#cover {
+  padding-bottom: 60px;
+}
+kbd {
+  display: inline-block;
+  min-width: 1.7em;
+  padding: 0 0.35em;
+  border: 1px solid #7a6f92;
+  border-radius: 4px;
+  text-align: center;
+  font: inherit;
+  font-size: 0.85em;
+}
+nav {
+  position: fixed;
+  right: calc(8px + env(safe-area-inset-right, 0px));
+  bottom: 8px;
+  display: flex;
+  gap: 6px;
+}
+nav button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 1px solid #7a6f92;
+  border-radius: 8px;
+  background: rgb(42 34 56 / 70%);
+  color: inherit;
+  font:
+    600 15px system-ui,
+    sans-serif;
+}
+#keys {
+  position: fixed;
+  right: calc(8px + env(safe-area-inset-right, 0px));
+  bottom: 52px;
+  padding: 10px 16px;
+  border: 1px solid #7a6f92;
+  border-radius: 8px;
+  background: rgb(42 34 56 / 95%);
+}
+#keys[hidden] {
+  display: none;
+}
+#keys p {
+  margin: 4px 0;
+}
+/* A finger's own buttons are at the bottom right, and it needs larger ones. */
+@media (pointer: coarse) {
+  nav {
+    top: calc(6px + env(safe-area-inset-top, 0px));
+    bottom: auto;
+    flex-direction: column;
+  }
+  nav button {
+    width: 44px;
+    height: 44px;
+  }
+  #keys {
+    top: 6px;
+    right: calc(60px + env(safe-area-inset-right, 0px));
+    bottom: auto;
+  }
+}

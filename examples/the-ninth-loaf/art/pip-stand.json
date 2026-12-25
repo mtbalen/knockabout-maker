@@ -1,0 +1,152 @@
+{
+  "id": "pip-stand",
+  "thing": "Pip",
+  "look": {
+    "name": "stand",
+    "madeFor": "flat",
+    "fps": 1.6,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 18,
+      "y": 22
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 8
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 148,
+            "h": 112
+          },
+          {
+            "x": 148,
+            "y": 0,
+            "w": 148,
+            "h": 112
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 112,
+            "w": 148,
+            "h": 112
+          },
+          {
+            "x": 148,
+            "y": 112,
+            "w": 148,
+            "h": 112
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 224,
+            "w": 148,
+            "h": 112
+          },
+          {
+            "x": 148,
+            "y": 224,
+            "w": 148,
+            "h": 112
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 336,
+            "w": 148,
+            "h": 112
+          },
+          {
+            "x": 148,
+            "y": 336,
+            "w": 148,
+            "h": 112
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pip-stand.webp",
+    "bytes": 24918,
+    "sha256": "f78afb92101867e756d66191171481c04b80e0044ddfcae57fd861a191c3274c",
+    "width": 296,
+    "height": 448,
+    "drawnAs": {
+      "file": "pip-stand.png",
+      "sha256": "3027f906f22fd3e6fc21b2c9ff0a359e4176577e876e864005b07e359e7bfe07"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Pip",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "1a4c20eef470c7ca154ce529c96d28f7d0b5ee2d3d98328b4bea6fae4c0c2936"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "4eb3bbf65dffd47a33727dace9e3f7cbb30e022631e891dc44a860b442cf97c6"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "56a00dc87e7677ce226108fbd0b20a6184599d16b2a0ed6e9ace4e95571c57e6"
+      },
+      {
+        "file": "tools/render/models/loaf-cellar.mjs",
+        "sha256": "deb5584aa094a30eae133f3a52d5ec7586fe0c0d5850029a7aa61898ca76e486"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

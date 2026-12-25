@@ -1,0 +1,38 @@
+{
+  "id": "wash-gold",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 0.5,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 180
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "wash-gold.png",
+    "sha256": "132e954a6dbc16dd295da7b0c94a45894e82ba49bed82332fce72747dd27c68e",
+    "width": 320,
+    "height": 180
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

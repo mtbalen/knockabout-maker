@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+}
+#game {
+  display: block;
+  margin: 10px 20px;
+  width: 640px;
+  height: 360px;
+  background: #223;
+}

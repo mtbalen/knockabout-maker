@@ -1,0 +1,43 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 32,
+      "y": 16
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 128
+          },
+          {
+            "x": 256,
+            "y": 0,
+            "w": 256,
+            "h": 128
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "tiles-floor.png",
+    "sha256": "a50308822b7cca2a731d348a2780969cb003ddbd5067abdef8a3368b44738d44",
+    "width": 512,
+    "height": 128
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

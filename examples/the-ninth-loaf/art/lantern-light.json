@@ -1,0 +1,38 @@
+{
+  "id": "lantern-light",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 1,
+    "anchor": {
+      "x": 75,
+      "y": 54
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 150,
+            "h": 108
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "lantern-light.png",
+    "sha256": "ba434a8f2eac8317d3bb4803db1ee404886e5822b5817ed0cd8a609b2304c149",
+    "width": 150,
+    "height": 108
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

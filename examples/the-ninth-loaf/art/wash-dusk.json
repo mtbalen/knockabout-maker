@@ -1,0 +1,38 @@
+{
+  "id": "wash-dusk",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 0.5,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 180
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "wash-dusk.png",
+    "sha256": "7cdc02efe68ad5a57ad42c4ec305a8f10dc29fec7e3bc836a022b1a326a56c1a",
+    "width": 320,
+    "height": 180
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

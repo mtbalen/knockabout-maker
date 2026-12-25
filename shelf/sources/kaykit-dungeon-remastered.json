@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-dungeon-remastered",
+  "title": "KayKit Dungeon Remastered",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_dungeon_remastered/Assets/LICENSE.txt",
+    "archiveSha256": "e0e2ba5ad0df3d40ffc0a4eb9c9d1e709b0debd84b7ff9969f69e5531d0f9469",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

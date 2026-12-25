@@ -1,0 +1,1181 @@
+{
+ "set": "toys-iso",
+ "title": "Toys, music and sport isometric",
+ "about": "Balls, prizes, instruments, toys and a playground",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "football",
+   "kind": "thing",
+   "name": "Football",
+   "description": "A black and white football",
+   "words": "sport soccer ball kick",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "football.png"
+     ]
+    },
+    {
+     "name": "Rolls",
+     "fps": 12,
+     "frames": {
+      "strip": "football-rolls.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 160,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    24
+   ],
+   "ground": 9.5,
+   "solidHeight": 19
+  },
+  {
+   "id": "basketball",
+   "kind": "thing",
+   "name": "Basketball",
+   "description": "An orange basketball",
+   "words": "sport ball hoop throw",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "basketball.png"
+     ]
+    },
+    {
+     "name": "Rolls",
+     "fps": 12,
+     "frames": {
+      "strip": "basketball-rolls.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 160,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    26
+   ],
+   "ground": 10.25,
+   "solidHeight": 21
+  },
+  {
+   "id": "tennis-ball",
+   "kind": "thing",
+   "name": "Tennis ball",
+   "description": "A yellow tennis ball",
+   "words": "sport ball racket",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tennis-ball.png"
+     ]
+    },
+    {
+     "name": "Rolls",
+     "fps": 12,
+     "frames": {
+      "strip": "tennis-ball-rolls.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 160,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    12,
+    17
+   ],
+   "ground": 8,
+   "solidHeight": 13
+  },
+  {
+   "id": "beach-ball",
+   "kind": "thing",
+   "name": "Beach ball",
+   "description": "A big striped beach ball",
+   "words": "sport ball summer sea",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "beach-ball.png"
+     ]
+    },
+    {
+     "name": "Rolls",
+     "fps": 12,
+     "frames": {
+      "strip": "beach-ball-rolls.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 160,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    30
+   ],
+   "ground": 11.75,
+   "solidHeight": 24
+  },
+  {
+   "id": "bowling-ball",
+   "kind": "thing",
+   "name": "Bowling ball",
+   "description": "A heavy purple bowling ball",
+   "words": "sport ball skittles pins",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bowling-ball.png"
+     ]
+    },
+    {
+     "name": "Rolls",
+     "fps": 12,
+     "frames": {
+      "strip": "bowling-ball-rolls.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 160,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    24
+   ],
+   "ground": 9.5,
+   "solidHeight": 19
+  },
+  {
+   "id": "rugby-ball",
+   "kind": "thing",
+   "name": "Rugby ball",
+   "description": "A brown leather ball with pointed ends",
+   "words": "sport ball american football throw",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rugby-ball.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    23
+   ],
+   "ground": 9.25,
+   "solidHeight": 16
+  },
+  {
+   "id": "racket",
+   "kind": "thing",
+   "name": "Tennis racket",
+   "description": "A tennis racket with a red frame",
+   "words": "sport racquet tennis bat",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "racket.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    32
+   ],
+   "ground": 8,
+   "solidHeight": 23
+  },
+  {
+   "id": "baseball-bat",
+   "kind": "thing",
+   "name": "Wooden bat",
+   "description": "A wooden bat",
+   "words": "sport baseball hit club",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "baseball-bat.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    29
+   ],
+   "ground": 8,
+   "solidHeight": 21
+  },
+  {
+   "id": "boxing-glove",
+   "kind": "thing",
+   "name": "Boxing glove",
+   "description": "A red boxing glove",
+   "words": "sport fight box punch",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "boxing-glove.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    26
+   ],
+   "ground": 8,
+   "solidHeight": 20
+  },
+  {
+   "id": "whistle",
+   "kind": "thing",
+   "name": "Whistle",
+   "description": "A silver whistle",
+   "words": "sport referee blow signal",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "whistle.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    16
+   ],
+   "ground": 8,
+   "solidHeight": 12
+  },
+  {
+   "id": "skateboard",
+   "kind": "thing",
+   "name": "Skateboard",
+   "description": "A skateboard with red wheels",
+   "words": "sport skate board ride",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "skateboard.png"
+     ]
+    }
+   ],
+   "anchor": [
+    23,
+    19
+   ],
+   "ground": 11.25,
+   "solidHeight": 6
+  },
+  {
+   "id": "scooter",
+   "kind": "thing",
+   "name": "Scooter",
+   "description": "A scooter with a red board",
+   "words": "sport kick scooter ride wheels",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "scooter.png"
+     ]
+    }
+   ],
+   "anchor": [
+    20,
+    33
+   ],
+   "ground": 17.25,
+   "solidHeight": 30
+  },
+  {
+   "id": "bicycle",
+   "kind": "thing",
+   "name": "Bicycle",
+   "description": "A red bicycle",
+   "words": "sport bike cycle wheels ride",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bicycle.png"
+     ]
+    }
+   ],
+   "anchor": [
+    28,
+    38
+   ],
+   "ground": 25,
+   "solidHeight": 30
+  },
+  {
+   "id": "skittle",
+   "kind": "thing",
+   "name": "Skittle",
+   "description": "A white skittle with red rings",
+   "words": "sport bowling pin",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "skittle.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    29
+   ],
+   "ground": 8,
+   "solidHeight": 25
+  },
+  {
+   "id": "trophy",
+   "kind": "thing",
+   "name": "Trophy",
+   "description": "A golden cup for the winner",
+   "words": "sport cup prize win winner gold goal",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "trophy.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    34
+   ],
+   "ground": 8,
+   "solidHeight": 26
+  },
+  {
+   "id": "medal",
+   "kind": "thing",
+   "name": "Medal",
+   "description": "A gold medal on a red ribbon",
+   "words": "sport prize win winner first gold",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "medal.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    31
+   ],
+   "ground": 8,
+   "solidHeight": 22
+  },
+  {
+   "id": "football-goal",
+   "kind": "thing",
+   "name": "Football goal",
+   "description": "A football goal with a net",
+   "words": "sport soccer net posts score",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "football-goal.png"
+     ]
+    }
+   ],
+   "anchor": [
+    52,
+    62
+   ],
+   "body": "none",
+   "solidHeight": 44
+  },
+  {
+   "id": "hoop",
+   "kind": "thing",
+   "name": "Basketball net",
+   "description": "A basketball hoop on a post",
+   "words": "sport basket net score",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hoop.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    90
+   ],
+   "ground": [
+    -2.5,
+    -10.5,
+    4.75,
+    4.75
+   ],
+   "solidHeight": 74
+  },
+  {
+   "id": "teddy",
+   "kind": "thing",
+   "name": "Teddy bear",
+   "description": "A brown teddy bear with a red bow",
+   "words": "toy bear cuddly soft",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "teddy.png"
+     ]
+    }
+   ],
+   "anchor": [
+    21,
+    32
+   ],
+   "ground": 11.75,
+   "solidHeight": 26
+  },
+  {
+   "id": "doll",
+   "kind": "thing",
+   "name": "Rag doll",
+   "description": "A doll with plaits and a blue dress",
+   "words": "toy girl soft puppet",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "doll.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    32
+   ],
+   "ground": 8,
+   "solidHeight": 27
+  },
+  {
+   "id": "rubber-duck",
+   "kind": "thing",
+   "name": "Rubber duck",
+   "description": "A yellow rubber duck",
+   "words": "toy duck bath yellow",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rubber-duck.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    21
+   ],
+   "ground": 10.25,
+   "solidHeight": 20
+  },
+  {
+   "id": "toy-train",
+   "kind": "thing",
+   "name": "Toy train",
+   "description": "A wooden toy train",
+   "words": "toy train engine wood",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toy-train.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    33
+   ],
+   "ground": 12,
+   "solidHeight": 21
+  },
+  {
+   "id": "toy-blocks",
+   "kind": "thing",
+   "name": "Toy blocks",
+   "description": "Three coloured building blocks",
+   "words": "toy bricks build cubes baby",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toy-blocks.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    27
+   ],
+   "ground": 11,
+   "solidHeight": 20
+  },
+  {
+   "id": "spinning-top",
+   "kind": "thing",
+   "name": "Spinning top",
+   "description": "A striped spinning top",
+   "words": "toy spin turn",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "spinning-top.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    25
+   ],
+   "ground": 9,
+   "solidHeight": 20
+  },
+  {
+   "id": "kite",
+   "kind": "thing",
+   "name": "Kite",
+   "description": "A colourful kite with a tail",
+   "words": "toy fly wind string",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "kite.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    46
+   ],
+   "ground": 8,
+   "solidHeight": 38
+  },
+  {
+   "id": "yo-yo",
+   "kind": "thing",
+   "name": "Yo-yo",
+   "description": "A blue yo-yo on a string",
+   "words": "toy string trick",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "yo-yo.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    37
+   ],
+   "ground": 8,
+   "solidHeight": 27
+  },
+  {
+   "id": "puzzle",
+   "kind": "thing",
+   "name": "Puzzle piece",
+   "description": "A green piece of a jigsaw puzzle",
+   "words": "toy jigsaw piece solve",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "puzzle.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    27
+   ],
+   "ground": 9.25,
+   "solidHeight": 20
+  },
+  {
+   "id": "present",
+   "kind": "thing",
+   "name": "Present",
+   "description": "A present with a big yellow bow",
+   "words": "toy gift box birthday christmas surprise",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "present.png"
+     ]
+    }
+   ],
+   "anchor": [
+    21,
+    28
+   ],
+   "ground": 8.5,
+   "solidHeight": 23
+  },
+  {
+   "id": "balloon",
+   "kind": "thing",
+   "name": "Red balloon",
+   "description": "A red balloon on a string",
+   "words": "toy party birthday fly air",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "balloon.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    48
+   ],
+   "ground": 8,
+   "solidHeight": 40
+  },
+  {
+   "id": "balloons",
+   "kind": "thing",
+   "name": "Bunch of balloons",
+   "description": "Three balloons in three colours",
+   "words": "toy party birthday fly air",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "balloons.png"
+     ]
+    }
+   ],
+   "anchor": [
+    20,
+    55
+   ],
+   "ground": 8,
+   "solidHeight": 48
+  },
+  {
+   "id": "party-hat",
+   "kind": "thing",
+   "name": "Party hat",
+   "description": "A pointed party hat with dots",
+   "words": "toy birthday celebrate",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "party-hat.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    25
+   ],
+   "ground": 8,
+   "solidHeight": 22
+  },
+  {
+   "id": "music-box",
+   "kind": "thing",
+   "name": "Jack in the box",
+   "description": "A box with a clown on a spring",
+   "words": "toy surprise clown box spring",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "music-box.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "fps": 10,
+     "repeats": "once",
+     "frames": {
+      "strip": "music-box-open.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    53
+   ],
+   "ground": [
+    -8.5,
+    -8.5,
+    17,
+    17
+   ],
+   "solidHeight": 18
+  },
+  {
+   "id": "guitar",
+   "kind": "thing",
+   "name": "Guitar",
+   "description": "A brown guitar",
+   "words": "music instrument sound play strings band song",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "guitar.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    41
+   ],
+   "ground": 8,
+   "solidHeight": 30
+  },
+  {
+   "id": "electric-guitar",
+   "kind": "thing",
+   "name": "Electric guitar",
+   "description": "A red electric guitar",
+   "words": "music instrument sound play rock strings band song",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "electric-guitar.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    43
+   ],
+   "ground": 8,
+   "solidHeight": 31
+  },
+  {
+   "id": "violin",
+   "kind": "thing",
+   "name": "Violin",
+   "description": "A violin with its bow",
+   "words": "music instrument sound play strings fiddle orchestra",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "violin.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    30
+   ],
+   "ground": 8.25,
+   "solidHeight": 23
+  },
+  {
+   "id": "drum",
+   "kind": "thing",
+   "name": "Drum",
+   "description": "A red drum with two sticks",
+   "words": "music instrument sound play beat band march",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "drum.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    23
+   ],
+   "ground": 10,
+   "solidHeight": 16
+  },
+  {
+   "id": "trumpet",
+   "kind": "thing",
+   "name": "Trumpet",
+   "description": "A golden trumpet",
+   "words": "music instrument sound play brass horn band fanfare",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "trumpet.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    28
+   ],
+   "ground": 13.25,
+   "solidHeight": 17
+  },
+  {
+   "id": "xylophone",
+   "kind": "thing",
+   "name": "Xylophone",
+   "description": "A xylophone with coloured bars",
+   "words": "music instrument sound play bars colours tune",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "xylophone.png"
+     ]
+    }
+   ],
+   "anchor": [
+    26,
+    19
+   ],
+   "ground": 14.5,
+   "solidHeight": 4
+  },
+  {
+   "id": "tambourine",
+   "kind": "thing",
+   "name": "Tambourine",
+   "description": "A tambourine with small bells",
+   "words": "music instrument sound play bells shake rhythm",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tambourine.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    24
+   ],
+   "ground": 8,
+   "solidHeight": 17
+  },
+  {
+   "id": "bell",
+   "kind": "thing",
+   "name": "Hand bell",
+   "description": "A golden bell",
+   "words": "music instrument sound play ring chime sound",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bell.png"
+     ]
+    },
+    {
+     "name": "Rings",
+     "fps": 12,
+     "frames": {
+      "strip": "bell-rings.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    26
+   ],
+   "ground": 8.5,
+   "solidHeight": 22
+  },
+  {
+   "id": "microphone",
+   "kind": "thing",
+   "name": "Microphone",
+   "description": "A microphone",
+   "words": "music instrument sound play sing singer song stage karaoke",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "microphone.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    25
+   ],
+   "ground": 8,
+   "solidHeight": 19
+  },
+  {
+   "id": "note",
+   "kind": "thing",
+   "name": "Music note",
+   "description": "A black music note",
+   "words": "music instrument sound play song tune melody",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "note.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    27
+   ],
+   "ground": 8,
+   "solidHeight": 21
+  },
+  {
+   "id": "slide",
+   "kind": "thing",
+   "name": "Slide",
+   "description": "A playground slide with a ladder",
+   "words": "playground park children",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "slide.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    30,
+    70
+   ],
+   "ground": [
+    -16.75,
+    -6.75,
+    41.5,
+    13.5
+   ],
+   "solidHeight": 54
+  },
+  {
+   "id": "swing",
+   "kind": "thing",
+   "name": "Swing",
+   "description": "A swing that goes to and fro",
+   "words": "playground park children",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "swing.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    41,
+    67
+   ],
+   "ground": [
+    -11.75,
+    -7.75,
+    23.25,
+    15.25
+   ],
+   "solidHeight": 54
+  },
+  {
+   "id": "seesaw",
+   "kind": "thing",
+   "name": "Seesaw",
+   "description": "A seesaw for two",
+   "words": "playground park children balance",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "seesaw.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    38,
+    37
+   ],
+   "ground": [
+    -27.5,
+    -5.5,
+    55,
+    11
+   ],
+   "solidHeight": 19
+  },
+  {
+   "id": "trampoline",
+   "kind": "thing",
+   "name": "Trampoline",
+   "description": "A trampoline to jump on",
+   "words": "playground jump bounce spring",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "trampoline.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    37,
+    34
+   ],
+   "ground": [
+    -16.75,
+    -19,
+    33.25,
+    38.25
+   ],
+   "solidHeight": 15
+  }
+ ]
+}

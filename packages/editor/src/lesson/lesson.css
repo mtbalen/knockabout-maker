@@ -1,0 +1,115 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: grouped by part, and no two of these meet */
+.bench > .lesson {
+  position: absolute;
+  z-index: 3;
+  right: calc(var(--beside) + 12px);
+  bottom: calc(var(--details) + 12px);
+  width: 264px;
+  padding: 4px 8px 10px 12px;
+  background: var(--panel);
+  border: 2px solid var(--when);
+  /* Not quite 1: Chromium leaves a black hole in a canvas under a box that hides all of it, at the wrong height. */
+  opacity: 0.99;
+}
+.bench.folded > .lesson {
+  bottom: 52px;
+}
+.bench.panes-stage > .lesson {
+  right: 12px;
+}
+.bench.panes-rulebook > .lesson {
+  right: 12px;
+  bottom: 60px;
+}
+.bench > .lesson.folded {
+  width: auto;
+  padding-bottom: 4px;
+}
+/* The game is all to be seen: the card stands beside Details, which makes room for it. */
+.bench:not(.panes-rulebook) > .lesson.playing {
+  right: var(--beside);
+  bottom: 0;
+  height: var(--details);
+  overflow: auto;
+}
+.bench:not(.panes-rulebook) > .lesson.playing.folded {
+  height: 44px;
+  padding-block: 0;
+}
+.bench:has(> .lesson.playing) > .middle > :last-child {
+  margin-right: 264px;
+}
+.bench:has(> .lesson.playing.folded) > .middle > :last-child {
+  margin-right: 172px;
+}
+.bench.folded:has(> .lesson.playing:not(.folded)) > .middle {
+  grid-template-rows: minmax(0, 1fr) var(--details);
+}
+.bench.panes-stage > .lesson.playing {
+  right: 0;
+}
+.lesson header .row {
+  flex-wrap: nowrap;
+  gap: 0;
+}
+.lesson.folded header {
+  gap: 12px;
+}
+.bench > .lesson.playing.folded {
+  width: 172px;
+}
+.lesson.playing.folded header {
+  height: 100%;
+}
+.lesson header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.lesson h2 {
+  margin: 0;
+  font: 700 var(--size-small) / 1.2 var(--font-head);
+  color: var(--when);
+}
+.lesson p {
+  margin: 0 4px 8px 0;
+  font-size: var(--size-small);
+  line-height: 1.35;
+}
+.lesson b {
+  font-weight: 700;
+}
+.lesson .nod {
+  color: var(--good);
+  font-weight: 650;
+}
+.lesson .row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+[data-lesson] {
+  outline: 2px dashed var(--when);
+  outline-offset: 2px;
+}
+.floor[data-lesson] {
+  outline-offset: -4px;
+}
+[data-lesson="strong"] {
+  outline-width: 4px;
+}
+[data-lesson][data-focus-visible],
+[data-lesson]:focus-visible {
+  outline-style: solid;
+}
+/* One column that scrolls: the card is a part of it. */
+@media (max-width: 760px) {
+  .bench > .lesson.lesson {
+    position: static;
+    width: auto;
+    height: auto;
+  }
+  .bench:has(> .lesson) > .middle > :last-child {
+    margin-right: 0;
+  }
+}

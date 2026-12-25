@@ -1,0 +1,1104 @@
+{
+  "set": "classic-top",
+  "title": "Classic from above",
+  "about": "Paddles and bricks, a space ship, a snake, cards, dice and blocks",
+  "source": "knockabout-art",
+  "style": "drawn",
+  "view": "top",
+  "density": 4,
+  "items": [
+    {
+      "id": "paddle",
+      "kind": "thing",
+      "name": "Paddle",
+      "description": "A red paddle with steel ends",
+      "words": "bat bar racket brick breaker pong player board",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["paddle.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "topDownMover",
+          "settings": {
+            "directions": "leftRight"
+          }
+        },
+        "solid"
+      ],
+      "body": [2, 2, 96, 16],
+      "anchor": [50, 10]
+    },
+    {
+      "id": "paddle-upright",
+      "kind": "thing",
+      "name": "Upright paddle",
+      "description": "A blue paddle that stands upright",
+      "words": "bat bar racket tennis pong player table",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["paddle-upright.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "topDownMover",
+          "settings": {
+            "directions": "upDown"
+          }
+        },
+        "solid"
+      ],
+      "body": [2, 2, 16, 80],
+      "anchor": [10, 42]
+    },
+    {
+      "id": "ball",
+      "kind": "thing",
+      "name": "Ball",
+      "description": "A round white ball",
+      "words": "bounce round pong brick breaker white",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["ball.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "settings": {
+            "speed": 240
+          }
+        }
+      ],
+      "body": "round",
+      "anchor": [12, 12]
+    },
+    {
+      "id": "brick-red",
+      "kind": "thing",
+      "name": "Red brick",
+      "description": "A red brick, whole or cracked",
+      "words": "block wall break red brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-red.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-red-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-orange",
+      "kind": "thing",
+      "name": "Orange brick",
+      "description": "A orange brick, whole or cracked",
+      "words": "block wall break orange brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-orange.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-orange-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-yellow",
+      "kind": "thing",
+      "name": "Yellow brick",
+      "description": "A yellow brick, whole or cracked",
+      "words": "block wall break yellow brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-yellow.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-yellow-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-green",
+      "kind": "thing",
+      "name": "Green brick",
+      "description": "A green brick, whole or cracked",
+      "words": "block wall break green brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-green.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-green-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-blue",
+      "kind": "thing",
+      "name": "Blue brick",
+      "description": "A blue brick, whole or cracked",
+      "words": "block wall break blue brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-blue.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-blue-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-purple",
+      "kind": "thing",
+      "name": "Purple brick",
+      "description": "A purple brick, whole or cracked",
+      "words": "block wall break purple brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-purple.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-purple-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-grey",
+      "kind": "thing",
+      "name": "Grey brick",
+      "description": "A grey brick, whole or cracked",
+      "words": "block wall break grey brick breaker",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-grey.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-grey-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-gold",
+      "kind": "thing",
+      "name": "Gold brick",
+      "description": "A golden brick with a star, whole or cracked",
+      "words": "block wall break gold star special bonus",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-gold.png"]
+        },
+        {
+          "name": "Cracked",
+          "frames": ["brick-gold-cracked.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "brick-steel",
+      "kind": "thing",
+      "name": "Steel brick",
+      "description": "A steel brick with rivets, too hard to break",
+      "words": "block wall hard metal strong iron",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["brick-steel.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [32, 12]
+    },
+    {
+      "id": "power-up",
+      "kind": "thing",
+      "name": "Power-up",
+      "description": "A round badge with a flash of lightning",
+      "words": "bonus extra star prize lightning fast energy",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["power-up.png"]
+        }
+      ],
+      "body": "round",
+      "anchor": [14, 14]
+    },
+    {
+      "id": "brick-wall",
+      "kind": "tiles",
+      "name": "Brick wall",
+      "description": "A wall of small bricks in red, grey and blue",
+      "words": "brick wall stone block ground floor",
+      "group": "Tiles",
+      "tile": [32, 32],
+      "columns": 3,
+      "file": "brick-wall.png",
+      "tiles": ["full", "full", "full"]
+    },
+    {
+      "id": "game-board",
+      "kind": "tiles",
+      "name": "Board squares",
+      "description": "Light and dark squares for a game board",
+      "words": "chess draughts checkers board square floor light dark",
+      "group": "Tiles",
+      "tile": [32, 32],
+      "columns": 4,
+      "file": "game-board.png",
+      "tiles": ["open", "open", "open", "open"]
+    },
+    {
+      "id": "ship",
+      "kind": "thing",
+      "name": "Ship",
+      "description": "A small white space ship that points up",
+      "words": "rocket spaceship player shoot fly fighter space hero",
+      "group": "Vehicles",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 12,
+          "frames": {
+            "strip": "ship.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": ["topDownMover"],
+      "body": [8, 6, 32, 34],
+      "anchor": [24, 24]
+    },
+    {
+      "id": "shot",
+      "kind": "thing",
+      "name": "Shot",
+      "description": "A short green beam",
+      "words": "laser bullet shoot beam zap fire",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["shot.png"]
+        }
+      ],
+      "traits": ["projectile"],
+      "anchor": [5, 11]
+    },
+    {
+      "id": "enemy-shot",
+      "kind": "thing",
+      "name": "Enemy shot",
+      "description": "A small ball of orange light",
+      "words": "laser bullet bomb shoot enemy fire",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 10,
+          "frames": {
+            "strip": "enemy-shot.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": ["projectile"],
+      "body": "round",
+      "anchor": [8, 8]
+    },
+    {
+      "id": "asteroid-large",
+      "kind": "thing",
+      "name": "Large asteroid",
+      "description": "A large brown rock with craters",
+      "words": "rock meteor stone space comet",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["asteroid-large.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "settings": {
+            "speed": 60
+          }
+        }
+      ],
+      "body": "round",
+      "anchor": [36, 36]
+    },
+    {
+      "id": "asteroid-middle",
+      "kind": "thing",
+      "name": "Asteroid",
+      "description": "A middle-sized brown rock with craters",
+      "words": "rock meteor stone space comet",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["asteroid-middle.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "settings": {
+            "speed": 60
+          }
+        }
+      ],
+      "body": "round",
+      "anchor": [24, 24]
+    },
+    {
+      "id": "asteroid-small",
+      "kind": "thing",
+      "name": "Small asteroid",
+      "description": "A small brown rock with craters",
+      "words": "rock meteor stone space comet",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["asteroid-small.png"]
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "settings": {
+            "speed": 60
+          }
+        }
+      ],
+      "body": "round",
+      "anchor": [15, 15]
+    },
+    {
+      "id": "ufo",
+      "kind": "thing",
+      "name": "Flying saucer",
+      "description": "A flying saucer with lights and a green dome",
+      "words": "ufo alien ship space enemy",
+      "group": "Vehicles",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ufo.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "pathFollower",
+          "settings": {
+            "speed": 90
+          }
+        }
+      ],
+      "body": [4, 10, 48, 20],
+      "anchor": [28, 17]
+    },
+    {
+      "id": "invader-hopper",
+      "kind": "thing",
+      "name": "Green invader",
+      "description": "A round green alien that hops",
+      "words": "alien space enemy monster invaders shoot ufo",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "invader-hopper.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": [5, 5, 26, 26],
+      "anchor": [18, 18]
+    },
+    {
+      "id": "invader-snapper",
+      "kind": "thing",
+      "name": "Pink invader",
+      "description": "A pink alien with one eye and claws",
+      "words": "alien space enemy monster invaders shoot ufo",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "invader-snapper.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": [5, 5, 26, 26],
+      "anchor": [18, 18]
+    },
+    {
+      "id": "invader-drifter",
+      "kind": "thing",
+      "name": "Purple invader",
+      "description": "A purple alien with three eyes that floats",
+      "words": "alien space enemy monster invaders shoot ufo",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "invader-drifter.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": [5, 5, 26, 26],
+      "anchor": [18, 18]
+    },
+    {
+      "id": "bang",
+      "kind": "thing",
+      "name": "Explosion",
+      "description": "A bang that grows and goes",
+      "words": "explode boom bang blast fire crash",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 14,
+          "repeats": "once",
+          "frames": {
+            "strip": "bang.png",
+            "count": 5
+          }
+        }
+      ],
+      "traits": ["fades"],
+      "body": "none",
+      "anchor": [26, 26]
+    },
+    {
+      "id": "snake-head",
+      "kind": "thing",
+      "name": "Snake head",
+      "description": "The head of a green snake, for four directions",
+      "words": "snake worm python game player green",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "facings": {
+            "sheet": "snake-head.png",
+            "columns": 1,
+            "rows": 4
+          }
+        }
+      ],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "snake-body",
+      "kind": "thing",
+      "name": "Snake body",
+      "description": "A straight piece of a green snake",
+      "words": "snake worm python game green",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["snake-body.png"]
+        },
+        {
+          "name": "Up",
+          "frames": ["snake-body-up.png"]
+        }
+      ],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "snake-bend",
+      "kind": "thing",
+      "name": "Snake bend",
+      "description": "A bent piece of a green snake, in four ways",
+      "words": "snake worm python game corner turn green",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["snake-bend.png"]
+        },
+        {
+          "name": "Left and down",
+          "frames": ["snake-bend-left-and-down.png"]
+        },
+        {
+          "name": "Left and up",
+          "frames": ["snake-bend-left-and-up.png"]
+        },
+        {
+          "name": "Right and up",
+          "frames": ["snake-bend-right-and-up.png"]
+        }
+      ],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "snake-tail",
+      "kind": "thing",
+      "name": "Snake tail",
+      "description": "The end of a green snake, for four directions",
+      "words": "snake worm python game end green",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "facings": {
+            "sheet": "snake-tail.png",
+            "columns": 1,
+            "rows": 4
+          }
+        }
+      ],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "apple",
+      "kind": "thing",
+      "name": "Apple",
+      "description": "A red apple with a leaf",
+      "words": "fruit food eat red snake",
+      "group": "Food",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["apple.png"]
+        }
+      ],
+      "anchor": [15, 16]
+    },
+    {
+      "id": "card-back",
+      "kind": "thing",
+      "name": "Card back",
+      "description": "The blue back of a card with a star",
+      "words": "card memory pair back playing hidden",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-star",
+      "kind": "thing",
+      "name": "Star card",
+      "description": "A white card with a star, face up or face down",
+      "words": "card memory pair playing star match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-star.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-star-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-heart",
+      "kind": "thing",
+      "name": "Heart card",
+      "description": "A white card with a heart, face up or face down",
+      "words": "card memory pair playing heart match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-heart.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-heart-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-moon",
+      "kind": "thing",
+      "name": "Moon card",
+      "description": "A white card with a moon, face up or face down",
+      "words": "card memory pair playing moon match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-moon.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-moon-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-sun",
+      "kind": "thing",
+      "name": "Sun card",
+      "description": "A white card with a sun, face up or face down",
+      "words": "card memory pair playing sun match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-sun.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-sun-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-leaf",
+      "kind": "thing",
+      "name": "Leaf card",
+      "description": "A white card with a leaf, face up or face down",
+      "words": "card memory pair playing leaf match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-leaf.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-leaf-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "card-drop",
+      "kind": "thing",
+      "name": "Drop card",
+      "description": "A white card with a drop, face up or face down",
+      "words": "card memory pair playing drop match",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["card-drop.png"]
+        },
+        {
+          "name": "Back",
+          "frames": ["card-drop-back.png"]
+        }
+      ],
+      "anchor": [26, 34]
+    },
+    {
+      "id": "number-tile",
+      "kind": "thing",
+      "name": "Number tile",
+      "description": "A coloured tile with a number from 0 to 9",
+      "words": "number digit count maths sum one two three four five six seven eight nine ten",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["number-tile.png"]
+        },
+        {
+          "name": "2",
+          "frames": ["number-tile-2.png"]
+        },
+        {
+          "name": "3",
+          "frames": ["number-tile-3.png"]
+        },
+        {
+          "name": "4",
+          "frames": ["number-tile-4.png"]
+        },
+        {
+          "name": "5",
+          "frames": ["number-tile-5.png"]
+        },
+        {
+          "name": "6",
+          "frames": ["number-tile-6.png"]
+        },
+        {
+          "name": "7",
+          "frames": ["number-tile-7.png"]
+        },
+        {
+          "name": "8",
+          "frames": ["number-tile-8.png"]
+        },
+        {
+          "name": "9",
+          "frames": ["number-tile-9.png"]
+        },
+        {
+          "name": "0",
+          "frames": ["number-tile-0.png"]
+        }
+      ],
+      "anchor": [18, 18]
+    },
+    {
+      "id": "nought",
+      "kind": "thing",
+      "name": "Nought",
+      "description": "A thick blue ring",
+      "words": "circle ring zero o tic tac toe noughts crosses",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["nought.png"]
+        }
+      ],
+      "anchor": [22, 22]
+    },
+    {
+      "id": "cross",
+      "kind": "thing",
+      "name": "Cross",
+      "description": "A thick red cross",
+      "words": "x tic tac toe noughts crosses wrong no",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["cross.png"]
+        }
+      ],
+      "anchor": [22, 22]
+    },
+    {
+      "id": "dice",
+      "kind": "thing",
+      "name": "Dice",
+      "description": "A white die with one to six dots, lying still or rolling",
+      "words": "die roll number board game luck cube",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["dice.png"]
+        },
+        {
+          "name": "2",
+          "frames": ["dice-2.png"]
+        },
+        {
+          "name": "3",
+          "frames": ["dice-3.png"]
+        },
+        {
+          "name": "4",
+          "frames": ["dice-4.png"]
+        },
+        {
+          "name": "5",
+          "frames": ["dice-5.png"]
+        },
+        {
+          "name": "6",
+          "frames": ["dice-6.png"]
+        },
+        {
+          "name": "Rolls",
+          "fps": 12,
+          "frames": {
+            "strip": "dice-rolls.png",
+            "count": 6
+          }
+        }
+      ],
+      "body": [8, 8, 32, 32],
+      "anchor": [24, 24]
+    },
+    {
+      "id": "maze-bug",
+      "kind": "thing",
+      "name": "Maze bug",
+      "description": "A red ladybird seen from above, for four directions",
+      "words": "ladybird beetle maze player hero eat insect",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "facings": {
+            "sheet": "maze-bug.png",
+            "columns": 1,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 10,
+          "facings": {
+            "sheet": "maze-bug-walk.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": ["topDownMover"],
+      "body": "round",
+      "anchor": [18, 18]
+    },
+    {
+      "id": "maze-ghost",
+      "kind": "thing",
+      "name": "Little ghost",
+      "description": "A small purple ghost with a curl, or pale and scared",
+      "words": "ghost spirit spook maze enemy boo chase",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "maze-ghost.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Scared",
+          "fps": 8,
+          "frames": {
+            "strip": "maze-ghost-scared.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "chaser",
+          "settings": {
+            "speed": 70
+          }
+        }
+      ],
+      "body": [8, 6, 24, 30],
+      "anchor": [20, 22]
+    },
+    {
+      "id": "dot",
+      "kind": "thing",
+      "name": "Dot",
+      "description": "A small yellow dot to collect",
+      "words": "pill point pellet small maze eat collect crumb",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["dot.png"]
+        }
+      ],
+      "body": "round",
+      "anchor": [6, 6]
+    },
+    {
+      "id": "pill",
+      "kind": "thing",
+      "name": "Power pill",
+      "description": "A pill, half red and half white",
+      "words": "pill big dot maze eat power medicine capsule",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["pill.png"]
+        }
+      ],
+      "body": "round",
+      "anchor": [12, 12]
+    },
+    {
+      "id": "block-red",
+      "kind": "thing",
+      "name": "Red block",
+      "description": "A square red block",
+      "words": "block cube square falling puzzle red brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-red.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-orange",
+      "kind": "thing",
+      "name": "Orange block",
+      "description": "A square orange block",
+      "words": "block cube square falling puzzle orange brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-orange.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-yellow",
+      "kind": "thing",
+      "name": "Yellow block",
+      "description": "A square yellow block",
+      "words": "block cube square falling puzzle yellow brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-yellow.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-green",
+      "kind": "thing",
+      "name": "Green block",
+      "description": "A square green block",
+      "words": "block cube square falling puzzle green brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-green.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-blue",
+      "kind": "thing",
+      "name": "Blue block",
+      "description": "A square blue block",
+      "words": "block cube square falling puzzle blue brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-blue.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-purple",
+      "kind": "thing",
+      "name": "Purple block",
+      "description": "A square purple block",
+      "words": "block cube square falling puzzle purple brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-purple.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    },
+    {
+      "id": "block-grey",
+      "kind": "thing",
+      "name": "Grey block",
+      "description": "A square grey block",
+      "words": "block cube square falling puzzle grey brick stack",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": ["block-grey.png"]
+        }
+      ],
+      "traits": ["solid"],
+      "anchor": [16, 16]
+    }
+  ]
+}

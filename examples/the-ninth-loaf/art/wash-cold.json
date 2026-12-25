@@ -1,0 +1,38 @@
+{
+  "id": "wash-cold",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 0.5,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 180
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "wash-cold.png",
+    "sha256": "ff6faf0d576e1e720c3ceebd2d5ece358c0fa8b318c27d3f1ba42a524f47e898",
+    "width": 320,
+    "height": 180
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 42,
+      "y": 36
+    },
+    "shape": {
+      "kind": "box",
+      "x": -30,
+      "y": -8,
+      "w": 60,
+      "h": 28
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 336,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "basket-gold.png",
+    "sha256": "fafe5e39a77fb48551fcb7f4adb9bf6574af83537ed6b8cb82ecd3e84b660a73",
+    "width": 336,
+    "height": 256
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

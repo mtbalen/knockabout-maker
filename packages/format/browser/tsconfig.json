@@ -1,0 +1,12 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"],
+    "rootDir": "..",
+    "outDir": "../dist/browser-types",
+    "tsBuildInfoFile": "../dist/browser-types/browser.tsbuildinfo"
+  },
+  "include": ["**/*.ts", "../playwright.config.ts"],
+  "references": [{ "path": ".." }]
+}

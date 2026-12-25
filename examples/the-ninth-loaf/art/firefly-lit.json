@@ -1,0 +1,38 @@
+{
+  "id": "firefly-lit",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 3,
+    "anchor": {
+      "x": 11.5,
+      "y": 11.5
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 69,
+            "h": 69
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "firefly-lit.png",
+    "sha256": "7e32291d6bc15f7a13de7b2987c96244779472ec162597621987b1d81118e74d",
+    "width": 69,
+    "height": 69
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

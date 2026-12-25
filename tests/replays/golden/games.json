@@ -1,0 +1,50 @@
+{
+  "moth": {
+    "all": "0e390152520ced3c",
+    "hashes": [
+      "a8911f435ea46291",
+      "644d37f24ad6513d",
+      "9514acd1154ae14b",
+      "50475ef356ee522a",
+      "b6682581456820bf",
+      "429952f375aef900",
+      "ce2c48e183de8106",
+      "d987a7d1ed21dd43",
+      "603dbbebf84f1b96",
+      "73ffdb3064732932"
+    ],
+    "finalHash": "73ffdb3064732932"
+  },
+  "flat room": {
+    "all": "ace81e5dfad57032",
+    "hashes": [
+      "b89c02035bcce167",
+      "d457b41d6c26141c",
+      "6c1f8d4c6f6abad8",
+      "68f49a87a80c8b45",
+      "090adacd946b1a59",
+      "10b318aba19c2a41",
+      "98b9d2f613e301c3",
+      "8a4eb79b43b387c4",
+      "e98f7bd0e6f56fd4",
+      "194d12d4e638b1bf"
+    ],
+    "finalHash": "194d12d4e638b1bf"
+  },
+  "isometric yard": {
+    "all": "5e61fa7b3263bf11",
+    "hashes": [
+      "2dd6879a33aec49a",
+      "29792a79b53c2fcd",
+      "db4dfe2cb70e72a0",
+      "bcd3a12a2004c823",
+      "67898b12cdc17ab9",
+      "2d6c805afd0cbe24",
+      "d0109f36d4c8467b",
+      "caa080e25389cf5f",
+      "43ee0ff4fe58eeeb",
+      "b480b4a6ff22c737"
+    ],
+    "finalHash": "b480b4a6ff22c737"
+  }
+}

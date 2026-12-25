@@ -1,0 +1,44 @@
+{
+  "flat crowd": {
+    "all": "463c9d1fd602f4d0",
+    "hashes": [
+      "3605fd47c3b916c8",
+      "249128b8c886384f",
+      "f68b9732c02b769b",
+      "c8ae481e2936970a",
+      "fc5b5bbe3f297fba",
+      "cc8c47190c7ec736",
+      "31a3f38518f09c4a",
+      "4fee10b869adb97f",
+      "f9e213e2444abccc",
+      "af27b0337477360b",
+      "ade2e81d8c02028d",
+      "63d2c36558b384da",
+      "e88507e949362010",
+      "7d0a0e52d4943cd9",
+      "8e38cc01d50a12b5"
+    ],
+    "finalHash": "8e38cc01d50a12b5"
+  },
+  "isometric crowd": {
+    "all": "c8491bd1b40e336f",
+    "hashes": [
+      "7a66455cb5e0f097",
+      "a39f903ee8515ce5",
+      "de16f60a7418d686",
+      "75f158bc5c559578",
+      "5aff0d02b8ce530f",
+      "4bf20376f1d81ab5",
+      "b8dcf6fcb8ac343f",
+      "9377b0134249ec9b",
+      "697238b47e9caa3b",
+      "f6ac7987defa6b63",
+      "a7032560ba582f61",
+      "fbb974082d5b2110",
+      "5948f86f238b63e4",
+      "a02cdbb9f07b86b6",
+      "39238f12efba610f"
+    ],
+    "finalHash": "39238f12efba610f"
+  }
+}

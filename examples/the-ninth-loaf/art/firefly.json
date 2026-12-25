@@ -1,0 +1,120 @@
+{
+  "id": "firefly",
+  "thing": "Firefly",
+  "look": {
+    "name": "fly",
+    "madeFor": "flat",
+    "fps": 14,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 6,
+      "y": 6
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 5
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 48,
+            "h": 44
+          },
+          {
+            "x": 48,
+            "y": 0,
+            "w": 48,
+            "h": 44
+          },
+          {
+            "x": 96,
+            "y": 0,
+            "w": 48,
+            "h": 44
+          },
+          {
+            "x": 144,
+            "y": 0,
+            "w": 48,
+            "h": 44
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "firefly.webp",
+    "bytes": 990,
+    "sha256": "08f7ecc8492f317fe0a7eaef50e0b60b709c86db115ed054c686b22f10087874",
+    "width": 192,
+    "height": 44,
+    "drawnAs": {
+      "file": "firefly.png",
+      "sha256": "43792d5769f2551ce75899100c3b643cf7a6c60855270df6cf2ae5b3132d3916"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Firefly",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "e577c85c11aa4d45c83468beabff7f823fc15e7a9091e8f058bde5e5c36f830e"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "e010a6d88af39628146e61887a472b45f0548075e06366decbc887c26c33d513"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "359b52c91084acfa1fbf7c12e453623a9452134a050510bbb810d2caa266427e"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "4eb3bbf65dffd47a33727dace9e3f7cbb30e022631e891dc44a860b442cf97c6"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "56a00dc87e7677ce226108fbd0b20a6184599d16b2a0ed6e9ace4e95571c57e6"
+      },
+      {
+        "file": "tools/render/models/loaf-cellar.mjs",
+        "sha256": "deb5584aa094a30eae133f3a52d5ec7586fe0c0d5850029a7aa61898ca76e486"
+      },
+      {
+        "file": "tools/render/models/loaf-murk.mjs",
+        "sha256": "8d60a73a370b5e582ef31364a28f99e44797bc0fc09b3b04204b762db8a5e544"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "2ed69510a45024d7e49dc0773546cb3620f43c53c0ef719f8befc51981af86e7"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "none"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/model" },
+    { "path": "packages/format" },
+    { "path": "packages/format/browser" },
+    { "path": "packages/runtime/src/view" },
+    { "path": "packages/runtime/src/sim" },
+    { "path": "packages/runtime" },
+    { "path": "packages/runtime/browser/input" },
+    { "path": "packages/runtime/browser/render" },
+    { "path": "packages/store" },
+    { "path": "packages/soundmaker" },
+    { "path": "packages/player" },
+    { "path": "packages/player/build" },
+    { "path": "packages/exporter" },
+    { "path": "packages/exporter/build" },
+    { "path": "packages/editor" },
+    { "path": "tools/shelf" },
+    { "path": "tests" },
+    { "path": "examples" },
+    { "path": "tests/play" }
+  ]
+}

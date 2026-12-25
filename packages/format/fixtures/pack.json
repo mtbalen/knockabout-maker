@@ -1,0 +1,211 @@
+{
+  "format": 1,
+  "id": "rooms-and-dungeons",
+  "revision": 3,
+  "title": "Rooms and dungeons",
+  "view": "isometric",
+  "style": "rendered",
+  "sources": [
+    {
+      "id": "kaykit-dungeon-remastered",
+      "title": "KayKit Dungeon Pack Remastered",
+      "author": {
+        "name": "Kay Lousberg",
+        "url": "https://kaylousberg.com"
+      },
+      "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "knockabout-sounds",
+      "title": "Sounds made for Knockabout",
+      "author": {
+        "name": "Knockabout",
+        "url": "https://example.org/knockabout"
+      },
+      "sourceUrl": "https://example.org/knockabout/sounds",
+      "licence": "CC0-1.0"
+    },
+    {
+      "id": "example-ofl-font",
+      "title": "An example font",
+      "author": {
+        "name": "An example designer",
+        "url": "https://example.org/designer"
+      },
+      "sourceUrl": "https://example.org/font",
+      "licence": "OFL-1.1",
+      "licenceText": "Copyright 2026 An example designer. SIL Open Font License, Version 1.1. The whole text goes here."
+    }
+  ],
+  "items": [
+    {
+      "id": "crate-oak",
+      "revision": 1,
+      "kind": "thing",
+      "name": "Oak crate",
+      "description": "A square wooden crate with iron corners",
+      "tags": ["crate", "box", "wood"],
+      "view": "isometric",
+      "style": "rendered",
+      "source": "kaykit-dungeon-remastered",
+      "files": [
+        {
+          "id": "a_crate_oak",
+          "kind": "image",
+          "file": "assets/444415aa6bad51e8d962a4becb7cab8c30aef5d073021cece3d23080b46d4c28.png",
+          "bytes": 2210,
+          "width": 256,
+          "height": 288
+        }
+      ],
+      "changes": ["rendered from the model", "trimmed"],
+      "thing": {
+        "id": "t_crate",
+        "name": "Oak crate",
+        "kind": "picture",
+        "looks": [
+          {
+            "id": "k_usual",
+            "name": "Usual",
+            "madeFor": "isometric",
+            "facings": [
+              {
+                "frames": [
+                  {
+                    "image": "a_crate_oak",
+                    "x": 0,
+                    "y": 0,
+                    "w": 256,
+                    "h": 288
+                  }
+                ]
+              }
+            ],
+            "fps": 0,
+            "repeats": "loop",
+            "anchor": {
+              "x": 32,
+              "y": 56
+            },
+            "shape": {
+              "kind": "box",
+              "x": -16,
+              "y": -16,
+              "w": 32,
+              "h": 32
+            },
+            "solidHeight": 32
+          }
+        ],
+        "traits": [
+          {
+            "type": "solid",
+            "on": true,
+            "settings": {}
+          }
+        ],
+        "values": []
+      }
+    },
+    {
+      "id": "floor-flagstone",
+      "revision": 2,
+      "kind": "tiles",
+      "name": "Flagstone floor",
+      "description": "Grey stone floor in one tile",
+      "tags": ["floor", "stone"],
+      "view": "isometric",
+      "style": "rendered",
+      "source": "kaykit-dungeon-remastered",
+      "files": [
+        {
+          "id": "a_floor_flagstone",
+          "kind": "image",
+          "file": "assets/8751ddde0072702cebd8d5647246026ef3d234a8e57af9863b5003783f662fb6.png",
+          "bytes": 3120,
+          "width": 256,
+          "height": 128
+        }
+      ],
+      "changes": ["rendered from the model"],
+      "tileset": {
+        "id": "u_flagstone",
+        "name": "Flagstone floor",
+        "image": "a_floor_flagstone",
+        "view": "isometric",
+        "tileWidth": 256,
+        "tileHeight": 128,
+        "margin": 0,
+        "spacing": 0,
+        "tiles": [
+          {
+            "shape": "open",
+            "height": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "crate-knock",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Knock on wood",
+      "description": "One short wooden knock",
+      "tags": ["wood", "hit", "crate"],
+      "style": "plain",
+      "source": "knockabout-sounds",
+      "files": [
+        {
+          "id": "a_crate_knock",
+          "kind": "sound",
+          "file": "assets/50e83d30415873881528ee85bb2aecc0f05aae9bcb607b94c31ed9f2047092dc.wav",
+          "bytes": 22094,
+          "seconds": 0.25
+        }
+      ],
+      "changes": []
+    },
+    {
+      "id": "dungeon-loop",
+      "revision": 1,
+      "kind": "music",
+      "name": "Under the hill",
+      "description": "A slow, quiet tune that repeats",
+      "tags": ["calm", "mysterious"],
+      "style": "plain",
+      "source": "knockabout-sounds",
+      "files": [
+        {
+          "id": "a_dungeon_loop",
+          "kind": "music",
+          "file": "assets/040607f8e40555836109848a3fc4cbf17b76a6ea2ad0470e690a94f2fa604506.mp3",
+          "bytes": 648000,
+          "seconds": 40.5,
+          "loopStart": 0.25,
+          "loopEnd": 40.25
+        }
+      ],
+      "changes": ["wrapped so that it loops"]
+    },
+    {
+      "id": "plain-letters",
+      "revision": 1,
+      "kind": "font",
+      "name": "Plain letters",
+      "description": "Clear letters for long text",
+      "tags": ["letters"],
+      "style": "plain",
+      "source": "example-ofl-font",
+      "files": [
+        {
+          "id": "a_plain_letters",
+          "kind": "font",
+          "file": "assets/be66055a8a915006e4bed98b5c7557cb7ed83b243d2cc4fb707fcf267ff65deb.ttf",
+          "bytes": 54000
+        }
+      ],
+      "changes": []
+    }
+  ]
+}

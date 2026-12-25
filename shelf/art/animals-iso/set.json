@@ -1,0 +1,6166 @@
+{
+ "set": "animals-iso",
+ "title": "Animals isometric",
+ "about": "Pets, farm animals, wild animals, birds, insects and whoever lives in the sea",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "cat",
+   "kind": "thing",
+   "name": "Cat",
+   "description": "A grey striped cat",
+   "words": "animal pet kitten meow",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "cat.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "cat-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "cat-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cat-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    47
+   ],
+   "ground": 6.5,
+   "solidHeight": 30
+  },
+  {
+   "id": "dog",
+   "kind": "thing",
+   "name": "Dog",
+   "description": "A friendly brown dog",
+   "words": "animal pet puppy woof",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "dog.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "dog-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "dog-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dog-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    38
+   ],
+   "ground": 7,
+   "solidHeight": 27
+  },
+  {
+   "id": "fish",
+   "kind": "thing",
+   "name": "Fish",
+   "description": "A green fish with violet spots and fins",
+   "words": "animal sea swim water goldfish pet",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "facings": {
+      "sheet": "fish.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "fish-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "fish-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fish-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    40,
+    39
+   ],
+   "ground": 9,
+   "solidHeight": 22
+  },
+  {
+   "id": "gull",
+   "kind": "thing",
+   "name": "Gull",
+   "description": "A white sea bird with grey wings",
+   "words": "animal bird seagull sea fly beach",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "facings": {
+      "sheet": "gull.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "gull-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gull-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    52
+   ],
+   "ground": 8,
+   "solidHeight": 17
+  },
+  {
+   "id": "crab",
+   "kind": "thing",
+   "name": "Crab",
+   "description": "A red crab that lifts its claws",
+   "words": "animal sea beach claws pinch enemy",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "crab.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "facings": {
+      "sheet": "crab-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "crab-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "crab-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "crab-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    48
+   ],
+   "ground": 10.75,
+   "solidHeight": 22
+  },
+  {
+   "id": "lobster",
+   "kind": "thing",
+   "name": "Lobster",
+   "description": "An orange lobster with big claws and long feelers",
+   "words": "animal sea ocean claws pinch enemy shellfish crayfish",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "lobster.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "lobster-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "lobster-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "lobster-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "lobster-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 26,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    45,
+    50
+   ],
+   "ground": 15.25,
+   "solidHeight": 24
+  },
+  {
+   "id": "cow",
+   "kind": "thing",
+   "name": "Cow",
+   "description": "A black and white cow",
+   "words": "animal farm milk moo",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "cow.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "cow-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "cow-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "cow-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    44,
+    58
+   ],
+   "ground": 15.75,
+   "solidHeight": 39
+  },
+  {
+   "id": "horse",
+   "kind": "thing",
+   "name": "Horse",
+   "description": "A brown horse with a dark mane",
+   "words": "animal farm pony ride",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "horse.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "horse-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "horse-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "horse-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    51,
+    76
+   ],
+   "ground": 15,
+   "solidHeight": 58
+  },
+  {
+   "id": "unicorn",
+   "kind": "thing",
+   "name": "Unicorn",
+   "description": "A white horse with a golden horn and a pink mane",
+   "words": "animal magic horse pony fairy pink horn",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "unicorn.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "unicorn-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "unicorn-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "unicorn-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    51,
+    88
+   ],
+   "ground": 15,
+   "solidHeight": 61
+  },
+  {
+   "id": "pig",
+   "kind": "thing",
+   "name": "Pig",
+   "description": "A round pink pig",
+   "words": "animal farm piggy oink",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "pig.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "pig-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "pig-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pig-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    38
+   ],
+   "ground": 7.5,
+   "solidHeight": 21
+  },
+  {
+   "id": "sheep",
+   "kind": "thing",
+   "name": "Sheep",
+   "description": "A woolly sheep with a dark face",
+   "words": "animal farm lamb wool baa",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "sheep.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 14,
+     "facings": {
+      "sheet": "sheep-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "sheep-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "sheep-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 45,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    40
+   ],
+   "ground": 7.25,
+   "solidHeight": 25
+  },
+  {
+   "id": "goat",
+   "kind": "thing",
+   "name": "Goat",
+   "description": "A cream goat with horns and a beard",
+   "words": "animal farm billy horns milk",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "goat.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "facings": {
+      "sheet": "goat-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "goat-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "goat-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    47
+   ],
+   "ground": 8.75,
+   "solidHeight": 37
+  },
+  {
+   "id": "chicken",
+   "kind": "thing",
+   "name": "Chicken",
+   "description": "A white hen with a red comb",
+   "words": "animal farm hen bird egg cluck rooster",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "chicken.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "facings": {
+      "sheet": "chicken-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "chicken-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "chicken-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    31
+   ],
+   "ground": 6.25,
+   "solidHeight": 23
+  },
+  {
+   "id": "duck",
+   "kind": "thing",
+   "name": "Duck",
+   "description": "A white duck",
+   "words": "animal farm bird pond quack",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "duck.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "facings": {
+      "sheet": "duck-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "duck-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "duck-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    21,
+    29
+   ],
+   "ground": 6.25,
+   "solidHeight": 20
+  },
+  {
+   "id": "goose",
+   "kind": "thing",
+   "name": "Goose",
+   "description": "A white goose with a long neck",
+   "words": "animal farm bird honk swan",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "goose.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "facings": {
+      "sheet": "goose-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "goose-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "goose-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    43
+   ],
+   "ground": 8,
+   "solidHeight": 33
+  },
+  {
+   "id": "penguin",
+   "kind": "thing",
+   "name": "Penguin",
+   "description": "A blue and white penguin that waddles",
+   "words": "animal bird snow ice cold",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "penguin.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "penguin-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "penguin-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "penguin-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "penguin-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 26,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    37
+   ],
+   "ground": 8,
+   "solidHeight": 30
+  },
+  {
+   "id": "eagle",
+   "kind": "thing",
+   "name": "Eagle",
+   "description": "A brown eagle with a white head",
+   "words": "animal bird fly hawk prey",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "facings": {
+      "sheet": "eagle.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "eagle-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "eagle-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 100,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    43,
+    69
+   ],
+   "ground": 11.75,
+   "solidHeight": 23
+  },
+  {
+   "id": "parrot",
+   "kind": "thing",
+   "name": "Parrot",
+   "description": "A red parrot with blue and yellow wings",
+   "words": "animal bird pirate jungle pet fly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "facings": {
+      "sheet": "parrot.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "parrot-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "parrot-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    44
+   ],
+   "ground": 7.25,
+   "solidHeight": 14
+  },
+  {
+   "id": "songbird",
+   "kind": "thing",
+   "name": "Little bird",
+   "description": "A small blue bird with an orange belly",
+   "words": "animal bird robin fly tweet sing sparrow",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "facings": {
+      "sheet": "songbird.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "songbird-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "songbird-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    37
+   ],
+   "ground": 5.75,
+   "solidHeight": 11
+  },
+  {
+   "id": "rabbit",
+   "kind": "thing",
+   "name": "Rabbit",
+   "description": "A small rabbit with long ears",
+   "words": "animal bunny hop pet forest",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "rabbit.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "rabbit-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "rabbit-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "rabbit-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    30
+   ],
+   "ground": 7.25,
+   "solidHeight": 24
+  },
+  {
+   "id": "hamster",
+   "kind": "thing",
+   "name": "Hamster",
+   "description": "A round golden hamster",
+   "words": "animal pet guinea pig small",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "hamster.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "hamster-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "hamster-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "hamster-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    24
+   ],
+   "ground": 7.25,
+   "solidHeight": 15
+  },
+  {
+   "id": "mouse",
+   "kind": "thing",
+   "name": "Mouse",
+   "description": "A small grey mouse with big ears",
+   "words": "animal rat pet cheese small squeak",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "mouse.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "mouse-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "mouse-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mouse-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 60,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    31
+   ],
+   "ground": 7.25,
+   "solidHeight": 19
+  },
+  {
+   "id": "squirrel",
+   "kind": "thing",
+   "name": "Squirrel",
+   "description": "A red squirrel with a bushy tail",
+   "words": "animal forest nut tree",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "squirrel.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "squirrel-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "squirrel-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "squirrel-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 70,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    40
+   ],
+   "ground": 7.25,
+   "solidHeight": 28
+  },
+  {
+   "id": "hedgehog",
+   "kind": "thing",
+   "name": "Hedgehog",
+   "description": "A small hedgehog with brown spines",
+   "words": "animal forest garden spiky prickly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "hedgehog.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "hedgehog-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "hedgehog-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "hedgehog-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    27
+   ],
+   "ground": 7.25,
+   "solidHeight": 18
+  },
+  {
+   "id": "fox",
+   "kind": "thing",
+   "name": "Fox",
+   "description": "An orange fox with a white-tipped tail",
+   "words": "animal forest clever red",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "fox.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "fox-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "fox-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fox-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    45
+   ],
+   "ground": 8,
+   "solidHeight": 27
+  },
+  {
+   "id": "deer",
+   "kind": "thing",
+   "name": "Deer",
+   "description": "A deer with antlers",
+   "words": "animal forest stag reindeer",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "deer.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 14,
+     "facings": {
+      "sheet": "deer-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "deer-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "deer-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    67
+   ],
+   "ground": 10.25,
+   "solidHeight": 52
+  },
+  {
+   "id": "wolf",
+   "kind": "thing",
+   "name": "Wolf",
+   "description": "A grey wolf with yellow eyes",
+   "words": "animal forest enemy monster howl bad",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "wolf.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "facings": {
+      "sheet": "wolf-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "wolf-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "wolf-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "wolf-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 90
+     }
+    }
+   ],
+   "anchor": [
+    50,
+    54
+   ],
+   "ground": 10.75,
+   "solidHeight": 35
+  },
+  {
+   "id": "bear",
+   "kind": "thing",
+   "name": "Bear",
+   "description": "A huge brown bear",
+   "words": "animal forest boss big enemy growl",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "bear.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "bear-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "bear-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "bear-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "bear-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 60
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    65
+   ],
+   "ground": 11.5,
+   "solidHeight": 38
+  },
+  {
+   "id": "panda",
+   "kind": "thing",
+   "name": "Panda",
+   "description": "A black and white panda",
+   "words": "animal bear bamboo zoo cute",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "panda.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "panda-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "panda-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "panda-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    45
+   ],
+   "ground": 8,
+   "solidHeight": 29
+  },
+  {
+   "id": "koala",
+   "kind": "thing",
+   "name": "Koala",
+   "description": "A grey koala with big round ears",
+   "words": "animal bear zoo tree cute",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "koala.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "koala-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "koala-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "koala-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    32
+   ],
+   "ground": 7.25,
+   "solidHeight": 22
+  },
+  {
+   "id": "tiger",
+   "kind": "thing",
+   "name": "Tiger",
+   "description": "An orange tiger with black stripes",
+   "words": "animal cat jungle zoo wild roar",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "tiger.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "tiger-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "tiger-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "tiger-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "tiger-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 80
+     }
+    }
+   ],
+   "anchor": [
+    45,
+    54
+   ],
+   "ground": 10,
+   "solidHeight": 31
+  },
+  {
+   "id": "lion",
+   "kind": "thing",
+   "name": "Lion",
+   "description": "A golden lion with a brown mane",
+   "words": "animal cat jungle zoo wild roar king",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "lion.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "lion-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "lion-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "lion-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "lion-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 80
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    55
+   ],
+   "ground": 10,
+   "solidHeight": 35
+  },
+  {
+   "id": "elephant",
+   "kind": "thing",
+   "name": "Elephant",
+   "description": "A big grey elephant with tusks",
+   "words": "animal zoo jungle trunk africa",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "elephant.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 6,
+     "facings": {
+      "sheet": "elephant-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "elephant-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "elephant-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 45,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    72
+   ],
+   "ground": 12.75,
+   "solidHeight": 42
+  },
+  {
+   "id": "giraffe",
+   "kind": "thing",
+   "name": "Giraffe",
+   "description": "A tall giraffe with brown spots",
+   "words": "animal zoo africa long neck",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "giraffe.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "giraffe-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "giraffe-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "giraffe-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 60,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    36,
+    87
+   ],
+   "ground": 10.5,
+   "solidHeight": 70
+  },
+  {
+   "id": "zebra",
+   "kind": "thing",
+   "name": "Zebra",
+   "description": "A black and white striped zebra",
+   "words": "animal zoo africa horse stripes",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "zebra.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "facings": {
+      "sheet": "zebra-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "zebra-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "zebra-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    38,
+    67
+   ],
+   "ground": 13.75,
+   "solidHeight": 50
+  },
+  {
+   "id": "monkey",
+   "kind": "thing",
+   "name": "Monkey",
+   "description": "A brown monkey with long arms and a curled tail",
+   "words": "animal jungle zoo ape banana chimp",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "monkey.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "monkey-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "monkey-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "monkey-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "monkey-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 60,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    46
+   ],
+   "ground": 7.25,
+   "solidHeight": 37
+  },
+  {
+   "id": "gorilla",
+   "kind": "thing",
+   "name": "Gorilla",
+   "description": "A big dark gorilla",
+   "words": "animal ape monkey jungle zoo strong",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "gorilla.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "gorilla-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "gorilla-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "gorilla-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gorilla-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 50
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    56
+   ],
+   "ground": 8.5,
+   "solidHeight": 39
+  },
+  {
+   "id": "kangaroo",
+   "kind": "thing",
+   "name": "Kangaroo",
+   "description": "A brown kangaroo that leaps",
+   "words": "animal zoo hop jump australia pouch",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "kangaroo.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "kangaroo-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "kangaroo-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "kangaroo-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 80,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    47,
+    69
+   ],
+   "ground": 9,
+   "solidHeight": 49
+  },
+  {
+   "id": "camel",
+   "kind": "thing",
+   "name": "Camel",
+   "description": "A yellow camel with two humps",
+   "words": "animal desert zoo hump sand",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "camel.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "camel-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "camel-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "camel-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    36,
+    65
+   ],
+   "ground": 13,
+   "solidHeight": 43
+  },
+  {
+   "id": "crocodile",
+   "kind": "thing",
+   "name": "Crocodile",
+   "description": "A long green crocodile",
+   "words": "animal alligator river swamp enemy teeth",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "crocodile.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "crocodile-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "crocodile-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "crocodile-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "crocodile-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 40
+     }
+    }
+   ],
+   "anchor": [
+    53,
+    47
+   ],
+   "ground": 9.5,
+   "solidHeight": 17
+  },
+  {
+   "id": "snake",
+   "kind": "thing",
+   "name": "Snake",
+   "description": "A green snake that winds along",
+   "words": "animal cobra python viper hiss enemy poison",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "snake.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "facings": {
+      "sheet": "snake-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "snake-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "snake-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snake-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 40
+     }
+    }
+   ],
+   "anchor": [
+    40,
+    29
+   ],
+   "ground": 11.75,
+   "solidHeight": 13
+  },
+  {
+   "id": "frog",
+   "kind": "thing",
+   "name": "Frog",
+   "description": "A green frog that hops",
+   "words": "animal toad pond hop jump water",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "frog.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "frog-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "frog-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "frog-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    36
+   ],
+   "ground": 9,
+   "solidHeight": 18
+  },
+  {
+   "id": "turtle",
+   "kind": "thing",
+   "name": "Turtle",
+   "description": "A turtle with a green shell",
+   "words": "animal tortoise shell slow sea pond",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "turtle.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "turtle-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "turtle-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "turtle-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 24,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    30
+   ],
+   "ground": 7.25,
+   "solidHeight": 16
+  },
+  {
+   "id": "snail",
+   "kind": "thing",
+   "name": "Snail",
+   "description": "A snail with a round shell",
+   "words": "animal slow shell garden slime",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "snail.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "snail-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "snail-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snail-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 12,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    37
+   ],
+   "ground": 10,
+   "solidHeight": 22
+  },
+  {
+   "id": "ladybird",
+   "kind": "thing",
+   "name": "Ladybird",
+   "description": "A red ladybird with black spots",
+   "words": "animal ladybug beetle insect bug",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "ladybird.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "facings": {
+      "sheet": "ladybird-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "ladybird-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ladybird-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 26,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    23
+   ],
+   "ground": 8,
+   "solidHeight": 11
+  },
+  {
+   "id": "ant",
+   "kind": "thing",
+   "name": "Ant",
+   "description": "A red ant with six legs",
+   "words": "animal insect bug small worker garden",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "ant.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "ant-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "ant-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ant-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    33
+   ],
+   "ground": 10.75,
+   "solidHeight": 19
+  },
+  {
+   "id": "slug",
+   "kind": "thing",
+   "name": "Slug",
+   "description": "An orange slug with eyes on stalks",
+   "words": "animal slow slime garden snail worm",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "slug.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "slug-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "slug-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "slug-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 12,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    35
+   ],
+   "ground": 12.5,
+   "solidHeight": 20
+  },
+  {
+   "id": "spider",
+   "kind": "thing",
+   "name": "Spider",
+   "description": "A purple spider with yellow eyes",
+   "words": "animal web insect creepy enemy monster legs",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "spider.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 13,
+     "facings": {
+      "sheet": "spider-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "spider-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "spider-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "spider-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 50
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    35
+   ],
+   "ground": 11.75,
+   "solidHeight": 19
+  },
+  {
+   "id": "bee",
+   "kind": "thing",
+   "name": "Bee",
+   "description": "A cross bee",
+   "words": "animal wasp insect fly sting enemy buzz",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 16,
+     "facings": {
+      "sheet": "bee.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "bee-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 70
+     }
+    }
+   ],
+   "anchor": [
+    21,
+    43
+   ],
+   "ground": 8,
+   "solidHeight": 19
+  },
+  {
+   "id": "butterfly",
+   "kind": "thing",
+   "name": "Butterfly",
+   "description": "An orange butterfly",
+   "words": "animal insect fly flower garden pretty moth",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "facings": {
+      "sheet": "butterfly.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "butterfly-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    46
+   ],
+   "ground": 7.25,
+   "solidHeight": 10
+  },
+  {
+   "id": "shark",
+   "kind": "thing",
+   "name": "Shark",
+   "description": "A grey shark with sharp teeth",
+   "words": "animal fish sea enemy danger teeth jaws",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "shark.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 7,
+     "facings": {
+      "sheet": "shark-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "shark-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "shark-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "shark-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 90
+     }
+    }
+   ],
+   "anchor": [
+    59,
+    66
+   ],
+   "ground": 16,
+   "solidHeight": 27
+  },
+  {
+   "id": "whale",
+   "kind": "thing",
+   "name": "Whale",
+   "description": "A huge blue whale",
+   "words": "animal sea big ocean fish",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "whale.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 6,
+     "facings": {
+      "sheet": "whale-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "whale-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "whale-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    71,
+    65
+   ],
+   "ground": 23.5,
+   "solidHeight": 33
+  },
+  {
+   "id": "dolphin",
+   "kind": "thing",
+   "name": "Dolphin",
+   "description": "A light blue dolphin",
+   "words": "animal sea ocean jump swim friendly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "facings": {
+      "sheet": "dolphin.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "facings": {
+      "sheet": "dolphin-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "dolphin-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dolphin-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    54,
+    46
+   ],
+   "ground": 15,
+   "solidHeight": 21
+  },
+  {
+   "id": "octopus",
+   "kind": "thing",
+   "name": "Octopus",
+   "description": "A purple octopus with eight arms",
+   "words": "animal sea squid arms ocean tentacles",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "octopus.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "octopus-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "octopus-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "octopus-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    38
+   ],
+   "ground": 11.75,
+   "solidHeight": 33
+  },
+  {
+   "id": "jellyfish",
+   "kind": "thing",
+   "name": "Jellyfish",
+   "description": "A pink jellyfish that floats",
+   "words": "animal sea sting ocean float",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "facings": {
+      "sheet": "jellyfish.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "jellyfish-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "jellyfish-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 30,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    21,
+    46
+   ],
+   "ground": 9,
+   "solidHeight": 34
+  },
+  {
+   "id": "seal",
+   "kind": "thing",
+   "name": "Seal",
+   "description": "A grey seal with a white face",
+   "words": "animal sea ice snow sea lion zoo",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "seal.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "seal-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "seal-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "seal-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 24,
+      "startAngle": "random"
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    35
+   ],
+   "ground": 8,
+   "solidHeight": 20
+  }
+ ]
+}

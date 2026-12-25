@@ -1,0 +1,38 @@
+{
+  "id": "lamp-light",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 0.5,
+    "anchor": {
+      "x": 95,
+      "y": 71.25
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 95,
+            "h": 71
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "lamp-light.png",
+    "sha256": "170022b18f4ca6969a3a69512ba9305c303465e9baa8b008d8a2d556d57d6dda",
+    "width": 95,
+    "height": 71
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

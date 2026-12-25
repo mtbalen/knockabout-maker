@@ -1,0 +1,30 @@
+{
+  "file": "cellar.mp3",
+  "name": "Theme 12",
+  "from": "ninja-adventure/musics/theme-12.ogg",
+  "fromSha256": "16200b1a8f1d17aa45cf92b12db9c56bf03257dde1285435dbb1857edd5350f2",
+  "sha256": "45c1fb63433cbbd808863d14b35364b609454f153329e66535914ecd4452358b",
+  "bytes": 1115552,
+  "loopStart": 0.25,
+  "loopEnd": 69.39374149659864,
+  "seconds": 69.64374149659864,
+  "change": "Made an MP3, wrapped so that it goes round smoothly. Mixed: [0]volume=0.5",
+  "source": {
+    "schema": 1,
+    "id": "superpowers",
+    "title": "Superpowers Asset Packs (2D, sound, music)",
+    "author": "Pixel-boy (Sparklin Labs)",
+    "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "licence": "CC0-1.0",
+    "evidence": {
+      "file": "LICENSE.txt",
+      "quote": "CC0 1.0 Universal",
+      "found_in_archive": true
+    },
+    "retrieved": "2026-12-24",
+    "method": "GitHub API tarball",
+    "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+    "archive_sha256": "3b2e8168dc031f8f1052773b84ae03af7320fd3766557784f76fe3ed773a335c",
+    "archive_bytes": 85950119
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 42,
+      "y": 36
+    },
+    "shape": {
+      "kind": "box",
+      "x": -30,
+      "y": -8,
+      "w": 60,
+      "h": 28
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 336,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "basket-gold-half.png",
+    "sha256": "8b4a69e88f9276d9ec0d0da87e49a89af362db22169378ce648169a5b5fe2072",
+    "width": 336,
+    "height": 256
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

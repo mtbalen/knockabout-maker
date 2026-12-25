@@ -1,0 +1,995 @@
+{
+ "set": "city-iso",
+ "title": "Town and street isometric",
+ "about": "Houses, shops, a school and a hospital, and what stands along the street",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "school",
+   "kind": "thing",
+   "name": "School",
+   "description": "A red school with a clock and a bell",
+   "words": "learn teacher class pupils building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "school.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    121,
+    163
+   ],
+   "ground": [
+    -83.5,
+    -32.5,
+    167,
+    81.5
+   ],
+   "solidHeight": 153
+  },
+  {
+   "id": "hospital",
+   "kind": "thing",
+   "name": "Hospital",
+   "description": "A white hospital with a green cross",
+   "words": "doctor nurse ill sick ambulance health building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hospital.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    106,
+    189
+   ],
+   "ground": [
+    -66.5,
+    -34.5,
+    133,
+    90.25
+   ],
+   "solidHeight": 168
+  },
+  {
+   "id": "fire-station",
+   "kind": "thing",
+   "name": "Fire station",
+   "description": "A red fire station with two big gates",
+   "words": "firefighter fire engine garage rescue building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fire-station.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    109,
+    163
+   ],
+   "ground": [
+    -69.5,
+    -34.5,
+    139,
+    69.5
+   ],
+   "solidHeight": 170
+  },
+  {
+   "id": "police-station",
+   "kind": "thing",
+   "name": "Police station",
+   "description": "A blue and white police station",
+   "words": "cop police officer law jail building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "police-station.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    96,
+    152
+   ],
+   "ground": [
+    -59.5,
+    -31.5,
+    119,
+    72.5
+   ],
+   "solidHeight": 104
+  },
+  {
+   "id": "prison",
+   "kind": "thing",
+   "name": "Prison",
+   "description": "A grey prison with bars in its windows",
+   "words": "jail cell bars robber locked building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "prison.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    119,
+    169
+   ],
+   "ground": [
+    -87,
+    -26,
+    174,
+    57
+   ],
+   "solidHeight": 138
+  },
+  {
+   "id": "factory",
+   "kind": "thing",
+   "name": "Factory",
+   "description": "A factory with chimneys that smoke",
+   "words": "work machines smoke chimney industry building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "factory.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    107,
+    224
+   ],
+   "ground": [
+    -67.5,
+    -34.5,
+    135,
+    69.5
+   ],
+   "solidHeight": 181
+  },
+  {
+   "id": "greengrocer",
+   "kind": "thing",
+   "name": "Greengrocer",
+   "description": "A shop for fruit and vegetables",
+   "words": "shop store buy fruit vegetables apple supermarket building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "greengrocer.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    100,
+    162
+   ],
+   "ground": [
+    -53.5,
+    -32.5,
+    107,
+    65.75
+   ],
+   "solidHeight": 116
+  },
+  {
+   "id": "toy-shop",
+   "kind": "thing",
+   "name": "Toy shop",
+   "description": "A shop full of toys",
+   "words": "shop store buy toys present play building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toy-shop.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    100,
+    162
+   ],
+   "ground": [
+    -53.5,
+    -32.5,
+    107,
+    65.75
+   ],
+   "solidHeight": 116
+  },
+  {
+   "id": "sweet-shop",
+   "kind": "thing",
+   "name": "Sweet shop",
+   "description": "A pink shop for sweets",
+   "words": "shop store buy candy sweets lollipop chocolate building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sweet-shop.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    100,
+    162
+   ],
+   "ground": [
+    -53.5,
+    -32.5,
+    107,
+    65.75
+   ],
+   "solidHeight": 116
+  },
+  {
+   "id": "house-shop",
+   "kind": "thing",
+   "name": "Corner house",
+   "description": "A brick house at the corner of a street",
+   "words": "flats home shop building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "house-shop.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    114,
+    188
+   ],
+   "ground": [
+    -50.25,
+    -56.5,
+    100.75,
+    104.25
+   ],
+   "solidHeight": 130,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "town-house",
+   "kind": "thing",
+   "name": "Town house",
+   "description": "A tall house with many windows",
+   "words": "flats home building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "town-house.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    124,
+    194
+   ],
+   "ground": [
+    -67,
+    -50.25,
+    134.25,
+    104.25
+   ],
+   "solidHeight": 130,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "flats",
+   "kind": "thing",
+   "name": "Block of flats",
+   "description": "A block of flats",
+   "words": "flats home tall apartment building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "flats.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    97,
+    220
+   ],
+   "ground": [
+    -45.25,
+    -45.25,
+    90.75,
+    94
+   ],
+   "solidHeight": 170,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "tower-block",
+   "kind": "thing",
+   "name": "High-rise",
+   "description": "A very tall building",
+   "words": "skyscraper office flats tall building town city",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tower-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    138,
+    281
+   ],
+   "ground": [
+    -74.75,
+    -56,
+    149.25,
+    116
+   ],
+   "solidHeight": 210,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "traffic-light",
+   "kind": "thing",
+   "name": "Traffic light",
+   "description": "A traffic light: red, green or yellow",
+   "words": "street road town city stop go car signal lights",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Red",
+     "frames": [
+      "traffic-light.png"
+     ]
+    },
+    {
+     "name": "Green",
+     "frames": [
+      "traffic-light-green.png"
+     ]
+    },
+    {
+     "name": "Yellow",
+     "frames": [
+      "traffic-light-yellow.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    13,
+    76
+   ],
+   "ground": [
+    -2.75,
+    -2.75,
+    5.5,
+    5.5
+   ],
+   "solidHeight": 69
+  },
+  {
+   "id": "fire-hydrant",
+   "kind": "thing",
+   "name": "Fire hydrant",
+   "description": "A red fire hydrant",
+   "words": "street road town city water firefighter",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fire-hydrant.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    13,
+    28
+   ],
+   "ground": [
+    -7,
+    -7,
+    14,
+    14
+   ],
+   "solidHeight": 24,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "park-bench",
+   "kind": "thing",
+   "name": "Park bench",
+   "description": "A wooden bench to sit on",
+   "words": "street road town city seat sit park rest",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "park-bench.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    35,
+    32
+   ],
+   "ground": [
+    -19.25,
+    -6,
+    38.75,
+    12.25
+   ],
+   "solidHeight": 13,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "skip",
+   "kind": "thing",
+   "name": "Skip",
+   "description": "A big container for rubbish",
+   "words": "street road town city rubbish waste trash dumpster bin",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "skip.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    43,
+    46
+   ],
+   "ground": [
+    -22,
+    -13.25,
+    44.25,
+    26.75
+   ],
+   "solidHeight": 28,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "bin-bags",
+   "kind": "thing",
+   "name": "Rubbish bags",
+   "description": "Three full rubbish bags",
+   "words": "street road town city trash waste garbage",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bin-bags.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    28,
+    34
+   ],
+   "ground": [
+    -21,
+    -13,
+    40,
+    29.75
+   ],
+   "solidHeight": 23
+  },
+  {
+   "id": "water-tower",
+   "kind": "thing",
+   "name": "Water tower",
+   "description": "A water tower on legs",
+   "words": "street road town city tank high roof",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "water-tower.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    68,
+    133
+   ],
+   "ground": [
+    -27.5,
+    -27.5,
+    55,
+    55
+   ],
+   "solidHeight": 120,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "city-light",
+   "kind": "thing",
+   "name": "City light",
+   "description": "A tall light over the street",
+   "words": "street road town city lamp light night post",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "city-light.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    114
+   ],
+   "ground": 8,
+   "solidHeight": 104,
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "litter-bin",
+   "kind": "thing",
+   "name": "Litter bin",
+   "description": "A round green litter bin",
+   "words": "street road town city rubbish waste trash can",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "litter-bin.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    17,
+    33
+   ],
+   "ground": [
+    -8,
+    -8,
+    16,
+    16
+   ],
+   "solidHeight": 26
+  },
+  {
+   "id": "traffic-cone",
+   "kind": "thing",
+   "name": "Traffic cone",
+   "description": "An orange cone with white stripes",
+   "words": "street road town city works warning race",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "traffic-cone.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    26
+   ],
+   "ground": [
+    -8.5,
+    -8.5,
+    17,
+    17
+   ],
+   "solidHeight": 22
+  },
+  {
+   "id": "road-barrier",
+   "kind": "thing",
+   "name": "Road barrier",
+   "description": "A red and white barrier with lamps",
+   "words": "street road town city works stop closed warning",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "road-barrier.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    35,
+    46
+   ],
+   "ground": [
+    -26,
+    -10,
+    52,
+    20
+   ],
+   "solidHeight": 32
+  },
+  {
+   "id": "letter-box",
+   "kind": "thing",
+   "name": "Letter box",
+   "description": "A yellow box for letters",
+   "words": "street road town city post mail letters",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "letter-box.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    47
+   ],
+   "ground": [
+    -2,
+    -2,
+    4,
+    4
+   ],
+   "solidHeight": 38
+  },
+  {
+   "id": "bus-stop",
+   "kind": "thing",
+   "name": "Bus stop",
+   "description": "A glass shelter with a bench",
+   "words": "street road town city wait travel",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bus-stop.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    59,
+    92
+   ],
+   "ground": [
+    -34.5,
+    -10,
+    83.25,
+    20.25
+   ],
+   "solidHeight": 75
+  },
+  {
+   "id": "fountain",
+   "kind": "thing",
+   "name": "Fountain",
+   "description": "A stone fountain with water that runs",
+   "words": "street road town city water park square",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "fountain.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    47,
+    50
+   ],
+   "ground": [
+    -31,
+    -31,
+    62,
+    62
+   ],
+   "solidHeight": 30
+  },
+  {
+   "id": "tunnel-mouth",
+   "kind": "thing",
+   "name": "Road tunnel",
+   "description": "A dark way in through a stone arch",
+   "words": "street road town city tunnel train cave way through",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tunnel-mouth.png"
+     ]
+    }
+   ],
+   "anchor": [
+    67,
+    117
+   ],
+   "ground": [
+    -46.5,
+    -13.5,
+    93.25,
+    27.25
+   ],
+   "solidHeight": 82
+  },
+  {
+   "id": "stone-stairs",
+   "kind": "thing",
+   "name": "Stairs",
+   "description": "Four steps of stone",
+   "words": "street road town city steps climb up down staircase",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-stairs.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    52,
+    65
+   ],
+   "ground": [
+    -26.5,
+    -23,
+    53,
+    46
+   ],
+   "solidHeight": 38
+  },
+  {
+   "id": "zoo-gate",
+   "kind": "thing",
+   "name": "Zoo gate",
+   "description": "A gate with an elephant on it",
+   "words": "street road town city zoo animals park entrance",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "zoo-gate.png"
+     ]
+    }
+   ],
+   "anchor": [
+    67,
+    109
+   ],
+   "ground": [
+    -53.5,
+    -7.5,
+    107,
+    32.75
+   ],
+   "solidHeight": 84
+  },
+  {
+   "id": "manhole",
+   "kind": "thing",
+   "name": "Manhole",
+   "description": "An iron lid in the road",
+   "words": "street sewer drain cover lid",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "manhole.png"
+     ]
+    }
+   ],
+   "anchor": [
+    21,
+    14
+   ],
+   "body": "none",
+   "solidHeight": 2
+  },
+  {
+   "id": "stop-sign",
+   "kind": "thing",
+   "name": "Stop sign",
+   "description": "A round red sign with a white bar",
+   "words": "street road town city stop no entry forbidden",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stop-sign.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    17,
+    66
+   ],
+   "ground": [
+    -0.75,
+    -0.75,
+    1.5,
+    4
+   ],
+   "solidHeight": 62
+  },
+  {
+   "id": "sign-warning",
+   "kind": "thing",
+   "name": "Warning sign",
+   "description": "A yellow three-cornered sign",
+   "words": "street road town city danger careful attention",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sign-warning.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    63
+   ],
+   "ground": [
+    -0.75,
+    -0.75,
+    1.5,
+    4
+   ],
+   "solidHeight": 61
+  }
+ ]
+}

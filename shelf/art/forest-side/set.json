@@ -1,0 +1,1265 @@
+{
+ "set": "forest-side",
+ "title": "Forest and farm side-on",
+ "about": "Farmers, animals, trees, a barn and everything that grows",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "explorer",
+   "kind": "thing",
+   "name": "Explorer",
+   "description": "A child with a blue cap, a backpack and a butterfly net",
+   "words": "hero boy girl kid child player adventure hiker person",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "explorer.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "explorer-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "explorer-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "explorer-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "explorer-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "explorer-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    31,
+    58.5
+   ],
+   "body": [
+    22,
+    14.5,
+    18,
+    44
+   ]
+  },
+  {
+   "id": "gardener",
+   "kind": "thing",
+   "name": "Gardener",
+   "description": "A child with two puffs of hair, green overalls and a watering can",
+   "words": "hero girl boy kid farmer plant water garden player person",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "gardener.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "gardener-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "gardener-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gardener-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "gardener-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gardener-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    25,
+    51.5
+   ],
+   "body": [
+    16.25,
+    9.25,
+    17.5,
+    42.25
+   ]
+  },
+  {
+   "id": "farmer",
+   "kind": "thing",
+   "name": "Farmer",
+   "description": "A tall farmer with a straw hat, a moustache and a hay fork",
+   "words": "man person farm hay friend",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "farmer.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "farmer-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "farmer-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    59.75
+   ],
+   "body": [
+    6,
+    10.25,
+    20,
+    49.5
+   ]
+  },
+  {
+   "id": "granny",
+   "kind": "thing",
+   "name": "Granny",
+   "description": "An old lady with a white bun, glasses and a basket",
+   "words": "grandma old woman lady person friend basket",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "granny.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "granny-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "granny-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    44.5
+   ],
+   "body": [
+    6.25,
+    5.25,
+    19.25,
+    39.25
+   ]
+  },
+  {
+   "id": "woodcutter",
+   "kind": "thing",
+   "name": "Woodcutter",
+   "description": "A broad woodcutter with a black beard and an axe",
+   "words": "lumberjack man person tree chop strong wood",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "woodcutter.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "woodcutter-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "woodcutter-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "woodcutter-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    59.75
+   ],
+   "body": [
+    11,
+    5.5,
+    26,
+    54.25
+   ]
+  },
+  {
+   "id": "mushroom",
+   "kind": "thing",
+   "name": "Mushroom",
+   "description": "A red mushroom with white dots",
+   "words": "toadstool forest food",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mushroom.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    21.25
+   ],
+   "body": [
+    2.25,
+    2.5,
+    21.5,
+    18.75
+   ]
+  },
+  {
+   "id": "acorn",
+   "kind": "thing",
+   "name": "Acorn",
+   "description": "An acorn in its cup",
+   "words": "nut oak squirrel forest collect",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "acorn.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    22
+   ],
+   "body": [
+    2.25,
+    2,
+    15.5,
+    20
+   ]
+  },
+  {
+   "id": "honey",
+   "kind": "thing",
+   "name": "Honey pot",
+   "description": "A pot full of golden honey",
+   "words": "bee food sweet jar bear",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "honey.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    29.75
+   ],
+   "body": [
+    2.25,
+    2,
+    19.5,
+    27.75
+   ]
+  },
+  {
+   "id": "wheat",
+   "kind": "thing",
+   "name": "Sheaf of wheat",
+   "description": "Golden wheat tied with a band",
+   "words": "corn grain farm bread harvest hay",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wheat.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    30.5
+   ],
+   "body": [
+    2.75,
+    2,
+    20,
+    28.5
+   ]
+  },
+  {
+   "id": "basket",
+   "kind": "thing",
+   "name": "Basket of apples",
+   "description": "A round basket full of apples",
+   "words": "fruit food farm harvest picnic",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "basket.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    24
+   ],
+   "body": [
+    2.5,
+    2.25,
+    23,
+    21.75
+   ]
+  },
+  {
+   "id": "blue-flower",
+   "kind": "thing",
+   "name": "Blue flower",
+   "description": "A big blue flower",
+   "words": "plant bloom nature pick gift",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "blue-flower.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    25.75
+   ],
+   "body": [
+    2.5,
+    2.25,
+    19,
+    23.5
+   ]
+  },
+  {
+   "id": "fence",
+   "kind": "thing",
+   "name": "Farm fence",
+   "description": "A piece of wooden fence",
+   "words": "wood farm garden wall",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fence.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    25.75
+   ],
+   "body": [
+    2.5,
+    2.25,
+    45,
+    23.5
+   ]
+  },
+  {
+   "id": "fence-gate",
+   "kind": "thing",
+   "name": "Fence gate",
+   "description": "A wooden gate, shut or open",
+   "words": "door farm garden open close wood",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fence-gate.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "fence-gate-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    25.75
+   ],
+   "body": [
+    2,
+    2.25,
+    42,
+    23.5
+   ]
+  },
+  {
+   "id": "hay-bale",
+   "kind": "thing",
+   "name": "Hay bale",
+   "description": "A square bale of hay",
+   "words": "straw farm block jump",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hay-bale.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    35,
+    22.75
+   ]
+  },
+  {
+   "id": "log",
+   "kind": "thing",
+   "name": "Log",
+   "description": "A fallen tree trunk",
+   "words": "wood tree forest trunk bridge",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "log.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    21.5
+   ],
+   "body": [
+    2,
+    2.75,
+    42,
+    18.75
+   ]
+  },
+  {
+   "id": "stump",
+   "kind": "thing",
+   "name": "Tree stump",
+   "description": "What is left of a tree that was cut down",
+   "words": "wood trunk forest seat",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stump.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    20.25
+   ],
+   "body": [
+    2.75,
+    2,
+    32.5,
+    18.25
+   ]
+  },
+  {
+   "id": "rock-small",
+   "kind": "thing",
+   "name": "Rock",
+   "description": "A grey rock",
+   "words": "stone boulder",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rock-small.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    14,
+    21.25
+   ],
+   "body": [
+    2.75,
+    2,
+    22.75,
+    19.25
+   ]
+  },
+  {
+   "id": "rock-big",
+   "kind": "thing",
+   "name": "Big rock",
+   "description": "A big rock with moss on top",
+   "words": "stone boulder mountain",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rock-big.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    48.25
+   ],
+   "body": [
+    2.25,
+    2.75,
+    51.5,
+    45.5
+   ]
+  },
+  {
+   "id": "bush",
+   "kind": "thing",
+   "name": "Bush",
+   "description": "A round green bush",
+   "words": "plant hedge shrub green",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bush.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    21,
+    27.25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    37.5,
+    25
+   ]
+  },
+  {
+   "id": "berry-bush",
+   "kind": "thing",
+   "name": "Berry bush",
+   "description": "A bush full of red berries",
+   "words": "plant fruit shrub food",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "berry-bush.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    21,
+    27.25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    37.5,
+    25
+   ]
+  },
+  {
+   "id": "hedge",
+   "kind": "thing",
+   "name": "Hedge",
+   "description": "A piece of clipped hedge",
+   "words": "plant wall garden maze green",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hedge.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    27
+   ],
+   "body": [
+    2.25,
+    2.25,
+    45.5,
+    24.75
+   ]
+  },
+  {
+   "id": "cart",
+   "kind": "thing",
+   "name": "Hay cart",
+   "description": "A wooden cart loaded with hay",
+   "words": "wagon farm wheels hay ride",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cart.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    37.25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    69,
+    35
+   ]
+  },
+  {
+   "id": "brambles",
+   "kind": "thing",
+   "name": "Brambles",
+   "description": "Prickly brambles that hurt",
+   "words": "thorns spikes danger ouch plant vine",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "brambles.png"
+     ]
+    }
+   ],
+   "anchor": [
+    28,
+    22.25
+   ],
+   "body": [
+    7.5,
+    6.25,
+    42.25,
+    16
+   ]
+  },
+  {
+   "id": "oak",
+   "kind": "thing",
+   "name": "Oak tree",
+   "description": "A big round green tree",
+   "words": "forest wood plant leaves",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "oak.png"
+     ]
+    }
+   ],
+   "anchor": [
+    39,
+    103.5
+   ],
+   "body": "none"
+  },
+  {
+   "id": "apple-tree",
+   "kind": "thing",
+   "name": "Apple tree",
+   "description": "A tree full of red apples",
+   "words": "fruit garden farm plant",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "apple-tree.png"
+     ]
+    }
+   ],
+   "anchor": [
+    30,
+    80
+   ],
+   "body": "none"
+  },
+  {
+   "id": "pine",
+   "kind": "thing",
+   "name": "Pine tree",
+   "description": "A tall dark green pine",
+   "words": "fir forest christmas plant",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pine.png"
+     ]
+    }
+   ],
+   "anchor": [
+    31,
+    97
+   ],
+   "body": "none"
+  },
+  {
+   "id": "birch",
+   "kind": "thing",
+   "name": "Birch tree",
+   "description": "A thin tree with white bark",
+   "words": "forest plant light green",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "birch.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    86.75
+   ],
+   "body": "none"
+  },
+  {
+   "id": "blossom-tree",
+   "kind": "thing",
+   "name": "Blossom tree",
+   "description": "A tree covered in pink blossom",
+   "words": "cherry spring flower pink plant",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "blossom-tree.png"
+     ]
+    }
+   ],
+   "anchor": [
+    32,
+    86
+   ],
+   "body": "none"
+  },
+  {
+   "id": "dead-tree",
+   "kind": "thing",
+   "name": "Bare tree",
+   "description": "An old tree without leaves",
+   "words": "dead winter spooky forest plant",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "dead-tree.png"
+     ]
+    }
+   ],
+   "anchor": [
+    26,
+    72.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "grass-tuft",
+   "kind": "thing",
+   "name": "Tuft of grass",
+   "description": "A tuft of long grass",
+   "words": "plant green meadow",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "grass-tuft.png"
+     ]
+    }
+   ],
+   "anchor": [
+    8,
+    17
+   ],
+   "body": "none"
+  },
+  {
+   "id": "flowers-red",
+   "kind": "thing",
+   "name": "Poppies",
+   "description": "Red flowers in the grass",
+   "words": "flowers red plant meadow garden",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "flowers-red.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    23.75
+   ],
+   "body": "none"
+  },
+  {
+   "id": "flowers-white",
+   "kind": "thing",
+   "name": "Daisies",
+   "description": "White flowers with a yellow heart",
+   "words": "flowers white plant meadow garden",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "flowers-white.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    22.75
+   ],
+   "body": "none"
+  },
+  {
+   "id": "sunflower",
+   "kind": "thing",
+   "name": "Sunflower",
+   "description": "A tall sunflower",
+   "words": "flower yellow plant farm summer",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sunflower.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    51.75
+   ],
+   "body": "none"
+  },
+  {
+   "id": "toadstools",
+   "kind": "thing",
+   "name": "Toadstools",
+   "description": "Three red toadstools in the grass",
+   "words": "mushrooms forest fairy red",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toadstools.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    24.5
+   ],
+   "body": "none"
+  },
+  {
+   "id": "barn",
+   "kind": "thing",
+   "name": "Barn",
+   "description": "A big red barn",
+   "words": "farm house building hay animals",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "barn.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    85,
+    153.5
+   ],
+   "body": [
+    2.5,
+    2.75,
+    165,
+    150.75
+   ]
+  },
+  {
+   "id": "farmhouse",
+   "kind": "thing",
+   "name": "Farmhouse",
+   "description": "A cosy house with a blue door and a chimney",
+   "words": "home farm building cottage",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "farmhouse.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    87,
+    161.5
+   ],
+   "body": [
+    2.5,
+    2.75,
+    169,
+    158.75
+   ]
+  },
+  {
+   "id": "windmill",
+   "kind": "thing",
+   "name": "Windmill",
+   "description": "A windmill with turning sails",
+   "words": "farm mill wind building flour",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "windmill.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    74,
+    176.5
+   ],
+   "body": [
+    2.75,
+    2.25,
+    142.5,
+    174.25
+   ]
+  },
+  {
+   "id": "scarecrow",
+   "kind": "thing",
+   "name": "Scarecrow",
+   "description": "A scarecrow with a straw hat",
+   "words": "farm field birds straw man",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "scarecrow.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    53.75
+   ],
+   "body": [
+    2.5,
+    2,
+    41,
+    51.75
+   ]
+  },
+  {
+   "id": "beehive",
+   "kind": "thing",
+   "name": "Beehive",
+   "description": "A straw beehive on a stand",
+   "words": "bees honey farm hive",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "beehive.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    16,
+    39
+   ],
+   "body": [
+    2.5,
+    2.5,
+    27,
+    36.5
+   ]
+  },
+  {
+   "id": "bridge",
+   "kind": "thing",
+   "name": "Wooden bridge",
+   "description": "A small wooden bridge",
+   "words": "river water cross walk",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bridge.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    36,
+    29.5
+   ],
+   "body": [
+    2,
+    2,
+    68,
+    27.5
+   ]
+  },
+  {
+   "id": "finish-arch",
+   "kind": "thing",
+   "name": "Finish gate",
+   "description": "A wooden arch with a flower garland",
+   "words": "goal end win finish arch gate level",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "finish-arch.png"
+     ]
+    }
+   ],
+   "anchor": [
+    32,
+    55.25
+   ],
+   "body": "none"
+  }
+ ]
+}

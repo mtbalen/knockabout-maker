@@ -1,0 +1,933 @@
+{
+  "format": 1,
+  "author": "",
+  "viewSize": {
+    "width": 640,
+    "height": 360
+  },
+  "picture": "pixel",
+  "barColour": "#1c1a24",
+  "id": "p_flatroom",
+  "title": "Flat Room",
+  "firstScene": "s_room",
+  "scenes": [
+    {
+      "id": "s_room",
+      "name": "Room",
+      "view": {
+        "kind": "flat",
+        "tile": {
+          "width": 32,
+          "height": 32
+        }
+      },
+      "width": 960,
+      "height": 384,
+      "background": "#20303a",
+      "music": "a_tune",
+      "layers": [
+        {
+          "id": "l_back",
+          "name": "Backdrop",
+          "fixed": false,
+          "parallax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "opacity": 100,
+          "visible": true
+        },
+        {
+          "id": "l_room",
+          "name": "Room",
+          "fixed": false,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true,
+          "tiles": {
+            "tileset": "u_room",
+            "columns": 30,
+            "rows": 12,
+            "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAgACAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEAAQABAAEA"
+          }
+        },
+        {
+          "id": "l_score",
+          "name": "Score",
+          "fixed": true,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true
+        }
+      ],
+      "copies": [
+        {
+          "id": "c_swab",
+          "thing": "t_swab",
+          "layer": "l_room",
+          "x": 80,
+          "y": 352
+        },
+        {
+          "id": "c_drip1",
+          "thing": "t_drip",
+          "layer": "l_room",
+          "x": 300,
+          "y": 80
+        },
+        {
+          "id": "c_drip2",
+          "thing": "t_drip",
+          "layer": "l_room",
+          "x": 500,
+          "y": 120,
+          "traits": {
+            "bouncer": {
+              "settings": {
+                "speed": 80
+              }
+            }
+          },
+          "values": {
+            "v_harm": 2
+          }
+        },
+        {
+          "id": "c_lift",
+          "thing": "t_lift",
+          "layer": "l_room",
+          "x": 640,
+          "y": 300
+        },
+        {
+          "id": "c_goal",
+          "thing": "t_goal",
+          "layer": "l_room",
+          "x": 900,
+          "y": 352
+        },
+        {
+          "id": "c_score",
+          "thing": "t_score",
+          "layer": "l_score",
+          "x": 90,
+          "y": 20
+        },
+        {
+          "id": "c_again",
+          "thing": "t_again",
+          "layer": "l_score",
+          "x": 560,
+          "y": 24
+        }
+      ],
+      "values": [
+        {
+          "id": "v_time",
+          "name": "Time left",
+          "type": "number",
+          "start": 60
+        }
+      ],
+      "useSharedRules": true,
+      "rules": {
+        "items": [
+          {
+            "kind": "note",
+            "id": "r_hello",
+            "text": "Most kinds of rule are in here somewhere."
+          },
+          {
+            "kind": "rule",
+            "id": "r_start",
+            "when": [
+              {
+                "id": "x_1",
+                "test": "scene.starts",
+                "with": {}
+              }
+            ],
+            "do": [
+              {
+                "id": "x_2",
+                "act": "timer.start",
+                "with": {
+                  "name": "Tide",
+                  "seconds": {
+                    "f": "[v_time]"
+                  }
+                }
+              },
+              {
+                "id": "x_3",
+                "act": "music.play",
+                "with": {
+                  "music": "a_tune"
+                }
+              }
+            ]
+          },
+          {
+            "kind": "rule",
+            "id": "r_hit",
+            "when": [
+              {
+                "id": "x_4",
+                "test": "copy.touches",
+                "with": {
+                  "a": {
+                    "ref": "g_wet"
+                  },
+                  "b": {
+                    "ref": "t_swab"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_5",
+                "act": "value.take",
+                "with": {
+                  "amount": {
+                    "f": "[g_wet.v_harm]"
+                  },
+                  "value": {
+                    "value": "v_lives"
+                  }
+                },
+                "juice": {
+                  "preset": "hit",
+                  "strength": 3,
+                  "on": {
+                    "ref": "t_swab"
+                  }
+                }
+              },
+              {
+                "id": "x_6",
+                "act": "sound.play",
+                "with": {
+                  "sound": "a_plink",
+                  "volume": 80
+                }
+              }
+            ],
+            "pace": {
+              "kind": "atMostEvery",
+              "seconds": 0.5
+            },
+            "rules": [
+              {
+                "kind": "rule",
+                "id": "r_dead",
+                "when": [
+                  {
+                    "id": "x_7",
+                    "test": "value.compare",
+                    "with": {
+                      "left": {
+                        "f": "[v_lives]"
+                      },
+                      "op": "<=",
+                      "right": 0
+                    }
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_8",
+                    "act": "game.restart",
+                    "with": {}
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "rule",
+            "id": "r_near",
+            "when": [
+              {
+                "id": "x_9",
+                "test": "copy.isNear",
+                "with": {
+                  "a": {
+                    "ref": "t_drip"
+                  },
+                  "distance": 60,
+                  "b": {
+                    "ref": "t_drip",
+                    "as": "other"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_10",
+                "act": "copy.launchTowards",
+                "with": {
+                  "who": {
+                    "ref": "t_drip"
+                  },
+                  "way": "away",
+                  "target": {
+                    "ref": "t_drip",
+                    "as": "other"
+                  },
+                  "speed": 120
+                }
+              }
+            ],
+            "pace": {
+              "kind": "once"
+            }
+          },
+          {
+            "kind": "section",
+            "id": "r_end",
+            "name": "Endings",
+            "items": [
+              {
+                "kind": "rule",
+                "id": "r_goal",
+                "when": [
+                  {
+                    "id": "x_11",
+                    "any": [
+                      [
+                        {
+                          "id": "x_12",
+                          "test": "copy.touches",
+                          "with": {
+                            "a": {
+                              "ref": "t_swab"
+                            },
+                            "b": {
+                              "ref": "t_goal"
+                            }
+                          }
+                        }
+                      ],
+                      [
+                        {
+                          "id": "x_13",
+                          "test": "copy.noneLeft",
+                          "with": {
+                            "who": {
+                              "ref": "t_drip"
+                            }
+                          }
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_14",
+                    "act": "scene.next",
+                    "with": {}
+                  }
+                ]
+              },
+              {
+                "kind": "rule",
+                "id": "r_else",
+                "when": [
+                  {
+                    "id": "x_15",
+                    "test": "timer.finishes",
+                    "with": {
+                      "name": "Tide"
+                    }
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_16",
+                    "act": "scene.restart",
+                    "with": {}
+                  }
+                ],
+                "otherwise": true
+              }
+            ]
+          }
+        ]
+      },
+      "cameraStart": {
+        "x": 320,
+        "y": 192
+      }
+    },
+    {
+      "id": "s_done",
+      "name": "Done",
+      "view": {
+        "kind": "flat",
+        "tile": {
+          "width": 32,
+          "height": 32
+        }
+      },
+      "width": 640,
+      "height": 360,
+      "background": "#102018",
+      "layers": [
+        {
+          "id": "l_done",
+          "name": "Main",
+          "fixed": false,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true
+        }
+      ],
+      "copies": [
+        {
+          "id": "c_well",
+          "thing": "t_score",
+          "layer": "l_done",
+          "x": 320,
+          "y": 180,
+          "text": "Dry at last"
+        }
+      ],
+      "values": [],
+      "useSharedRules": false,
+      "rules": {
+        "items": []
+      },
+      "cameraStart": {
+        "x": 320,
+        "y": 180
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "t_swab",
+      "name": "Swab",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_swab",
+          "name": "Stand",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_swab",
+                  "x": 0,
+                  "y": 0,
+                  "w": 24,
+                  "h": 32
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 12,
+            "y": 32
+          },
+          "shape": {
+            "kind": "box",
+            "x": -8,
+            "y": -30,
+            "w": 16,
+            "h": 30
+          },
+          "solidHeight": 0
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "on": true,
+          "settings": {
+            "jumpHeight": 80
+          }
+        },
+        {
+          "type": "cameraTarget",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_drip",
+      "name": "Drip",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_drip",
+          "name": "Fall",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_drip",
+                  "x": 0,
+                  "y": 0,
+                  "w": 16,
+                  "h": 16
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 8,
+            "y": 8
+          },
+          "shape": {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "r": 7
+          },
+          "solidHeight": 0
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "on": true,
+          "settings": {}
+        },
+        {
+          "type": "fades",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": [
+        {
+          "id": "v_big",
+          "name": "Bigness",
+          "type": "number",
+          "start": 1
+        }
+      ],
+      "groupValues": {
+        "v_harm": 1
+      }
+    },
+    {
+      "id": "t_lift",
+      "name": "Lift",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_lift",
+          "name": "Plank",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_lift",
+                  "x": 0,
+                  "y": 0,
+                  "w": 64,
+                  "h": 12
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 32,
+            "y": 6
+          },
+          "shape": {
+            "kind": "box",
+            "x": -32,
+            "y": -6,
+            "w": 64,
+            "h": 12
+          },
+          "solidHeight": 0
+        }
+      ],
+      "traits": [
+        {
+          "type": "solid",
+          "on": true,
+          "settings": {}
+        },
+        {
+          "type": "pathFollower",
+          "on": true,
+          "settings": {
+            "path": "h_updown",
+            "speed": 60
+          }
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_goal",
+      "name": "Bucket",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_goal",
+          "name": "Bucket",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_goal",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 32
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 16,
+            "y": 32
+          },
+          "shape": {
+            "kind": "box",
+            "x": -14,
+            "y": -28,
+            "w": 28,
+            "h": 28
+          },
+          "solidHeight": 0
+        }
+      ],
+      "traits": [],
+      "values": []
+    },
+    {
+      "id": "t_score",
+      "name": "Score",
+      "kind": "text",
+      "looks": [],
+      "traits": [],
+      "values": [],
+      "text": {
+        "content": {
+          "f": "\"Lives \" & [v_lives]"
+        },
+        "size": 16,
+        "colour": "#ffffff",
+        "align": "left",
+        "width": 160,
+        "height": 24
+      }
+    },
+    {
+      "id": "t_again",
+      "name": "Again",
+      "kind": "button",
+      "looks": [],
+      "traits": [],
+      "values": [],
+      "text": {
+        "content": "Start again",
+        "size": 16,
+        "colour": "#ffffff",
+        "align": "centre",
+        "width": 120,
+        "height": 32
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "g_wet",
+      "name": "Wet things",
+      "things": [
+        "t_drip"
+      ],
+      "values": [
+        {
+          "id": "v_harm",
+          "name": "Harm",
+          "type": "number",
+          "start": 1
+        }
+      ]
+    }
+  ],
+  "values": [
+    {
+      "id": "v_lives",
+      "name": "Lives",
+      "type": "number",
+      "start": 3
+    },
+    {
+      "id": "v_best",
+      "name": "Best",
+      "type": "number",
+      "start": 0,
+      "saved": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "i_left",
+      "name": "Left",
+      "player": 1,
+      "role": "left",
+      "keys": [
+        "ArrowLeft",
+        "KeyA"
+      ],
+      "gamepad": [
+        "dpadLeft",
+        "leftStickLeft"
+      ]
+    },
+    {
+      "id": "i_right",
+      "name": "Right",
+      "player": 1,
+      "role": "right",
+      "keys": [
+        "ArrowRight",
+        "KeyD"
+      ],
+      "gamepad": [
+        "dpadRight",
+        "leftStickRight"
+      ]
+    },
+    {
+      "id": "i_up",
+      "name": "Up",
+      "player": 1,
+      "role": "up",
+      "keys": [
+        "ArrowUp",
+        "KeyW"
+      ],
+      "gamepad": [
+        "dpadUp",
+        "leftStickUp"
+      ]
+    },
+    {
+      "id": "i_down",
+      "name": "Down",
+      "player": 1,
+      "role": "down",
+      "keys": [
+        "ArrowDown",
+        "KeyS"
+      ],
+      "gamepad": [
+        "dpadDown",
+        "leftStickDown"
+      ]
+    },
+    {
+      "id": "i_jump",
+      "name": "Jump",
+      "player": 1,
+      "role": "action1",
+      "keys": [
+        "Space",
+        "KeyZ"
+      ],
+      "gamepad": [
+        "south"
+      ]
+    }
+  ],
+  "tilesets": [
+    {
+      "id": "u_room",
+      "name": "Room tiles",
+      "image": "a_tiles",
+      "view": "flat",
+      "tileWidth": 32,
+      "tileHeight": 32,
+      "margin": 0,
+      "spacing": 0,
+      "tiles": [
+        {
+          "shape": "full",
+          "height": 32
+        },
+        {
+          "shape": "ledge",
+          "height": 8
+        },
+        {
+          "shape": "open",
+          "height": 0
+        }
+      ]
+    }
+  ],
+  "palette": [
+    "#1c1a24",
+    "#ffffff"
+  ],
+  "sharedRules": {
+    "items": [
+      {
+        "kind": "rule",
+        "id": "r_again",
+        "when": [
+          {
+            "id": "x_20",
+            "test": "button.pressed",
+            "with": {
+              "who": {
+                "ref": "t_again"
+              }
+            }
+          }
+        ],
+        "do": [
+          {
+            "id": "x_21",
+            "act": "game.restart",
+            "with": {}
+          }
+        ]
+      }
+    ]
+  },
+  "paths": [
+    {
+      "id": "h_updown",
+      "name": "Up and down",
+      "points": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 0,
+          "y": -160
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "a_swab",
+      "name": "Swab",
+      "kind": "image",
+      "file": "assets/c263aae1d6f48f4fc42fb056a9e606681b3ac27e14ac1f6414f47bde8eca5e87.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 24,
+      "height": 32
+    },
+    {
+      "id": "a_drip",
+      "name": "Drip",
+      "kind": "image",
+      "file": "assets/b13abf7d08fcbd9aa80511a80b88546b89630d7bda5fbb497b8174bdbc7f1d5d.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "id": "a_lift",
+      "name": "Lift",
+      "kind": "image",
+      "file": "assets/47a13f764feee067334f7356ffb41d38911dfbc6db3abe1ad3819c66640c0ccf.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 64,
+      "height": 12
+    },
+    {
+      "id": "a_goal",
+      "name": "Bucket",
+      "kind": "image",
+      "file": "assets/2db35c87c20e26280ae929c40b2b5bcea003346727aab572b273226be861de2d.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "a_tiles",
+      "name": "Tiles",
+      "kind": "image",
+      "file": "assets/041506cb8442cd687361aa229e562819666f911b2c98f1238b43a007f7ae5ebc.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 96,
+      "height": 32
+    },
+    {
+      "id": "a_plink",
+      "name": "Plink",
+      "kind": "sound",
+      "file": "assets/19d7a55aa75bbc638252d7ea4be0d375371c927fa3f803b32ca8d1642737e96a.wav",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "seconds": 0.4
+    },
+    {
+      "id": "a_tune",
+      "name": "Tune",
+      "kind": "music",
+      "file": "assets/75b6caf8057ecaf742657d39a533e1f2ac8519654c41c5e025c685836caa357f.mp3",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "seconds": 32,
+      "loopStart": 0,
+      "loopEnd": 32
+    }
+  ]
+}

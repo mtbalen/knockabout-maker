@@ -1,0 +1,367 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: grouped by part, and no two of these meet */
+.home {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.home main {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+}
+.court {
+  flex: 1 1 0;
+  display: block;
+  width: 100%;
+  min-height: 0;
+  opacity: 0.3;
+  pointer-events: none;
+}
+.home .in {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: none;
+  gap: 18px;
+  width: 100%;
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 32px 28px;
+}
+/* Decided once, when the cards appear. */
+.home .in.waiting {
+  visibility: hidden;
+}
+.home .mineLast .mine,
+.home .late .no-store {
+  order: 1;
+}
+/* Over the page, so that it moves nothing. */
+.home .waits {
+  position: fixed;
+  inset: auto auto 24px 50%;
+  z-index: 2;
+  translate: -50%;
+  margin: 0;
+  padding: 8px 18px;
+  background: var(--panel);
+  border: var(--stroke) solid var(--line);
+  font-weight: 650;
+}
+.home .waits:empty {
+  display: none;
+}
+.front {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 20px 28px;
+}
+.big-game {
+  position: relative;
+  align-self: start;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #14231e;
+  border: var(--stroke) solid var(--line);
+}
+.big-game .picture {
+  cursor: pointer;
+}
+.big-game img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/* The same in dark: it lies on a picture. */
+.big-game .game-foot {
+  position: absolute;
+  inset: auto 0 0;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 14px;
+  color: #fff;
+  background: rgb(20 35 30 / 92%);
+}
+.big-game .game-foot > div {
+  flex: 1;
+  min-width: 0;
+}
+.big-game .game-foot .play {
+  height: 46px;
+  padding: 0 20px;
+  font-size: 1.25rem;
+}
+.big-game .game-foot .link {
+  flex: none;
+  color: #fff;
+}
+.home .big-game h2,
+.home .big-game p {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.25;
+}
+.home .big-game p {
+  font-size: 0.9rem;
+}
+.beside {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+.home .what {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.35;
+}
+.home .what strong {
+  display: block;
+  margin-bottom: 6px;
+  font: 750 clamp(1.7rem, 3.1vw, 2.6rem) / 1.08 var(--font-head);
+}
+.first-lesson .button {
+  width: 100%;
+  height: 50px;
+  font: 750 1.25rem var(--font-head);
+}
+.home .first-lesson p {
+  margin: 4px 0 0;
+  text-align: center;
+}
+.more {
+  margin-top: auto;
+}
+.home .more h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.more ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 4px;
+}
+.known .more {
+  margin-top: 0;
+}
+.more li .button {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  text-align: left;
+  white-space: normal;
+}
+.more li img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+}
+.more li span {
+  display: block;
+  padding: 4px 8px;
+}
+.more li strong {
+  display: block;
+  overflow: hidden;
+  font: 700 0.9rem / 1.3 var(--font-head);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.more li small:empty {
+  display: none;
+}
+.home h2 {
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+.home ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(360px, 100%), 1fr));
+  gap: 16px;
+}
+.card {
+  display: flex;
+  min-height: 132px;
+  min-width: 0;
+  background: var(--panel);
+  border: var(--stroke) solid var(--line);
+}
+.card .picture {
+  flex: none;
+  width: 44%;
+  overflow: hidden;
+  background: var(--floor) repeating-linear-gradient(90deg, transparent 0 31px, var(--hair) 31px 32px);
+}
+.card .picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.card > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+.card h3 {
+  overflow: hidden;
+  font-size: 1.15rem;
+  overflow-wrap: anywhere;
+}
+.card .row {
+  margin-top: auto;
+  padding-top: 8px;
+}
+.home .where {
+  margin-top: 8px;
+  max-width: none;
+}
+.home .where,
+.home .sample p {
+  background: var(--panel);
+}
+.home p.where {
+  display: inline-block;
+  padding: 2px 8px;
+}
+.starts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.starts .button {
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 0;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  text-align: left;
+}
+.starts .says {
+  padding: 8px 12px 10px;
+}
+.starts .picture {
+  display: block;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  border-bottom: var(--stroke) solid var(--line);
+}
+/* Nearer than the whole scene, in which the crab is a dot. */
+.starts img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  scale: 1.8;
+}
+/* Under the maker's own games they are small. */
+.mineFirst .starts .button {
+  flex-direction: row;
+  align-items: center;
+}
+.mineFirst .starts .says {
+  white-space: normal;
+  padding-block: 4px;
+}
+.mineFirst .starts .picture {
+  flex: none;
+  width: 104px;
+  border-bottom: 0;
+  border-right: var(--stroke) solid var(--line);
+}
+.starts strong {
+  display: block;
+  font: 700 1.05rem / 1.2 var(--font-head);
+}
+.starts small {
+  display: block;
+  font-size: var(--size-least);
+  color: var(--quiet);
+}
+@media (max-width: 860px) {
+  .front {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .starts {
+    grid-template-columns: repeat(auto-fill, minmax(min(230px, 100%), 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .big-game {
+    aspect-ratio: auto;
+  }
+  .big-game .game-foot {
+    position: static;
+    flex-wrap: wrap;
+  }
+  .home .in {
+    padding: 14px 14px 24px;
+  }
+}
+.home .lesson-line {
+  margin: 10px 0 0;
+}
+.home .sample .row {
+  gap: 6px;
+}
+.home .sample .size {
+  font-size: var(--size-least);
+}
+
+/* A finished game, over the whole window. */
+.play-finished {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.play-finished h1 {
+  overflow: hidden;
+  font-size: var(--size-head);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.play-finished .place {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #000;
+}
+.play-finished .place > div:first-child {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+/* `--wide` is the picture's width over its height, as in Play on the bench. */
+.play-finished iframe {
+  width: min(100cqw, 100cqh * var(--wide));
+  height: min(100cqh, 100cqw / var(--wide));
+  border: 0;
+  background: #000;
+}
+.play-finished iframe:focus {
+  outline: 0;
+}
+.play-finished .says {
+  position: absolute;
+  inset: 0 0 auto;
+}

@@ -1,0 +1,82 @@
+{
+  "look": {
+    "fps": 7,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 40,
+      "y": 34
+    },
+    "shape": {
+      "kind": "box",
+      "x": -15,
+      "y": -2,
+      "w": 30,
+      "h": 24
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          },
+          {
+            "x": 320,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 640,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          },
+          {
+            "x": 960,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 1280,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          },
+          {
+            "x": 1600,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "cat-walk.png",
+    "sha256": "cdb2dcb71dea92419f34b64953f9b5790a6d15071991ce452ea7d5ecc645cf62",
+    "width": 1920,
+    "height": 256
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,890 @@
+{
+  "format": 1,
+  "author": "",
+  "viewSize": {
+    "width": 640,
+    "height": 360
+  },
+  "picture": "pixel",
+  "barColour": "#1c1a24",
+  "id": "p_isoyard",
+  "title": "Iso Yard",
+  "firstScene": "s_yard",
+  "scenes": [
+    {
+      "id": "s_yard",
+      "name": "Yard",
+      "view": {
+        "kind": "isometric",
+        "tile": {
+          "width": 32,
+          "height": 32
+        }
+      },
+      "width": 512,
+      "height": 512,
+      "background": "#26313a",
+      "layers": [
+        {
+          "id": "l_far",
+          "name": "Far",
+          "fixed": false,
+          "parallax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "opacity": 100,
+          "visible": true
+        },
+        {
+          "id": "l_yard",
+          "name": "Ground",
+          "fixed": false,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true,
+          "tiles": {
+            "tileset": "u_yard",
+            "columns": 16,
+            "rows": 16,
+            "cells": "AgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQABAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAIAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAQACAAEAAgABAAIAAQACAAEAAgABAAIAAQACAAEAAgA=",
+            "blocks": [
+              [
+                4,
+                2,
+                0,
+                3
+              ],
+              [
+                4,
+                2,
+                64,
+                3
+              ],
+              [
+                5,
+                2,
+                64,
+                3
+              ],
+              [
+                10,
+                9,
+                0,
+                3
+              ]
+            ]
+          }
+        },
+        {
+          "id": "l_hud",
+          "name": "Score",
+          "fixed": true,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true
+        }
+      ],
+      "copies": [
+        {
+          "id": "c_tansy",
+          "thing": "t_tansy",
+          "layer": "l_yard",
+          "x": 128,
+          "y": 256,
+          "facing": 90
+        },
+        {
+          "id": "c_foe1",
+          "thing": "t_sweeper",
+          "layer": "l_yard",
+          "x": 320,
+          "y": 320
+        },
+        {
+          "id": "c_foe2",
+          "thing": "t_sweeper",
+          "layer": "l_yard",
+          "x": 400,
+          "y": 120,
+          "traits": {
+            "pathFollower": {
+              "settings": {
+                "speed": 40
+              }
+            }
+          }
+        },
+        {
+          "id": "c_crate",
+          "thing": "t_crate",
+          "layer": "l_yard",
+          "x": 200,
+          "y": 200
+        },
+        {
+          "id": "c_raised",
+          "thing": "t_crate",
+          "layer": "l_yard",
+          "x": 260,
+          "y": 200,
+          "height": 48
+        },
+        {
+          "id": "c_grit",
+          "thing": "t_grit",
+          "layer": "l_hud",
+          "x": 70,
+          "y": 20
+        }
+      ],
+      "values": [],
+      "useSharedRules": true,
+      "rules": {
+        "items": [
+          {
+            "kind": "rule",
+            "id": "r_fire",
+            "when": [
+              {
+                "id": "x_1",
+                "test": "input.held",
+                "with": {
+                  "control": "i_fire"
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_2",
+                "act": "copy.create",
+                "with": {
+                  "thing": "t_bolt",
+                  "at": {
+                    "ref": "t_tansy"
+                  },
+                  "ahead": 12
+                }
+              },
+              {
+                "id": "x_3",
+                "act": "copy.setHeight",
+                "with": {
+                  "who": {
+                    "ref": "t_bolt",
+                    "as": "new"
+                  },
+                  "height": {
+                    "f": "[t_tansy.height] + 14"
+                  }
+                }
+              },
+              {
+                "id": "x_4",
+                "act": "copy.launch",
+                "with": {
+                  "who": {
+                    "ref": "t_bolt",
+                    "as": "new"
+                  },
+                  "direction": {
+                    "f": "[t_tansy.direction]"
+                  },
+                  "speed": 360
+                }
+              }
+            ],
+            "pace": {
+              "kind": "atMostEvery",
+              "seconds": 0.2
+            }
+          },
+          {
+            "kind": "rule",
+            "id": "r_zap",
+            "when": [
+              {
+                "id": "x_5",
+                "test": "copy.touches",
+                "with": {
+                  "a": {
+                    "ref": "t_bolt"
+                  },
+                  "b": {
+                    "ref": "t_sweeper"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_6",
+                "act": "copy.remove",
+                "with": {
+                  "who": {
+                    "ref": "t_sweeper"
+                  }
+                },
+                "juice": {
+                  "preset": "explosion",
+                  "strength": 4
+                }
+              },
+              {
+                "id": "x_7",
+                "act": "copy.remove",
+                "with": {
+                  "who": {
+                    "ref": "t_bolt"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "kind": "rule",
+            "id": "r_chase",
+            "when": [
+              {
+                "id": "x_8",
+                "test": "copy.isNear",
+                "with": {
+                  "a": {
+                    "ref": "t_sweeper"
+                  },
+                  "distance": 120,
+                  "b": {
+                    "ref": "t_tansy"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_9",
+                "act": "trait.on",
+                "with": {
+                  "trait": "chaser",
+                  "who": {
+                    "ref": "t_sweeper"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "kind": "rule",
+            "id": "r_home",
+            "when": [
+              {
+                "id": "x_10",
+                "test": "copy.isNear",
+                "with": {
+                  "a": {
+                    "ref": "t_sweeper"
+                  },
+                  "distance": 160,
+                  "b": {
+                    "ref": "t_tansy"
+                  }
+                },
+                "not": true
+              }
+            ],
+            "do": [
+              {
+                "id": "x_11",
+                "act": "trait.on",
+                "with": {
+                  "trait": "pathFollower",
+                  "who": {
+                    "ref": "t_sweeper"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "kind": "rule",
+            "id": "r_caught",
+            "when": [
+              {
+                "id": "x_12",
+                "test": "copy.touches",
+                "with": {
+                  "a": {
+                    "ref": "t_sweeper"
+                  },
+                  "b": {
+                    "ref": "t_tansy"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_13",
+                "act": "value.take",
+                "with": {
+                  "amount": 1,
+                  "value": {
+                    "value": "v_grit",
+                    "of": {
+                      "ref": "t_tansy"
+                    }
+                  }
+                }
+              },
+              {
+                "id": "x_14",
+                "act": "speech.say",
+                "with": {
+                  "who": {
+                    "ref": "t_tansy"
+                  },
+                  "text": "Mind out!",
+                  "freeze": "sceneWaits"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "cameraStart": {
+        "x": 128,
+        "y": 256
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "t_tansy",
+      "name": "Tansy",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_tansy",
+          "name": "Walk",
+          "madeFor": "isometric",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_tansy",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 48
+                },
+                {
+                  "image": "a_tansy",
+                  "x": 0,
+                  "y": 48,
+                  "w": 32,
+                  "h": 48,
+                  "hold": 2
+                }
+              ]
+            },
+            {
+              "frames": [
+                {
+                  "image": "a_tansy",
+                  "x": 32,
+                  "y": 0,
+                  "w": 32,
+                  "h": 48
+                },
+                {
+                  "image": "a_tansy",
+                  "x": 32,
+                  "y": 48,
+                  "w": 32,
+                  "h": 48,
+                  "hold": 2
+                }
+              ]
+            },
+            {
+              "frames": [
+                {
+                  "image": "a_tansy",
+                  "x": 64,
+                  "y": 0,
+                  "w": 32,
+                  "h": 48
+                },
+                {
+                  "image": "a_tansy",
+                  "x": 64,
+                  "y": 48,
+                  "w": 32,
+                  "h": 48,
+                  "hold": 2
+                }
+              ]
+            },
+            {
+              "mirrorOf": 1
+            },
+            {
+              "frames": [
+                {
+                  "image": "a_tansy",
+                  "x": 96,
+                  "y": 0,
+                  "w": 32,
+                  "h": 48
+                },
+                {
+                  "image": "a_tansy",
+                  "x": 96,
+                  "y": 48,
+                  "w": 32,
+                  "h": 48,
+                  "hold": 2
+                }
+              ]
+            },
+            null,
+            null,
+            {
+              "frames": [
+                {
+                  "image": "a_tansy",
+                  "x": 128,
+                  "y": 0,
+                  "w": 32,
+                  "h": 48
+                },
+                {
+                  "image": "a_tansy",
+                  "x": 128,
+                  "y": 48,
+                  "w": 32,
+                  "h": 48,
+                  "hold": 2
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 16,
+            "y": 40
+          },
+          "shape": {
+            "kind": "box",
+            "x": -8,
+            "y": -8,
+            "w": 16,
+            "h": 16
+          },
+          "solidHeight": 40
+        }
+      ],
+      "traits": [
+        {
+          "type": "topDownMover",
+          "on": true,
+          "settings": {
+            "topSpeed": 130,
+            "hopControl": "i_jump"
+          }
+        },
+        {
+          "type": "cameraTarget",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": [
+        {
+          "id": "v_grit",
+          "name": "Grit",
+          "type": "number",
+          "start": 5
+        }
+      ]
+    },
+    {
+      "id": "t_sweeper",
+      "name": "Sweeper",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_sweeper",
+          "name": "Roll",
+          "madeFor": "isometric",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_sweeper",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 32
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 16,
+            "y": 24
+          },
+          "shape": {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "r": 12
+          },
+          "solidHeight": 24
+        }
+      ],
+      "traits": [
+        {
+          "type": "pathFollower",
+          "on": true,
+          "settings": {
+            "path": "h_beat",
+            "atEnd": "loop"
+          }
+        },
+        {
+          "type": "chaser",
+          "on": false,
+          "settings": {
+            "target": "t_tansy",
+            "speed": 70
+          }
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_bolt",
+      "name": "Bolt",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_bolt",
+          "name": "Fly",
+          "madeFor": "both",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_bolt",
+                  "x": 0,
+                  "y": 0,
+                  "w": 8,
+                  "h": 8
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 4,
+            "y": 4
+          },
+          "shape": {
+            "kind": "box",
+            "x": -3,
+            "y": -3,
+            "w": 6,
+            "h": 6
+          },
+          "solidHeight": 6
+        }
+      ],
+      "traits": [
+        {
+          "type": "projectile",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_crate",
+      "name": "Crate",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_crate",
+          "name": "Crate",
+          "madeFor": "isometric",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_crate",
+                  "x": 0,
+                  "y": 0,
+                  "w": 64,
+                  "h": 64
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 32,
+            "y": 48
+          },
+          "shape": {
+            "kind": "box",
+            "x": -16,
+            "y": -16,
+            "w": 32,
+            "h": 32
+          },
+          "solidHeight": 32
+        }
+      ],
+      "traits": [
+        {
+          "type": "solid",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_grit",
+      "name": "Grit",
+      "kind": "text",
+      "looks": [],
+      "traits": [],
+      "values": [],
+      "text": {
+        "content": {
+          "f": "\"Grit \" & [t_tansy.v_grit]"
+        },
+        "size": 16,
+        "colour": "#ffffff",
+        "align": "left",
+        "width": 120,
+        "height": 24
+      }
+    }
+  ],
+  "groups": [],
+  "values": [],
+  "controls": [
+    {
+      "id": "i_left",
+      "name": "Left",
+      "player": 1,
+      "role": "left",
+      "keys": [
+        "ArrowLeft",
+        "KeyA"
+      ],
+      "gamepad": [
+        "dpadLeft",
+        "leftStickLeft"
+      ]
+    },
+    {
+      "id": "i_right",
+      "name": "Right",
+      "player": 1,
+      "role": "right",
+      "keys": [
+        "ArrowRight",
+        "KeyD"
+      ],
+      "gamepad": [
+        "dpadRight",
+        "leftStickRight"
+      ]
+    },
+    {
+      "id": "i_up",
+      "name": "Up",
+      "player": 1,
+      "role": "up",
+      "keys": [
+        "ArrowUp",
+        "KeyW"
+      ],
+      "gamepad": [
+        "dpadUp",
+        "leftStickUp"
+      ]
+    },
+    {
+      "id": "i_down",
+      "name": "Down",
+      "player": 1,
+      "role": "down",
+      "keys": [
+        "ArrowDown",
+        "KeyS"
+      ],
+      "gamepad": [
+        "dpadDown",
+        "leftStickDown"
+      ]
+    },
+    {
+      "id": "i_jump",
+      "name": "Jump",
+      "player": 1,
+      "role": "action1",
+      "keys": [
+        "Space",
+        "KeyZ"
+      ],
+      "gamepad": [
+        "south"
+      ]
+    },
+    {
+      "id": "i_fire",
+      "name": "Fire",
+      "player": 1,
+      "role": "action2",
+      "keys": [
+        "KeyX",
+        "ShiftLeft"
+      ],
+      "gamepad": [
+        "west"
+      ]
+    }
+  ],
+  "tilesets": [
+    {
+      "id": "u_yard",
+      "name": "Yard tiles",
+      "image": "a_yard",
+      "view": "isometric",
+      "tileWidth": 64,
+      "tileHeight": 96,
+      "margin": 0,
+      "spacing": 0,
+      "tiles": [
+        {
+          "shape": "open",
+          "height": 0
+        },
+        {
+          "shape": "open",
+          "height": 0
+        },
+        {
+          "shape": "full",
+          "height": 32
+        }
+      ]
+    }
+  ],
+  "palette": [],
+  "sharedRules": {
+    "items": []
+  },
+  "paths": [
+    {
+      "id": "h_beat",
+      "name": "Beat",
+      "points": [
+        {
+          "x": 0,
+          "y": 0
+        },
+        {
+          "x": 64,
+          "y": 0
+        },
+        {
+          "x": 64,
+          "y": 64
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "a_tansy",
+      "name": "Tansy",
+      "kind": "image",
+      "file": "assets/8811347cffe12934a82bd59d63da78ef106aca7bdffa37d50d1e4920083fd517.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 160,
+      "height": 96
+    },
+    {
+      "id": "a_sweeper",
+      "name": "Sweeper",
+      "kind": "image",
+      "file": "assets/3b049bf3160fa995751c27c3c4a7111206eb8fe4a8dd1c6c8deeedd600b323e4.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "a_bolt",
+      "name": "Bolt",
+      "kind": "image",
+      "file": "assets/9b0f1ae3735ac26f196c7403fa19cd605c1315280625d32e4908d095d11bcfc6.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 8,
+      "height": 8
+    },
+    {
+      "id": "a_crate",
+      "name": "Crate",
+      "kind": "image",
+      "file": "assets/cd83c2b3b9c2a7134e5eb842b9cf02764b50488507f07bc0a99426aebc8953c2.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "id": "a_yard",
+      "name": "Yard tiles",
+      "kind": "image",
+      "file": "assets/4653240650ae9bad72c521a92e06924e050138cac46ccb870a3c501b05ae00b9.png",
+      "bytes": 400,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 192,
+      "height": 96
+    }
+  ]
+}

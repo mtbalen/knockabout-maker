@@ -1,0 +1,37 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 16,
+      "y": 27
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 120
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "daisy.png",
+    "sha256": "9b107bd3e5efe12cdbdbbdcd5b591c330fb2069f96678fa1bf84a8a0c1cfa52a",
+    "width": 128,
+    "height": 120
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

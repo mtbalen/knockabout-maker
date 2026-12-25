@@ -1,0 +1,574 @@
+{
+ "set": "land-side",
+ "title": "Landscape side-on",
+ "about": "Mountains, sky and weather, desert, jungle and swamp",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "mountain",
+   "kind": "thing",
+   "name": "Mountain",
+   "description": "A grey mountain with snow on top",
+   "words": "nature landscape rock high climb snow alps",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mountain.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    106,
+    141.25
+   ],
+   "body": [
+    2.25,
+    2,
+    213.5,
+    139.25
+   ]
+  },
+  {
+   "id": "mountain-red",
+   "kind": "thing",
+   "name": "Red mountain",
+   "description": "A red mountain of the desert",
+   "words": "nature landscape rock high canyon",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mountain-red.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    80,
+    95.75
+   ],
+   "body": [
+    2.5,
+    2.5,
+    153,
+    93.25
+   ]
+  },
+  {
+   "id": "hill",
+   "kind": "thing",
+   "name": "Hill",
+   "description": "A round green hill",
+   "words": "nature landscape grass meadow mound",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hill.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    65,
+    54.75
+   ],
+   "body": [
+    2.5,
+    2.5,
+    125,
+    52.25
+   ]
+  },
+  {
+   "id": "volcano",
+   "kind": "thing",
+   "name": "Volcano",
+   "description": "A volcano with red hot lava",
+   "words": "nature landscape lava fire eruption hot danger",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 7,
+     "frames": {
+      "strip": "volcano.png",
+      "count": 5
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    101,
+    169.25
+   ],
+   "body": [
+    2.75,
+    13.25,
+    196.5,
+    156
+   ]
+  },
+  {
+   "id": "waterfall",
+   "kind": "thing",
+   "name": "Waterfall",
+   "description": "Water that falls over a cliff",
+   "words": "nature landscape water river cliff lake",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "waterfall.png",
+      "count": 5
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    60,
+    113.25
+   ],
+   "body": [
+    2.5,
+    2,
+    115.5,
+    111.25
+   ]
+  },
+  {
+   "id": "rock-arch",
+   "kind": "thing",
+   "name": "Rock arch",
+   "description": "An arch of rock to walk through",
+   "words": "nature landscape gate stone way through canyon",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rock-arch.png"
+     ]
+    }
+   ],
+   "anchor": [
+    54,
+    67
+   ],
+   "body": [
+    2.5,
+    2.75,
+    106,
+    64.25
+   ]
+  },
+  {
+   "id": "cave",
+   "kind": "thing",
+   "name": "Cave",
+   "description": "A dark cave in a rock",
+   "words": "nature landscape way in bear dark mountain",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cave.png"
+     ]
+    }
+   ],
+   "anchor": [
+    58,
+    72
+   ],
+   "body": [
+    2.5,
+    2.5,
+    107.25,
+    69.5
+   ]
+  },
+  {
+   "id": "sun",
+   "kind": "thing",
+   "name": "Sun",
+   "description": "A yellow sun with rays that turn",
+   "words": "sky weather summer day shine warm",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "sun.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    58.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "rainbow",
+   "kind": "thing",
+   "name": "Rainbow",
+   "description": "A rainbow in seven colours",
+   "words": "sky weather colours rain sun bow",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rainbow.png"
+     ]
+    }
+   ],
+   "anchor": [
+    81,
+    81.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "fluffy-cloud",
+   "kind": "thing",
+   "name": "Fluffy cloud",
+   "description": "A white cloud",
+   "words": "sky weather white soft",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fluffy-cloud.png"
+     ]
+    }
+   ],
+   "anchor": [
+    34,
+    34.75
+   ],
+   "body": "none"
+  },
+  {
+   "id": "rain-cloud",
+   "kind": "thing",
+   "name": "Rain cloud",
+   "description": "A grey cloud with rain",
+   "words": "sky weather rain wet storm drops",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "rain-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    56.5
+   ],
+   "body": "none"
+  },
+  {
+   "id": "thunder-cloud",
+   "kind": "thing",
+   "name": "Thunder cloud",
+   "description": "A dark cloud with a flash of lightning",
+   "words": "sky weather lightning storm flash electric danger",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "thunder-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    75.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "snow-cloud",
+   "kind": "thing",
+   "name": "Snow cloud",
+   "description": "A cloud with snow",
+   "words": "sky weather snow winter flakes cold",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "snow-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    55
+   ],
+   "body": "none"
+  },
+  {
+   "id": "tall-cactus",
+   "kind": "thing",
+   "name": "Tall cactus",
+   "description": "A tall cactus with two arms",
+   "words": "nature landscape desert cowboy plant prickly",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tall-cactus.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    24,
+    65.5
+   ],
+   "body": [
+    2.75,
+    2.75,
+    45,
+    62.75
+   ]
+  },
+  {
+   "id": "round-cactus",
+   "kind": "thing",
+   "name": "Round cactus",
+   "description": "A small round cactus with a flower",
+   "words": "nature landscape desert plant prickly",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "round-cactus.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    15,
+    30
+   ],
+   "body": [
+    2.5,
+    2.5,
+    25,
+    27.5
+   ]
+  },
+  {
+   "id": "pyramid",
+   "kind": "thing",
+   "name": "Pyramid",
+   "description": "A great pyramid of yellow stone",
+   "words": "nature landscape egypt desert pharaoh tomb mummy",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pyramid.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    78,
+    126
+   ],
+   "body": [
+    2.5,
+    2,
+    151,
+    124
+   ]
+  },
+  {
+   "id": "cow-skull",
+   "kind": "thing",
+   "name": "Dry skull",
+   "description": "The skull of an animal with horns",
+   "words": "desert bones cowboy cactus",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cow-skull.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    20
+   ],
+   "body": "none"
+  },
+  {
+   "id": "jungle-tree",
+   "kind": "thing",
+   "name": "Jungle tree",
+   "description": "A giant tree with vines",
+   "words": "nature landscape jungle rainforest high wood monkey",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "jungle-tree.png"
+     ]
+    }
+   ],
+   "anchor": [
+    59,
+    152
+   ],
+   "body": "none"
+  },
+  {
+   "id": "fern",
+   "kind": "thing",
+   "name": "Fern",
+   "description": "A bush with long leaves",
+   "words": "nature landscape jungle plant bush leaves",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fern.png"
+     ]
+    }
+   ],
+   "anchor": [
+    28,
+    25.5
+   ],
+   "body": "none"
+  },
+  {
+   "id": "banana-plant",
+   "kind": "thing",
+   "name": "Banana plant",
+   "description": "A plant with big leaves and bananas",
+   "words": "nature landscape jungle fruit tree monkey",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "banana-plant.png"
+     ]
+    }
+   ],
+   "anchor": [
+    49,
+    85
+   ],
+   "body": "none"
+  },
+  {
+   "id": "temple",
+   "kind": "thing",
+   "name": "Jungle temple",
+   "description": "An old temple with steps and a stone face",
+   "words": "nature landscape ruins ancient jungle treasure",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "temple.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    68,
+    152.5
+   ],
+   "body": [
+    2.5,
+    2.75,
+    131,
+    149.75
+   ]
+  },
+  {
+   "id": "swamp-pool",
+   "kind": "thing",
+   "name": "Swamp",
+   "description": "A green pool with bubbles, reeds and a lily",
+   "words": "nature landscape mud marsh bog frog water",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "swamp-pool.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    43,
+    51
+   ],
+   "body": [
+    2.5,
+    2.75,
+    81,
+    48.25
+   ]
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "knockabout",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26.15.1 <27",
+    "npm": ">=11"
+  },
+  "workspaces": [
+    "packages/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "check": "npm run check:types && npm run check:public-types && npm run check:lint && npm run check:imports && npm run check:determinism && npm run check:licences",
+    "check:types": "tsc -b",
+    "check:public-types": "node scripts/check-public-types.ts",
+    "check:lint": "biome ci .",
+    "check:imports": "node scripts/check-imports.ts",
+    "check:determinism": "node scripts/check-determinism.ts",
+    "check:licences": "node scripts/check-licences.ts",
+    "fix": "biome check --write .",
+    "test": "vitest run",
+    "golden": "node scripts/store-golden.ts",
+    "build": "tsc -b && vite build --config tests/browser/vite.config.ts",
+    "test:browsers": "playwright test",
+    "room": "node examples/six-loose-bolts/make.ts",
+    "test:room": "npm run room && playwright test --config examples/six-loose-bolts/browser/playwright.config.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

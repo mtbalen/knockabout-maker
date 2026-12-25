@@ -1,0 +1,1564 @@
+{
+ "set": "stories-side",
+ "title": "Story characters side-on",
+ "about": "Heroes, magic people, pirates, clowns and creepy ones",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "superhero",
+   "kind": "thing",
+   "name": "Superhero",
+   "description": "A hero in green and yellow with a violet cape and a mask",
+   "words": "hero fly strong cape power person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "superhero.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "superhero-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "superhero-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "superhero-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "superhero-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "superhero-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    26,
+    56.75
+   ],
+   "body": [
+    14.5,
+    10,
+    22.75,
+    46.75
+   ]
+  },
+  {
+   "id": "prince",
+   "kind": "thing",
+   "name": "Prince",
+   "description": "A young prince in white with a small crown",
+   "words": "king royal castle fairy tale person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "prince.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "prince-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "prince-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "prince-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "prince-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "prince-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    29,
+    59.75
+   ],
+   "body": [
+    19,
+    10.75,
+    20,
+    49
+   ]
+  },
+  {
+   "id": "princess",
+   "kind": "thing",
+   "name": "Princess",
+   "description": "A princess in a pink dress who is not afraid",
+   "words": "queen royal castle fairy tale girl person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "princess.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "princess-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "princess-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "princess-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "princess-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "princess-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    28,
+    60.75
+   ],
+   "body": [
+    18,
+    12.75,
+    20,
+    48
+   ]
+  },
+  {
+   "id": "fairy",
+   "kind": "thing",
+   "name": "Fairy",
+   "description": "A small fairy with shining wings and a wand",
+   "words": "magic wings fly wand tale story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "fairy.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "fairy-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "fairy-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fairy-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "fairy-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fairy-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    24,
+    46.5
+   ],
+   "body": [
+    16.25,
+    9,
+    15.5,
+    37.5
+   ]
+  },
+  {
+   "id": "elf",
+   "kind": "thing",
+   "name": "Elf",
+   "description": "A cheerful elf in green with pointed ears",
+   "words": "magic christmas helper forest small story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "elf.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "elf-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "elf-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "elf-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "elf-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "elf-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    53.5
+   ],
+   "body": [
+    17,
+    8.75,
+    16,
+    44.75
+   ]
+  },
+  {
+   "id": "dwarf",
+   "kind": "thing",
+   "name": "Dwarf",
+   "description": "A broad dwarf with a red beard and a hammer",
+   "words": "miner mountain small beard hammer hero story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "dwarf.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "dwarf-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "dwarf-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dwarf-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "dwarf-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dwarf-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    24,
+    51.75
+   ],
+   "body": [
+    12.75,
+    9.25,
+    22.25,
+    42.5
+   ]
+  },
+  {
+   "id": "mermaid",
+   "kind": "thing",
+   "name": "Mermaid",
+   "description": "A mermaid with dark curls and an orange tail",
+   "words": "sea fish tail swim ocean magic story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "mermaid.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "mermaid-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "mermaid-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "mermaid-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mermaid-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    39,
+    54.25
+   ],
+   "body": [
+    28,
+    10.25,
+    22,
+    44
+   ]
+  },
+  {
+   "id": "genie",
+   "kind": "thing",
+   "name": "Genie",
+   "description": "A violet genie made of smoke who floats out of a lamp",
+   "words": "magic lamp wish spirit story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "genie.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "genie-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "genie-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "genie-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "genie-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    44,
+    62.75
+   ],
+   "body": [
+    32,
+    8.75,
+    24,
+    54
+   ]
+  },
+  {
+   "id": "santa",
+   "kind": "thing",
+   "name": "Father Christmas",
+   "description": "A round old man in red with a white beard",
+   "words": "santa claus christmas presents winter story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "santa.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "santa-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "santa-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "santa-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "santa-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "santa-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    65.75
+   ],
+   "body": [
+    17,
+    10.25,
+    26,
+    55.5
+   ]
+  },
+  {
+   "id": "snowman",
+   "kind": "thing",
+   "name": "Snowman",
+   "description": "A snowman with a carrot nose, a hat and a red scarf",
+   "words": "winter ice cold christmas snow story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "snowman.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "snowman-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "snowman-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowman-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "snowman-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowman-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 30
+     }
+    }
+   ],
+   "anchor": [
+    22,
+    62.5
+   ],
+   "body": [
+    9,
+    8.5,
+    26,
+    54
+   ]
+  },
+  {
+   "id": "pirate-captain",
+   "kind": "thing",
+   "name": "Pirate captain",
+   "description": "A pirate captain with a big hat, an eye patch and a green coat",
+   "words": "pirate ship treasure sea hero person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "pirate-captain.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "pirate-captain-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-captain-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-captain-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "pirate-captain-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-captain-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    30,
+    64.75
+   ],
+   "body": [
+    20,
+    15.75,
+    20,
+    49
+   ]
+  },
+  {
+   "id": "pirate",
+   "kind": "thing",
+   "name": "Pirate",
+   "description": "A pirate with a red scarf and a striped shirt",
+   "words": "enemy baddie ship treasure sea sailor person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "pirate.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "pirate-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "pirate-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    57.75
+   ],
+   "body": [
+    18,
+    11.5,
+    20,
+    46.25
+   ]
+  },
+  {
+   "id": "ninja",
+   "kind": "thing",
+   "name": "Ninja",
+   "description": "A ninja in black with a red belt",
+   "words": "fighter karate fast hidden hero person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "ninja.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "ninja-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "ninja-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ninja-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "ninja-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ninja-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    30,
+    59.75
+   ],
+   "body": [
+    20.5,
+    13.75,
+    18.75,
+    46
+   ]
+  },
+  {
+   "id": "clown",
+   "kind": "thing",
+   "name": "Clown",
+   "description": "A clown with pink hair, a red nose and a suit with white dots",
+   "words": "circus funny party joke story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "clown.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "clown-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "clown-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "clown-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "clown-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "clown-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    59.75
+   ],
+   "body": [
+    14.25,
+    10.75,
+    23.5,
+    49
+   ]
+  },
+  {
+   "id": "witch",
+   "kind": "thing",
+   "name": "Witch",
+   "description": "A witch with a pointed hat and a long nose",
+   "words": "magic spell halloween cauldron potion enemy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "witch.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "witch-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "witch-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "witch-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "witch-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "witch-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    69.75
+   ],
+   "body": [
+    21,
+    13,
+    20,
+    56.75
+   ]
+  },
+  {
+   "id": "vampire",
+   "kind": "thing",
+   "name": "Vampire",
+   "description": "A pale vampire in a black cape",
+   "words": "enemy baddie halloween night bat count teeth creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "vampire.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "vampire-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "vampire-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "vampire-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "vampire-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    50.75
+   ],
+   "body": [
+    15,
+    5,
+    20,
+    45.75
+   ]
+  },
+  {
+   "id": "zombie",
+   "kind": "thing",
+   "name": "Zombie",
+   "description": "A green zombie in torn clothes with its arms held out",
+   "words": "enemy baddie halloween undead monster creepy slow story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "zombie.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "frames": {
+      "strip": "zombie-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "zombie-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "zombie-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "zombie-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 26
+     }
+    }
+   ],
+   "anchor": [
+    27,
+    53.75
+   ],
+   "body": [
+    17,
+    5.75,
+    20,
+    48
+   ]
+  },
+  {
+   "id": "skeleton",
+   "kind": "thing",
+   "name": "Skeleton",
+   "description": "A walking skeleton with a club",
+   "words": "enemy baddie halloween undead bones monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "skeleton.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "skeleton-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "skeleton-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "skeleton-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "skeleton-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    52.5
+   ],
+   "body": [
+    16.5,
+    9.75,
+    16.75,
+    42.75
+   ]
+  },
+  {
+   "id": "mummy",
+   "kind": "thing",
+   "name": "Mummy",
+   "description": "A mummy wrapped in old cloth",
+   "words": "enemy baddie egypt pyramid desert halloween undead monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "mummy.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "frames": {
+      "strip": "mummy-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "mummy-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "mummy-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mummy-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 24
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    47.75
+   ],
+   "body": [
+    13,
+    5.5,
+    20,
+    42.25
+   ]
+  },
+  {
+   "id": "werewolf",
+   "kind": "thing",
+   "name": "Werewolf",
+   "description": "A big grey werewolf in torn trousers",
+   "words": "enemy baddie wolf halloween night moon monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "werewolf.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 14,
+     "frames": {
+      "strip": "werewolf-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "werewolf-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "werewolf-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "werewolf-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    62
+   ],
+   "body": [
+    17.5,
+    6,
+    29,
+    56
+   ]
+  },
+  {
+   "id": "pumpkin-head",
+   "kind": "thing",
+   "name": "Pumpkin head",
+   "description": "A scarecrow with a glowing pumpkin for a head",
+   "words": "enemy baddie halloween scarecrow monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "pumpkin-head.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "pumpkin-head-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "pumpkin-head-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "pumpkin-head-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pumpkin-head-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    51.75
+   ],
+   "body": [
+    15,
+    5,
+    20,
+    46.75
+   ]
+  }
+ ]
+}

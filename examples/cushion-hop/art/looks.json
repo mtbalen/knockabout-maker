@@ -1,0 +1,312 @@
+{
+  "pip-stand": {
+    "frames": ["pip-stand"],
+    "down": ["pip-stand"],
+    "up": ["pip-stand"],
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    }
+  },
+  "pip-walk": {
+    "frames": ["pip-walk-1", "pip-walk-2"],
+    "down": ["pip-walk-1", "pip-walk-2"],
+    "up": ["pip-walk-1", "pip-walk-2"],
+    "fps": 8,
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    }
+  },
+  "pip-jump": {
+    "frames": ["pip-jump"],
+    "down": ["pip-jump"],
+    "up": ["pip-jump"],
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    }
+  },
+  "pip-hurt": {
+    "frames": ["pip-hurt"],
+    "down": ["pip-hurt"],
+    "up": ["pip-hurt"],
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    }
+  },
+  "cushion": {
+    "anchor": {
+      "x": 18,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -15,
+      "y": -14,
+      "w": 30,
+      "h": 14
+    }
+  },
+  "puff": {
+    "frames": ["puff-1", "puff-2"],
+    "down": ["puff-1", "puff-2"],
+    "up": ["puff-1", "puff-2"],
+    "fps": 4,
+    "anchor": {
+      "x": 23,
+      "y": 40
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -32,
+      "w": 28,
+      "h": 32
+    }
+  },
+  "puff-asleep": {
+    "frames": ["puff-asleep"],
+    "down": ["puff-asleep"],
+    "up": ["puff-asleep"],
+    "anchor": {
+      "x": 23,
+      "y": 42
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -32,
+      "w": 28,
+      "h": 32
+    }
+  },
+  "berry": {
+    "anchor": {
+      "x": 11,
+      "y": 13
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 10
+    }
+  },
+  "basket": {
+    "anchor": {
+      "x": 36,
+      "y": 56
+    },
+    "shape": {
+      "kind": "box",
+      "x": -28,
+      "y": -34,
+      "w": 56,
+      "h": 34
+    }
+  },
+  "ground": {
+    "anchor": {
+      "x": 1,
+      "y": 0
+    },
+    "shape": {
+      "kind": "box",
+      "x": 0,
+      "y": 0,
+      "w": 80,
+      "h": 66
+    }
+  },
+  "pond": {
+    "frames": ["pond-1", "pond-2"],
+    "fps": 2,
+    "anchor": {
+      "x": 1,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "plank": {
+    "anchor": {
+      "x": 50,
+      "y": 2
+    },
+    "shape": {
+      "kind": "box",
+      "x": -48,
+      "y": 0,
+      "w": 96,
+      "h": 12
+    }
+  },
+  "raft": {
+    "anchor": {
+      "x": 45,
+      "y": 2
+    },
+    "shape": {
+      "kind": "box",
+      "x": -43,
+      "y": 0,
+      "w": 86,
+      "h": 13
+    }
+  },
+  "fence": {
+    "anchor": {
+      "x": 13,
+      "y": 34
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -32,
+      "w": 20,
+      "h": 32
+    }
+  },
+  "hay": {
+    "anchor": {
+      "x": 26,
+      "y": 108
+    },
+    "shape": {
+      "kind": "box",
+      "x": -24,
+      "y": -106,
+      "w": 48,
+      "h": 106
+    }
+  },
+  "flag": {
+    "anchor": {
+      "x": 8,
+      "y": 56
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "tree": {
+    "anchor": {
+      "x": 38,
+      "y": 101
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "bush": {
+    "anchor": {
+      "x": 28,
+      "y": 28
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "cloud": {
+    "anchor": {
+      "x": 118,
+      "y": 32
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "sky": {
+    "density": 2,
+    "anchor": {
+      "x": 323,
+      "y": 183
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "hills": {
+    "density": 2,
+    "anchor": {
+      "x": 2,
+      "y": 200
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "score-board": {
+    "density": 3,
+    "anchor": {
+      "x": 323,
+      "y": 183
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "button": {
+    "anchor": {
+      "x": 70,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -70,
+      "y": -18,
+      "w": 140,
+      "h": 36
+    }
+  },
+  "panel": {
+    "anchor": {
+      "x": 235,
+      "y": 29
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "title": {
+    "density": 3,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "red-splat.png",
+    "sha256": "9f821789ae6eef40f72cb8f3143bcd9f5c36dac5fadfcd73b9a70620a52210f0",
+    "width": 160,
+    "height": 160
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

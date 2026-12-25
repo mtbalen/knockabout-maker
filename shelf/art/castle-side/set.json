@@ -1,0 +1,2191 @@
+{
+ "set": "castle-side",
+ "title": "Castle side-on",
+ "about": "Knights, a dragon, goblins, treasure and stone walls",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "knight",
+   "kind": "thing",
+   "name": "Knight",
+   "description": "A knight in shining armour with a red plume, a sword and a shield",
+   "words": "hero soldier armour sword fight player person man woman",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "knight.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "knight-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "knight-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "knight-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "knight-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "knight-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    30,
+    64.75
+   ],
+   "body": [
+    20,
+    10.5,
+    20,
+    54.25
+   ]
+  },
+  {
+   "id": "archer",
+   "kind": "thing",
+   "name": "Archer",
+   "description": "An archer with a long plait, a plum hat with a feather, and a bow",
+   "words": "hero bow arrow shoot hunter forest girl player person",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "archer.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "archer-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "archer-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "archer-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "archer-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "archer-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    30,
+    57.5
+   ],
+   "body": [
+    21.25,
+    10.25,
+    17.75,
+    47.25
+   ]
+  },
+  {
+   "id": "wizard",
+   "kind": "thing",
+   "name": "Wizard",
+   "description": "An old wizard with a long white beard, a purple hat and a glowing staff",
+   "words": "magic spell witch old man staff hero person",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "wizard.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "wizard-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "wizard-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "wizard-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "wizard-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "wizard-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    31,
+    71.75
+   ],
+   "body": [
+    21,
+    15.25,
+    20,
+    56.5
+   ]
+  },
+  {
+   "id": "queen",
+   "kind": "thing",
+   "name": "Queen",
+   "description": "A queen in a violet dress with a golden crown",
+   "words": "princess royal crown lady woman person friend",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "queen.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "queen-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "queen-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    53.75
+   ],
+   "body": [
+    9,
+    5.75,
+    20,
+    48
+   ]
+  },
+  {
+   "id": "king",
+   "kind": "thing",
+   "name": "King",
+   "description": "A round king with a brown beard, a crown and a red cloak",
+   "words": "royal crown ruler father man person friend",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "king.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "king-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "king-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    20,
+    53.75
+   ],
+   "body": [
+    7.25,
+    5.75,
+    25.5,
+    48
+   ]
+  },
+  {
+   "id": "guard",
+   "kind": "thing",
+   "name": "Guard",
+   "description": "A castle guard in blue with a long spear",
+   "words": "soldier watch castle spear person man",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "guard.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "guard-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "guard-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "guard-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "guard-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    63.75
+   ],
+   "body": [
+    24,
+    14.75,
+    20,
+    49
+   ]
+  },
+  {
+   "id": "goblin",
+   "kind": "thing",
+   "name": "Goblin",
+   "description": "A small green goblin with long ears and a spiky club",
+   "words": "monster enemy baddie green troll bad club",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "goblin.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "goblin-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "goblin-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "goblin-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "goblin-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    40.5
+   ],
+   "body": [
+    15,
+    7.5,
+    16,
+    33
+   ]
+  },
+  {
+   "id": "ogre",
+   "kind": "thing",
+   "name": "Ogre",
+   "description": "A huge blue-grey ogre with tusks and a tree trunk of a club",
+   "words": "giant monster enemy troll big boss baddie strong",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "ogre.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "frames": {
+      "strip": "ogre-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "ogre-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "ogre-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ogre-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    37,
+    70.25
+   ],
+   "body": [
+    20,
+    6.5,
+    33.75,
+    63.75
+   ]
+  },
+  {
+   "id": "bandit",
+   "kind": "thing",
+   "name": "Bandit",
+   "description": "A robber in a red-brown hood with an axe",
+   "words": "thief robber enemy baddie rogue bad man person",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "bandit.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "bandit-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "bandit-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "bandit-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "bandit-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    54.75
+   ],
+   "body": [
+    15,
+    8.75,
+    20,
+    46
+   ]
+  },
+  {
+   "id": "dragon",
+   "kind": "thing",
+   "name": "Dragon",
+   "description": "A big green dragon with red wings, for the end of a game",
+   "words": "boss monster fire wings enemy lizard giant",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "dragon.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 9,
+     "frames": {
+      "strip": "dragon-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "dragon-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "dragon-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dragon-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 55
+     }
+    }
+   ],
+   "anchor": [
+    68,
+    84.25
+   ],
+   "body": [
+    40,
+    11.75,
+    56,
+    72.5
+   ]
+  },
+  {
+   "id": "bat",
+   "kind": "thing",
+   "name": "Bat",
+   "description": "A dark bat with yellow eyes",
+   "words": "fly wings night monster enemy animal vampire",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "bat.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "bat-hurt.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 70,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    25
+   ],
+   "body": [
+    9,
+    0,
+    20,
+    25
+   ]
+  },
+  {
+   "id": "slime",
+   "kind": "thing",
+   "name": "Slime",
+   "description": "A green blob that hops along",
+   "words": "blob jelly goo monster enemy green hop",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "slime.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "slime-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "slime-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "slime-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    34.25
+   ],
+   "body": [
+    11,
+    15.25,
+    26,
+    19
+   ]
+  },
+  {
+   "id": "coin",
+   "kind": "thing",
+   "name": "Coin",
+   "description": "A gold coin with a star, turning",
+   "words": "money gold treasure points collect",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "coin.png",
+      "count": 8
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    23.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    21,
+    21
+   ]
+  },
+  {
+   "id": "coins",
+   "kind": "thing",
+   "name": "Pile of coins",
+   "description": "A heap of gold coins",
+   "words": "money gold treasure rich heap",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "coins.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    15.75
+   ],
+   "body": [
+    2.5,
+    2.25,
+    33,
+    13.5
+   ]
+  },
+  {
+   "id": "gem-red",
+   "kind": "thing",
+   "name": "Red gem",
+   "description": "A sparkling red jewel",
+   "words": "jewel diamond ruby treasure red collect stone",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "gem-red.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    21.5
+   ],
+   "body": [
+    2.75,
+    2,
+    20.5,
+    19.5
+   ]
+  },
+  {
+   "id": "gem-blue",
+   "kind": "thing",
+   "name": "Blue gem",
+   "description": "A sparkling blue jewel",
+   "words": "jewel diamond sapphire treasure blue collect stone",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "gem-blue.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    21.5
+   ],
+   "body": [
+    2.75,
+    2,
+    20.5,
+    19.5
+   ]
+  },
+  {
+   "id": "gem-green",
+   "kind": "thing",
+   "name": "Green gem",
+   "description": "A sparkling green jewel",
+   "words": "jewel diamond emerald treasure green collect stone",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "gem-green.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    13,
+    21.5
+   ],
+   "body": [
+    2.75,
+    2,
+    20.5,
+    19.5
+   ]
+  },
+  {
+   "id": "key",
+   "kind": "thing",
+   "name": "Gold key",
+   "description": "A big golden key",
+   "words": "open lock door gold unlock",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "key.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    26
+   ],
+   "body": [
+    2.75,
+    2.25,
+    20.75,
+    23.75
+   ]
+  },
+  {
+   "id": "potion-red",
+   "kind": "thing",
+   "name": "Red potion",
+   "description": "A round bottle with a red drink, to get well",
+   "words": "health drink bottle medicine heal life magic",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "potion-red.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    26.5
+   ],
+   "body": [
+    2.75,
+    2,
+    18.5,
+    24.5
+   ]
+  },
+  {
+   "id": "potion-blue",
+   "kind": "thing",
+   "name": "Blue potion",
+   "description": "A round bottle with a blue drink",
+   "words": "magic drink bottle mana power spell",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "potion-blue.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    26.5
+   ],
+   "body": [
+    2.75,
+    2,
+    18.5,
+    24.5
+   ]
+  },
+  {
+   "id": "sword",
+   "kind": "thing",
+   "name": "Sword",
+   "description": "A shining sword",
+   "words": "weapon blade fight knight steel",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sword.png"
+     ]
+    }
+   ],
+   "anchor": [
+    6,
+    26
+   ],
+   "body": [
+    2.25,
+    2.75,
+    20.5,
+    23.25
+   ]
+  },
+  {
+   "id": "shield",
+   "kind": "thing",
+   "name": "Shield",
+   "description": "A red and white shield with a steel rim",
+   "words": "armour protect knight safe block",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "shield.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    25.25
+   ],
+   "body": [
+    2.25,
+    2.25,
+    23.5,
+    23
+   ]
+  },
+  {
+   "id": "crown",
+   "kind": "thing",
+   "name": "Crown",
+   "description": "A golden crown with red stones",
+   "words": "king queen gold royal treasure",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crown.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    20.25
+   ],
+   "body": [
+    2.5,
+    2.75,
+    23,
+    17.5
+   ]
+  },
+  {
+   "id": "scroll",
+   "kind": "thing",
+   "name": "Treasure map",
+   "description": "An old map with a red cross",
+   "words": "scroll paper treasure find pirate cross secret",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "scroll.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    22.5
+   ],
+   "body": [
+    2.75,
+    2,
+    24.5,
+    20.5
+   ]
+  },
+  {
+   "id": "book",
+   "kind": "thing",
+   "name": "Spell book",
+   "description": "A thick violet book with a gold star",
+   "words": "magic read spell witch wizard story",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "book.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    26.25
+   ],
+   "body": [
+    2,
+    2.25,
+    20.5,
+    24
+   ]
+  },
+  {
+   "id": "chest",
+   "kind": "thing",
+   "name": "Treasure chest",
+   "description": "A wooden chest with iron bands, shut or open and full of gold",
+   "words": "treasure box gold open loot prize",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "chest.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "frames": [
+      "chest-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    39.25
+   ],
+   "body": [
+    2.5,
+    13.5,
+    31,
+    25.75
+   ]
+  },
+  {
+   "id": "spikes",
+   "kind": "thing",
+   "name": "Spikes",
+   "description": "Sharp steel spikes that come out of a stone plate",
+   "words": "trap danger sharp hurt ouch",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "spikes.png"
+     ]
+    },
+    {
+     "name": "Up and down",
+     "fps": 6,
+     "frames": {
+      "strip": "spikes-up-and-down.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hidden",
+     "letsThrough": true,
+     "frames": [
+      "spikes-hidden.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    23.25
+   ],
+   "body": [
+    4.75,
+    5.5,
+    28.5,
+    17.75
+   ]
+  },
+  {
+   "id": "axe-trap",
+   "kind": "thing",
+   "name": "Swinging axe",
+   "description": "A great blade that swings on a pole",
+   "words": "trap danger pendulum blade sharp",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "axe-trap.png",
+      "count": 8
+     }
+    }
+   ],
+   "anchor": [
+    54,
+    65.75
+   ],
+   "body": [
+    42.75,
+    21.75,
+    22.75,
+    44
+   ]
+  },
+  {
+   "id": "bomb",
+   "kind": "thing",
+   "name": "Bomb",
+   "description": "A round black bomb with a burning fuse",
+   "words": "explode bang boom danger fuse",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "bomb.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    12,
+    31.75
+   ],
+   "body": "round"
+  },
+  {
+   "id": "arrow",
+   "kind": "thing",
+   "name": "Arrow",
+   "description": "An arrow with red feathers, flying",
+   "words": "shoot shot bow fly",
+   "group": "Shots and effects",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "arrow.png"
+     ]
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    17,
+    7.5
+   ],
+   "body": [
+    5.75,
+    3.25,
+    25.5,
+    4.25
+   ]
+  },
+  {
+   "id": "fireball",
+   "kind": "thing",
+   "name": "Fireball",
+   "description": "A flying ball of fire",
+   "words": "fire magic shoot shot hot flame spell",
+   "group": "Shots and effects",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "fireball.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    24,
+    21.25
+   ],
+   "body": [
+    7.75,
+    8.5,
+    21.25,
+    12.75
+   ]
+  },
+  {
+   "id": "magic-bolt",
+   "kind": "thing",
+   "name": "Magic spark",
+   "description": "A mint green star of magic, flying",
+   "words": "magic spell shoot shot star wizard",
+   "group": "Shots and effects",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "magic-bolt.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    13,
+    23.5
+   ],
+   "body": "round"
+  },
+  {
+   "id": "door",
+   "kind": "thing",
+   "name": "Castle door",
+   "description": "A wooden door in a stone arch, shut or open",
+   "words": "open close enter gate house way in",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "door.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "door-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    58.5
+   ],
+   "body": [
+    2.5,
+    2.75,
+    39,
+    55.75
+   ]
+  },
+  {
+   "id": "gate",
+   "kind": "thing",
+   "name": "Castle gate",
+   "description": "A wide stone gate with an iron grille that goes up",
+   "words": "castle door portcullis open close enter bars way in",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "gate.png"
+     ]
+    },
+    {
+     "name": "Opens",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "gate-opens.png",
+      "count": 5
+     }
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "gate-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    41,
+    88
+   ],
+   "body": [
+    2,
+    4,
+    78,
+    84
+   ]
+  },
+  {
+   "id": "stone-block",
+   "kind": "thing",
+   "name": "Stone block",
+   "description": "A square block of grey stone",
+   "words": "wall brick cube castle push",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    40
+   ],
+   "body": [
+    2.5,
+    2.5,
+    33,
+    37.5
+   ]
+  },
+  {
+   "id": "castle-wall",
+   "kind": "thing",
+   "name": "Castle wall",
+   "description": "A piece of castle wall with battlements",
+   "words": "stone fence battlements fort block",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "castle-wall.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    35,
+    52.75
+   ],
+   "body": [
+    2.5,
+    2,
+    65,
+    50.75
+   ]
+  },
+  {
+   "id": "barrel",
+   "kind": "thing",
+   "name": "Barrel",
+   "description": "A wooden barrel with iron hoops",
+   "words": "wood keg roll box container",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "barrel.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    16,
+    36
+   ],
+   "body": [
+    2,
+    2.5,
+    28,
+    33.5
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "crate",
+   "kind": "thing",
+   "name": "Crate",
+   "description": "A wooden box with an iron frame",
+   "words": "box wood push block chest",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crate.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    39
+   ],
+   "body": [
+    2,
+    2.5,
+    32,
+    36.5
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "crates",
+   "kind": "thing",
+   "name": "Heap of crates",
+   "description": "Boxes, bottles and a barrel piled up",
+   "words": "boxes pile stack wood stuff",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crates.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    47
+   ],
+   "body": [
+    2.5,
+    2.5,
+    39,
+    44.5
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "table",
+   "kind": "thing",
+   "name": "Wooden table",
+   "description": "A plain wooden table",
+   "words": "furniture eat inn desk",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "table.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    28.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    39,
+    26
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "feast",
+   "kind": "thing",
+   "name": "Feast table",
+   "description": "A long table laid with plates, bottles and candles",
+   "words": "food dinner eat party furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "feast.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    40.75
+   ],
+   "body": [
+    2.25,
+    2.5,
+    33.5,
+    38.25
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "bed",
+   "kind": "thing",
+   "name": "Straw bed",
+   "description": "A simple bed with a pillow",
+   "words": "sleep night furniture room",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bed.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    20
+   ],
+   "body": [
+    2.75,
+    2.75,
+    40.5,
+    17.25
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "shelves",
+   "kind": "thing",
+   "name": "Bookcase",
+   "description": "A high wooden bookcase full of books and jars",
+   "words": "bookshelf furniture cupboard library read shelves",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "shelves.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    57.5
+   ],
+   "body": [
+    2.5,
+    2,
+    39,
+    55.5
+   ]
+  },
+  {
+   "id": "rubble",
+   "kind": "thing",
+   "name": "Rubble",
+   "description": "A heap of broken stones",
+   "words": "rocks stones broken ruin",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rubble.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    24
+   ],
+   "body": [
+    2.5,
+    2.5,
+    45,
+    21.5
+   ],
+   "from": [
+    "kaykit-dungeon-remastered"
+   ]
+  },
+  {
+   "id": "banner-red",
+   "kind": "thing",
+   "name": "Red banner",
+   "description": "A long red banner with a gold star, moving in the wind",
+   "words": "flag cloth hang castle",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "banner-red.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    51
+   ],
+   "body": "none"
+  },
+  {
+   "id": "banner-blue",
+   "kind": "thing",
+   "name": "Blue banner",
+   "description": "A long blue banner with a gold star, moving in the wind",
+   "words": "flag cloth hang castle",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "banner-blue.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    19,
+    51
+   ],
+   "body": "none"
+  },
+  {
+   "id": "torch",
+   "kind": "thing",
+   "name": "Torch",
+   "description": "A burning torch on a stand",
+   "words": "fire light lamp flame burn",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "torch.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Out",
+     "frames": [
+      "torch-out.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    55.5
+   ],
+   "body": "none"
+  },
+  {
+   "id": "candles",
+   "kind": "thing",
+   "name": "Candles",
+   "description": "Three candles, burning",
+   "words": "light fire wax lamp",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "candles.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    12,
+    28
+   ],
+   "body": "none"
+  },
+  {
+   "id": "pillar",
+   "kind": "thing",
+   "name": "Pillar",
+   "description": "A tall stone pillar",
+   "words": "column stone temple post",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pillar.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    14,
+    72.25
+   ],
+   "body": [
+    2.5,
+    2.75,
+    23,
+    69.5
+   ]
+  },
+  {
+   "id": "pillar-broken",
+   "kind": "thing",
+   "name": "Broken pillar",
+   "description": "A stone pillar with its top broken off",
+   "words": "column ruin stone old temple",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pillar-broken.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    32.25
+   ],
+   "body": [
+    2.5,
+    2,
+    36.5,
+    30.25
+   ]
+  },
+  {
+   "id": "statue",
+   "kind": "thing",
+   "name": "Statue",
+   "description": "A stone statue of a knight with a sword",
+   "words": "stone knight monument figure",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "statue.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    70.25
+   ],
+   "body": [
+    2.5,
+    2,
+    35,
+    68.25
+   ]
+  },
+  {
+   "id": "throne",
+   "kind": "thing",
+   "name": "Throne",
+   "description": "A golden throne with a red cushion",
+   "words": "king queen chair seat royal",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "throne.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    18,
+    68.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    31,
+    66
+   ]
+  },
+  {
+   "id": "tower",
+   "kind": "thing",
+   "name": "Tower",
+   "description": "A tall round tower with a red roof and a flag",
+   "words": "castle building high stone",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "tower.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    26,
+    141.75
+   ],
+   "body": [
+    2.5,
+    2.5,
+    47,
+    139.25
+   ]
+  },
+  {
+   "id": "tent",
+   "kind": "thing",
+   "name": "Tent",
+   "description": "A striped tent with a little flag",
+   "words": "camp sleep knight market",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tent.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    29,
+    64.5
+   ],
+   "body": [
+    2.25,
+    2.25,
+    53.5,
+    62.25
+   ]
+  },
+  {
+   "id": "well",
+   "kind": "thing",
+   "name": "Well",
+   "description": "A stone well with a small roof and a bucket",
+   "words": "water bucket village drink",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "well.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    54
+   ],
+   "body": [
+    2,
+    2.5,
+    36,
+    51.5
+   ]
+  },
+  {
+   "id": "signpost",
+   "kind": "thing",
+   "name": "Signpost",
+   "description": "A wooden post with two arrows",
+   "words": "sign way arrow direction left right",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "signpost.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    43
+   ],
+   "body": "none"
+  },
+  {
+   "id": "campfire",
+   "kind": "thing",
+   "name": "Campfire",
+   "description": "A small fire between stones",
+   "words": "fire hot camp flame burn wood",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "campfire.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    32.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "weapon-rack",
+   "kind": "thing",
+   "name": "Weapon rack",
+   "description": "A wooden rack with a sword, an axe and a spear",
+   "words": "swords axe spear armour shop",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "weapon-rack.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    50.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    39,
+    48
+   ]
+  },
+  {
+   "id": "flag",
+   "kind": "thing",
+   "name": "Goal flag",
+   "description": "A yellow flag on a pole, waving",
+   "words": "finish end win level goal",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "flag.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    9,
+    65.5
+   ],
+   "body": [
+    2,
+    2.5,
+    31.5,
+    63
+   ]
+  },
+  {
+   "id": "castle",
+   "kind": "thing",
+   "name": "Castle",
+   "description": "A whole castle with four towers and red roofs",
+   "words": "home building palace king fort finish",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 6,
+     "frames": {
+      "strip": "castle.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    69,
+    145
+   ],
+   "body": [
+    2.5,
+    2.25,
+    133,
+    142.75
+   ]
+  }
+ ]
+}

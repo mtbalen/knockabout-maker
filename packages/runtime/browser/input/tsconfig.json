@@ -1,0 +1,17 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"],
+    "rootDir": "../../..",
+    "outDir": "../../dist/browser-input-types",
+    "tsBuildInfoFile": "../../dist/browser-input-types/input.tsbuildinfo"
+  },
+  "include": ["**/*.ts"],
+  "references": [
+    { "path": "../../../model" },
+    { "path": "../.." },
+    { "path": "../../src/view" },
+    { "path": "../../src/sim" }
+  ]
+}

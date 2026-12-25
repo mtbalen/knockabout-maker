@@ -1,0 +1,519 @@
+/* biome-ignore-all lint/style/noDescendingSpecificity: grouped by part, and no two of these meet */
+.stage {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--floor);
+}
+.stage .layer-button span {
+  max-width: 110px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.stage .zoom {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.stage .zoom .mono {
+  min-width: 52px;
+  padding: 0 4px;
+}
+.stage .field.number .input {
+  width: 58px;
+}
+.ground {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.ground.tall {
+  flex-direction: row;
+}
+.along {
+  position: relative;
+  flex: none;
+  height: 32px;
+  overflow: hidden;
+  background: var(--behind);
+  border-top: var(--stroke) solid var(--line);
+  cursor: pointer;
+  touch-action: none;
+}
+.along.tall {
+  width: 32px;
+  height: auto;
+  border-top: 0;
+  border-left: var(--stroke) solid var(--line);
+}
+.along:focus-visible {
+  outline-offset: -3px;
+}
+.along svg {
+  position: absolute;
+  inset: 3px 0;
+  width: 100%;
+  height: calc(100% - 6px);
+  fill: var(--quiet);
+}
+.along.tall svg {
+  inset: 0 3px;
+  width: calc(100% - 6px);
+  height: 100%;
+}
+.along .seen {
+  position: absolute;
+  inset: 0;
+  box-sizing: border-box;
+  border: 3px solid var(--when);
+  background: color-mix(in srgb, var(--when) 18%, transparent);
+  cursor: grab;
+}
+.along:active .seen {
+  cursor: grabbing;
+}
+.floor {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+}
+.floor:focus-visible {
+  outline-offset: -3px;
+}
+.floor.over {
+  cursor: grab;
+}
+.floor.placing {
+  cursor: crosshair;
+}
+.floor.lifted {
+  cursor: grabbing;
+}
+.floor.ready-to-pan {
+  cursor: grab;
+}
+.floor.panning {
+  cursor: grabbing;
+}
+.floor .scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.floor .ghost {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  outline: 1px dashed var(--text);
+  opacity: 0.55;
+  pointer-events: none;
+}
+.floor .ghost .portrait img {
+  background: none;
+}
+/* A finger does not hover, and would leave it behind. */
+@media (hover: none) {
+  .floor .ghost {
+    display: none;
+  }
+}
+.floor .count,
+.floor .stopped {
+  position: absolute;
+  padding: 2px 9px;
+  background: var(--text);
+  color: var(--panel);
+  font-weight: 650;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.floor .stopped {
+  inset: 24px 24px auto;
+  padding: 10px 14px;
+  white-space: normal;
+}
+.floor .menu-point {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+}
+.compass {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 72px;
+  height: 48px;
+  padding: 2px;
+  background: var(--panel);
+  border: var(--stroke) solid var(--hair);
+  pointer-events: none;
+}
+.compass path {
+  stroke: var(--line);
+  stroke-width: 2;
+}
+.compass text {
+  font: 750 13px var(--font-head);
+  fill: var(--text);
+  text-anchor: middle;
+}
+.foot {
+  flex: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  height: 0;
+  overflow: visible;
+  position: relative;
+  pointer-events: none;
+  font-size: var(--size-least);
+}
+.foot > span {
+  position: absolute;
+  left: 8px;
+  bottom: 6px;
+  padding: 1px 7px;
+  background: var(--panel);
+  color: var(--text);
+}
+.foot > span:empty {
+  display: none;
+}
+.foot > .on-screen {
+  left: auto;
+  right: 8px;
+}
+.on-screen {
+  font-size: var(--size-least);
+  padding: 1px 7px;
+  border: var(--stroke) dashed var(--when);
+}
+.pointed-at {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--size-least);
+  color: var(--quiet);
+}
+.palette {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 6px 12px;
+  background: var(--panel);
+  border-top: var(--stroke) solid var(--hair);
+}
+.palette .filling {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.palette .tiles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+  flex: 1 1 0;
+  min-width: 0;
+  max-height: 116px;
+  overflow: auto;
+  padding: 3px;
+}
+.tiles button {
+  width: 36px;
+  height: 36px;
+  padding: 0.5px;
+  border: var(--stroke) solid var(--hair);
+  touch-action: none;
+}
+.tiles button[aria-pressed="true"] {
+  border-color: var(--when);
+  box-shadow: 0 0 0 1.5px var(--when);
+}
+.tiles span {
+  display: block;
+  margin: auto;
+  width: 32px;
+  height: 32px;
+}
+.stage-view {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  max-width: 300px;
+}
+.layers {
+  width: 380px;
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.layers ul {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.layer {
+  padding: 4px 6px;
+  border: var(--stroke) solid var(--hair);
+}
+.layer + .layer {
+  margin-top: -1.5px;
+}
+.layer.fixed {
+  border-left: 4px dashed var(--when);
+}
+.layer .line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.layer .line .push {
+  margin-left: auto;
+}
+.layer-more {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding: 4px 0 6px;
+}
+.layer-more .pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.carried {
+  position: fixed;
+  z-index: 200;
+  left: -24px;
+  top: -24px;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+/* While the Rulebook asks: blue tape round the Stage, and what to do. */
+.floor.asking {
+  cursor: crosshair;
+}
+.floor.asking::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 4px solid var(--when);
+  pointer-events: none;
+}
+.floor .question {
+  position: absolute;
+  inset: 0 auto auto 50%;
+  translate: -50%;
+  display: flex;
+  gap: 10px;
+  margin: 0;
+  padding: 5px 14px 6px;
+  background: var(--panel);
+  color: var(--text);
+  border: 4px solid var(--when);
+  font-weight: 650;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.floor .question output {
+  font-variant-numeric: tabular-nums;
+}
+.floor .question span {
+  font-weight: 400;
+  color: var(--quiet);
+}
+.floor .speech {
+  position: absolute;
+  pointer-events: none;
+}
+.floor .words-box {
+  position: absolute;
+  z-index: 2;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 2px 4px;
+  border: 2px solid var(--when);
+  background: var(--panel);
+  color: var(--text);
+  font-family: inherit;
+  line-height: 1.3;
+  resize: none;
+  cursor: text;
+}
+
+/* Paths: numbers, a plus on each leg, and the ghost that shows the way. */
+.floor .path-marks {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.path-marks > .point,
+.path-marks > .plus,
+.path-marks > .walker-name {
+  position: absolute;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  color: #14231e;
+  background: #ffffff;
+  border: 2px solid #14231e;
+  font: 750 13px / 1 var(--font-head);
+}
+.path-marks > .point {
+  min-width: 22px;
+  height: 22px;
+  padding: 0 3px;
+  border-radius: 11px;
+}
+.path-marks > .point.chosen {
+  color: #ffffff;
+  background: #1d4fc4;
+  outline: 2px solid #ffffff;
+}
+.path-marks > .plus {
+  width: 18px;
+  height: 18px;
+  border-radius: 9px;
+  border-width: 1.5px;
+}
+.path-marks > .walker-name {
+  padding: 2px 6px;
+  border-width: 1px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.path-marks > .ghost {
+  position: absolute;
+  opacity: 0.6;
+}
+.ghost img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.floor .path-help kbd {
+  color: var(--text);
+}
+
+/* The label of what the player sees at the start. */
+.view-label {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  height: 28px;
+  background: var(--panel);
+  border: var(--stroke) solid var(--line);
+}
+.view-label .button {
+  height: 100%;
+  min-height: 0;
+  border: 0;
+}
+.view-label .mover {
+  padding: 0 10px;
+  font: 600 var(--size-small) / 1 var(--font);
+  color: var(--text);
+  background: none;
+  border: 0;
+  border-right: var(--stroke) solid var(--hair);
+  cursor: move;
+  touch-action: none;
+  white-space: nowrap;
+}
+.palette > .field {
+  flex: none;
+}
+.more-tiles {
+  flex: none;
+  white-space: nowrap;
+}
+.new-tiles {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 22px;
+  align-items: start;
+}
+.cells-room {
+  display: grid;
+  max-height: calc(100vh - 110px);
+  overflow: auto;
+  padding: 3px;
+}
+.cells {
+  position: relative;
+  max-width: 100%;
+  /* A chequered ground, so that what is see-through is seen. */
+  background: repeating-conic-gradient(var(--hair) 0 25%, var(--panel) 0 50%) 0 0 / 16px 16px;
+}
+.cells canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cells canvas.hard {
+  image-rendering: pixelated;
+}
+.cells button {
+  position: absolute;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow:
+    inset 0 0 0 0.5px #fff,
+    0 0 0 0.5px #1d1522;
+  touch-action: none;
+}
+.cells button[data-shape="full"] {
+  background: repeating-linear-gradient(45deg, #1d152299 0 2px, transparent 2px 7px);
+}
+.cells button[data-shape="ledge"] {
+  border-top: 4px solid #1d1522cc;
+}
+.cells button[data-shape="empty"] {
+  opacity: 0.35;
+}
+.cells button[data-shown] {
+  z-index: 1;
+  box-shadow: 0 0 0 2.5px var(--when);
+}
+.about-tiles {
+  display: grid;
+  gap: 10px;
+}
+.about-tiles .numbers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 14px;
+}
+.about-tiles .actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+.about-tiles .fault {
+  color: var(--bad);
+}
+.laid {
+  margin: 0;
+}
+.laid figcaption {
+  font-size: var(--size-small);
+}

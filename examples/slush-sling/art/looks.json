@@ -1,0 +1,290 @@
+{
+  "red-walk": {
+    "frames": ["p1-side-1", "p1-side-2"],
+    "down": ["p1-walk-1", "p1-walk-2"],
+    "up": ["p1-back-1", "p1-back-2"],
+    "fps": 8,
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "red-throw": {
+    "frames": ["p1-throw"],
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "red-splat": {
+    "frames": ["p1-splat"],
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "stand-red": {
+    "anchor": {
+      "x": 28,
+      "y": 30
+    },
+    "shape": {
+      "kind": "box",
+      "x": -24,
+      "y": -8,
+      "w": 48,
+      "h": 30
+    }
+  },
+  "blue-walk": {
+    "frames": ["p2-side-1", "p2-side-2"],
+    "down": ["p2-walk-1", "p2-walk-2"],
+    "up": ["p2-back-1", "p2-back-2"],
+    "fps": 8,
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "blue-throw": {
+    "frames": ["p2-throw"],
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "blue-splat": {
+    "frames": ["p2-splat"],
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    }
+  },
+  "stand-blue": {
+    "anchor": {
+      "x": 28,
+      "y": 30
+    },
+    "shape": {
+      "kind": "box",
+      "x": -24,
+      "y": -8,
+      "w": 48,
+      "h": 30
+    }
+  },
+  "scoop": {
+    "anchor": {
+      "x": 13,
+      "y": 14
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 12
+    }
+  },
+  "scoop-gold": {
+    "anchor": {
+      "x": 13,
+      "y": 14
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 12
+    }
+  },
+  "pie": {
+    "anchor": {
+      "x": 10,
+      "y": 10
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 9
+    }
+  },
+  "spot": {
+    "anchor": {
+      "x": 14,
+      "y": 10
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 6
+    }
+  },
+  "middle": {
+    "anchor": {
+      "x": 22,
+      "y": 16
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 6
+    }
+  },
+  "splat": {
+    "anchor": {
+      "x": 22,
+      "y": 14
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "pigeon": {
+    "frames": ["pigeon-1", "pigeon-2"],
+    "fps": 6,
+    "anchor": {
+      "x": 19,
+      "y": 15
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -7,
+      "w": 20,
+      "h": 14
+    }
+  },
+  "planter": {
+    "anchor": {
+      "x": 16,
+      "y": 23
+    },
+    "shape": {
+      "kind": "box",
+      "x": -8,
+      "y": -3,
+      "w": 16,
+      "h": 11
+    }
+  },
+  "hedge": {
+    "anchor": {
+      "x": 320,
+      "y": 12
+    },
+    "shape": {
+      "kind": "box",
+      "x": -320,
+      "y": -8,
+      "w": 640,
+      "h": 18
+    }
+  },
+  "plaza": {
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "title": {
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "panel": {
+    "anchor": {
+      "x": 235,
+      "y": 29
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "score-board": {
+    "anchor": {
+      "x": 265,
+      "y": 21
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "button-up": {
+    "anchor": {
+      "x": 70,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -70,
+      "y": -18,
+      "w": 140,
+      "h": 36
+    }
+  },
+  "button-over": {
+    "anchor": {
+      "x": 70,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -70,
+      "y": -18,
+      "w": 140,
+      "h": 36
+    }
+  }
+}

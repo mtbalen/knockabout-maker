@@ -1,0 +1,267 @@
+{
+  "frog-sit": {
+    "frames": ["frog-side"],
+    "down": ["frog-front"],
+    "up": ["frog-back"],
+    "isometric": true,
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 26
+  },
+  "frog-walk": {
+    "frames": ["frog-side-1", "frog-side-2"],
+    "down": ["frog-front-1", "frog-front-2"],
+    "up": ["frog-back-1", "frog-back-2"],
+    "isometric": true,
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 26,
+    "fps": 7
+  },
+  "drop": {
+    "anchor": {
+      "x": 10,
+      "y": 58
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "tortoise": {
+    "frames": ["tortoise-1", "tortoise-2"],
+    "down": ["tortoise-1", "tortoise-2"],
+    "up": ["tortoise-1", "tortoise-2"],
+    "isometric": true,
+    "fps": 3,
+    "anchor": {
+      "x": 28,
+      "y": 32
+    },
+    "shape": {
+      "kind": "box",
+      "x": -12,
+      "y": -12,
+      "w": 24,
+      "h": 24
+    },
+    "solidHeight": 16
+  },
+  "barrel": {
+    "anchor": {
+      "x": 24,
+      "y": 44
+    },
+    "shape": {
+      "kind": "box",
+      "x": -13,
+      "y": -13,
+      "w": 26,
+      "h": 26
+    },
+    "solidHeight": 30
+  },
+  "tiles-floor": {
+    "frames": ["floor-1", "floor-2"],
+    "anchor": {
+      "x": 32,
+      "y": 16
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "stone": {
+    "anchor": {
+      "x": 32,
+      "y": 48
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "hedge": {
+    "anchor": {
+      "x": 32,
+      "y": 48
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "grass": {
+    "anchor": {
+      "x": 16,
+      "y": 20
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "daisy": {
+    "anchor": {
+      "x": 16,
+      "y": 27
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "score-board": {
+    "density": 3,
+    "anchor": {
+      "x": 323,
+      "y": 183
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "button": {
+    "anchor": {
+      "x": 70,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -70,
+      "y": -18,
+      "w": 140,
+      "h": 36
+    }
+  },
+  "panel": {
+    "anchor": {
+      "x": 235,
+      "y": 29
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "title": {
+    "density": 3,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    }
+  },
+  "plant-thirsty": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "plant-happy": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "shroom-thirsty": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "shroom-happy": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "moon-thirsty": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "moon-half": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  },
+  "moon-done": {
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30
+  }
+}

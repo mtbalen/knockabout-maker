@@ -1,0 +1,46 @@
+{
+  "look": {
+    "fps": 3,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 18,
+      "y": 20
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 13
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 144,
+            "h": 152
+          },
+          {
+            "x": 144,
+            "y": 0,
+            "w": 144,
+            "h": 152
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "sock-teal.png",
+    "sha256": "6436cdaa225c99c555014ea04f5b51869122179014290e2d1a3a08d5a068ff98",
+    "width": 288,
+    "height": 152
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

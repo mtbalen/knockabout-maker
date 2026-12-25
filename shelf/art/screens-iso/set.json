@@ -1,0 +1,1048 @@
+{
+ "set": "screens-iso",
+ "title": "Buttons and bars",
+ "about": "Buttons, panels, speech bubbles, hearts, health bars, a stopwatch and signs for your own screens",
+ "source": "knockabout-art",
+ "style": "drawn",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "button-green",
+   "kind": "thing",
+   "name": "Green button",
+   "description": "A wide green button; put your own words on it",
+   "words": "button press click menu play start green go yes",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "button-green.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "button-green-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    52,
+    21
+   ]
+  },
+  {
+   "id": "button-blue",
+   "kind": "thing",
+   "name": "Blue button",
+   "description": "A wide blue button; put your own words on it",
+   "words": "button press click menu play start blue next",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "button-blue.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "button-blue-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    52,
+    21
+   ]
+  },
+  {
+   "id": "button-red",
+   "kind": "thing",
+   "name": "Red button",
+   "description": "A wide red button; put your own words on it",
+   "words": "button press click menu play start red stop no",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "button-red.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "button-red-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    52,
+    21
+   ]
+  },
+  {
+   "id": "button-yellow",
+   "kind": "thing",
+   "name": "Yellow button",
+   "description": "A wide yellow button; put your own words on it",
+   "words": "button press click menu play start yellow shop",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "button-yellow.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "button-yellow-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    52,
+    21
+   ]
+  },
+  {
+   "id": "button-violet",
+   "kind": "thing",
+   "name": "Violet button",
+   "description": "A wide violet button; put your own words on it",
+   "words": "button press click menu play start violet purple",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "button-violet.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "button-violet-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    52,
+    21
+   ]
+  },
+  {
+   "id": "play-button",
+   "kind": "thing",
+   "name": "Play button",
+   "description": "A round green button with a triangle",
+   "words": "button press click play start go",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "play-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "play-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "pause-button",
+   "kind": "thing",
+   "name": "Pause button",
+   "description": "A round button with two bars",
+   "words": "button press click pause stop wait break",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pause-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "pause-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "again-button",
+   "kind": "thing",
+   "name": "Again button",
+   "description": "A round button with an arrow in a circle",
+   "words": "button press click again restart retry repeat back replay",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "again-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "again-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "home-button",
+   "kind": "thing",
+   "name": "Home button",
+   "description": "A round button with a house",
+   "words": "button press click home house menu back",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "home-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "home-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "settings-button",
+   "kind": "thing",
+   "name": "Settings button",
+   "description": "A round button with a cog",
+   "words": "button press click settings options gear cog wheel",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "settings-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "settings-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "sound-button",
+   "kind": "thing",
+   "name": "Sound button",
+   "description": "A round button with a loudspeaker, on or off",
+   "words": "button press click sound music loud quiet mute volume speaker",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sound-button.png"
+     ]
+    },
+    {
+     "name": "Off",
+     "frames": [
+      "sound-button-off.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "arrow-button",
+   "kind": "thing",
+   "name": "Arrow button",
+   "description": "A round button with an arrow to the right; its other Looks point left, up and down",
+   "words": "button press click arrow left right up down back next move",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "arrow-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "arrow-button-pressed.png"
+     ]
+    },
+    {
+     "name": "Left",
+     "frames": [
+      "arrow-button-left.png"
+     ]
+    },
+    {
+     "name": "Up",
+     "frames": [
+      "arrow-button-up.png"
+     ]
+    },
+    {
+     "name": "Down",
+     "frames": [
+      "arrow-button-down.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "plus-button",
+   "kind": "thing",
+   "name": "Plus button",
+   "description": "A round button with a plus",
+   "words": "button press click plus add more new",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "plus-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "plus-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "minus-button",
+   "kind": "thing",
+   "name": "Minus button",
+   "description": "A round button with a minus",
+   "words": "button press click minus less take away",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "minus-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "minus-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "question-button",
+   "kind": "thing",
+   "name": "Question button",
+   "description": "A round button with a question mark",
+   "words": "button press click question help how ask hint",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "question-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "question-button-pressed.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "wood-panel",
+   "kind": "thing",
+   "name": "Wooden panel",
+   "description": "A large board of planks to write on",
+   "words": "panel board sign menu window box wood text",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wood-panel.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    80,
+    50
+   ]
+  },
+  {
+   "id": "paper-panel",
+   "kind": "thing",
+   "name": "Paper panel",
+   "description": "A large sheet of old paper to write on",
+   "words": "panel scroll paper letter note menu window text",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "paper-panel.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    80,
+    50
+   ]
+  },
+  {
+   "id": "blue-panel",
+   "kind": "thing",
+   "name": "Blue panel",
+   "description": "A large blue panel with a pale edge to write on",
+   "words": "panel menu window box shop text",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "blue-panel.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    80,
+    50
+   ]
+  },
+  {
+   "id": "banner",
+   "kind": "thing",
+   "name": "Title ribbon",
+   "description": "A red ribbon for a title",
+   "words": "ribbon banner title win headline name",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "banner.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    88,
+    24
+   ]
+  },
+  {
+   "id": "speech-bubble",
+   "kind": "thing",
+   "name": "Speech bubble",
+   "description": "A white bubble for what somebody says",
+   "words": "talk say speak bubble words chat comic",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "speech-bubble.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    60,
+    38
+   ]
+  },
+  {
+   "id": "thought-bubble",
+   "kind": "thing",
+   "name": "Thought bubble",
+   "description": "A white cloud for what somebody thinks",
+   "words": "think thought dream idea bubble cloud comic",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "thought-bubble.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    60,
+    41
+   ]
+  },
+  {
+   "id": "life-heart",
+   "kind": "thing",
+   "name": "Life heart",
+   "description": "A red heart that can be full, half or empty",
+   "words": "heart life lives health love full half empty",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "life-heart.png"
+     ]
+    },
+    {
+     "name": "Half",
+     "frames": [
+      "life-heart-half.png"
+     ]
+    },
+    {
+     "name": "Empty",
+     "frames": [
+      "life-heart-empty.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    16,
+    16
+   ]
+  },
+  {
+   "id": "health-bar",
+   "kind": "thing",
+   "name": "Health bar",
+   "description": "A bar with a heart; five Looks from full to empty",
+   "words": "bar meter full empty health life lives heart energy",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "health-bar.png"
+     ]
+    },
+    {
+     "name": "Three quarters",
+     "frames": [
+      "health-bar-three-quarters.png"
+     ]
+    },
+    {
+     "name": "Half",
+     "frames": [
+      "health-bar-half.png"
+     ]
+    },
+    {
+     "name": "One quarter",
+     "frames": [
+      "health-bar-one-quarter.png"
+     ]
+    },
+    {
+     "name": "Empty",
+     "frames": [
+      "health-bar-empty.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    62,
+    15
+   ]
+  },
+  {
+   "id": "energy-bar",
+   "kind": "thing",
+   "name": "Energy bar",
+   "description": "A bar with a lightning sign; five Looks from full to empty",
+   "words": "bar meter full empty energy power boost electric charge battery",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "energy-bar.png"
+     ]
+    },
+    {
+     "name": "Three quarters",
+     "frames": [
+      "energy-bar-three-quarters.png"
+     ]
+    },
+    {
+     "name": "Half",
+     "frames": [
+      "energy-bar-half.png"
+     ]
+    },
+    {
+     "name": "One quarter",
+     "frames": [
+      "energy-bar-one-quarter.png"
+     ]
+    },
+    {
+     "name": "Empty",
+     "frames": [
+      "energy-bar-empty.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    62,
+    15
+   ]
+  },
+  {
+   "id": "magic-bar",
+   "kind": "thing",
+   "name": "Magic bar",
+   "description": "A bar with a star; five Looks from full to empty",
+   "words": "bar meter full empty magic mana star spell",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "magic-bar.png"
+     ]
+    },
+    {
+     "name": "Three quarters",
+     "frames": [
+      "magic-bar-three-quarters.png"
+     ]
+    },
+    {
+     "name": "Half",
+     "frames": [
+      "magic-bar-half.png"
+     ]
+    },
+    {
+     "name": "One quarter",
+     "frames": [
+      "magic-bar-one-quarter.png"
+     ]
+    },
+    {
+     "name": "Empty",
+     "frames": [
+      "magic-bar-empty.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    62,
+    15
+   ]
+  },
+  {
+   "id": "stopwatch",
+   "kind": "thing",
+   "name": "Stopwatch",
+   "description": "A stopwatch whose hand goes round",
+   "words": "time timer clock seconds race fast countdown",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "stopwatch.png",
+      "count": 8
+     }
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    24
+   ]
+  },
+  {
+   "id": "gold-star",
+   "kind": "thing",
+   "name": "Rating star",
+   "description": "A gold star that can also be empty, for how well you did",
+   "words": "star score rating win level points gold",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "gold-star.png"
+     ]
+    },
+    {
+     "name": "Empty",
+     "frames": [
+      "gold-star-empty.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    20,
+    20
+   ]
+  },
+  {
+   "id": "win-medal",
+   "kind": "thing",
+   "name": "Prize medal",
+   "description": "A medal on a ribbon, in gold, silver or bronze",
+   "words": "medal win prize first winner gold silver bronze award",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "win-medal.png"
+     ]
+    },
+    {
+     "name": "Silver",
+     "frames": [
+      "win-medal-silver.png"
+     ]
+    },
+    {
+     "name": "Bronze",
+     "frames": [
+      "win-medal-bronze.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    20,
+    27
+   ]
+  },
+  {
+   "id": "score-box",
+   "kind": "thing",
+   "name": "Score box",
+   "description": "A small dark box with a star, for the score",
+   "words": "score points counter number coins count",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "score-box.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    48,
+    18
+   ]
+  },
+  {
+   "id": "tick",
+   "kind": "thing",
+   "name": "Tick",
+   "description": "A green tick: right",
+   "words": "tick check yes right correct good done",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tick.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "wrong-cross",
+   "kind": "thing",
+   "name": "Wrong cross",
+   "description": "A red cross: wrong",
+   "words": "cross no wrong false bad close x",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wrong-cross.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "exclamation",
+   "kind": "thing",
+   "name": "Exclamation mark",
+   "description": "A red mark: watch out",
+   "words": "exclamation careful watch out danger alert surprise quest",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "exclamation.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "question-mark",
+   "kind": "thing",
+   "name": "Question mark",
+   "description": "A yellow question mark",
+   "words": "question ask what help quest secret",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "question-mark.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "padlock",
+   "kind": "thing",
+   "name": "Padlock",
+   "description": "A closed padlock",
+   "words": "lock locked closed level key",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "padlock.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "frames": [
+      "padlock-open.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    18
+   ]
+  },
+  {
+   "id": "music-notes",
+   "kind": "thing",
+   "name": "Two music notes",
+   "description": "Two music notes with one beam",
+   "words": "music note song sound sing tune",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "music-notes.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    20
+   ]
+  },
+  {
+   "id": "light-bulb",
+   "kind": "thing",
+   "name": "Idea bulb",
+   "description": "A light bulb that shines: an idea",
+   "words": "idea light bulb lamp hint think bright",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "light-bulb.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    18,
+    23
+   ]
+  },
+  {
+   "id": "target-ring",
+   "kind": "thing",
+   "name": "Aiming cross",
+   "description": "A ring with a cross to aim with",
+   "words": "aim target crosshair shoot mouse pointer",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "target-ring.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    22,
+    22
+   ]
+  },
+  {
+   "id": "pointing-hand",
+   "kind": "thing",
+   "name": "Pointing hand",
+   "description": "A white glove that points up",
+   "words": "hand finger pointer cursor mouse click tap touch",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pointing-hand.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    16,
+    3
+   ]
+  },
+  {
+   "id": "flag-of-finish",
+   "kind": "thing",
+   "name": "Chequered flag",
+   "description": "A black and white flag for the end of a race",
+   "words": "flag finish race goal end win",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "flag-of-finish.png"
+     ]
+    }
+   ],
+   "body": "none",
+   "anchor": [
+    24,
+    28
+   ]
+  }
+ ]
+}

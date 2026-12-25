@@ -1,0 +1,64 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 40,
+      "y": 34
+    },
+    "shape": {
+      "kind": "box",
+      "x": -15,
+      "y": -2,
+      "w": 30,
+      "h": 24
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 320,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 640,
+            "y": 0,
+            "w": 320,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "cat-sit.png",
+    "sha256": "0115f3f7da069170fba091d31136c23239851b73cf1d726586a93d7171acc704",
+    "width": 960,
+    "height": 256
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

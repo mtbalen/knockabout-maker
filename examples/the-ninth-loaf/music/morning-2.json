@@ -1,0 +1,30 @@
+{
+  "file": "morning-2.mp3",
+  "name": "Theme 7",
+  "from": "ninja-adventure/musics/theme-7.ogg",
+  "fromSha256": "6c981f8d0cac7c40dd695762465c298780d1cb2752527a9ce1b19703d4876cb3",
+  "sha256": "75f8139cdd5e43ff155c647c2286d11b751123837435c9963a47872f4717b923",
+  "bytes": 521214,
+  "loopStart": 0.25,
+  "loopEnd": 32.25,
+  "seconds": 32.5,
+  "change": "Made an MP3, wrapped so that it goes round smoothly. Mixed: [0]volume=1.4",
+  "source": {
+    "schema": 1,
+    "id": "superpowers",
+    "title": "Superpowers Asset Packs (2D, sound, music)",
+    "author": "Pixel-boy (Sparklin Labs)",
+    "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "licence": "CC0-1.0",
+    "evidence": {
+      "file": "LICENSE.txt",
+      "quote": "CC0 1.0 Universal",
+      "found_in_archive": true
+    },
+    "retrieved": "2026-12-24",
+    "method": "GitHub API tarball",
+    "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+    "archive_sha256": "3b2e8168dc031f8f1052773b84ae03af7320fd3766557784f76fe3ed773a335c",
+    "archive_bytes": 85950119
+  }
+}

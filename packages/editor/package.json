@@ -1,0 +1,33 @@
+{
+  "name": "@knockabout/editor",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./state": "./src/state/index.ts",
+    "./ui": "./src/shell/ui/index.ts"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@knockabout/exporter": "0.0.0",
+    "@knockabout/format": "0.0.0",
+    "@knockabout/model": "0.0.0",
+    "@knockabout/player": "0.0.0",
+    "@knockabout/runtime": "0.0.0",
+    "@knockabout/soundmaker": "0.0.0",
+    "@knockabout/store": "0.0.0",
+    "immer": "11.2.26",
+    "react": "19.3.1",
+    "react-aria-components": "1.23.0",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0"
+  }
+}

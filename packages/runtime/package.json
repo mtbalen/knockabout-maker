@@ -1,0 +1,16 @@
+{
+  "name": "@knockabout/runtime",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./view": "./src/view/index.ts",
+    "./history": "./src/history/index.ts"
+  },
+  "dependencies": {
+    "@knockabout/model": "0.0.0",
+    "pixi.js": "8.24.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 13,
+      "y": 34
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -32,
+      "w": 20,
+      "h": 32
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 104,
+            "h": 144
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "fence.png",
+    "sha256": "5e654f401d5115e4271bda7757dd8596698b3427bf6a1b65a003ec072ded1db3",
+    "width": 104,
+    "height": 144
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

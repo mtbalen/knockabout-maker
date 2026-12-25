@@ -1,0 +1,43 @@
+{
+  "look": {
+    "fps": 2,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 1,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 328,
+            "h": 176
+          },
+          {
+            "x": 328,
+            "y": 0,
+            "w": 328,
+            "h": 176
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pond.png",
+    "sha256": "6a05f5db3bb70018c13b3dcb2a45194e3b5a31f585e8a11da4b64dc40943ff71",
+    "width": 656,
+    "height": 176
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

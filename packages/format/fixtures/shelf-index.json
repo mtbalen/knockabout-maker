@@ -1,0 +1,130 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "rooms-and-dungeons",
+      "revision": 3,
+      "title": "Rooms and dungeons",
+      "description": "Walls, floors, stairs and furniture",
+      "view": "isometric",
+      "style": "rendered",
+      "bytes": 8100000,
+      "sha256": "4862f447f2c7f272fa2f4aaf89dadb3b1ac09105bd5864f8d1a0c9452bb0a226",
+      "preview": {
+        "bytes": 41000,
+        "sha256": "5975cf1bba432391c94667f5886225f69377c0aa8b9fa21fddfb21c89bcf9092"
+      },
+      "sources": [
+        {
+          "id": "kaykit-dungeon-remastered",
+          "title": "KayKit Dungeon Pack Remastered",
+          "author": {
+            "name": "Kay Lousberg",
+            "url": "https://kaylousberg.com"
+          },
+          "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+          "licence": "CC0-1.0"
+        },
+        {
+          "id": "knockabout-sounds",
+          "title": "Sounds made for Knockabout",
+          "author": {
+            "name": "Knockabout",
+            "url": "https://example.org/knockabout"
+          },
+          "sourceUrl": "https://example.org/knockabout/sounds",
+          "licence": "CC0-1.0"
+        },
+        {
+          "id": "example-ofl-font",
+          "title": "An example font",
+          "author": {
+            "name": "An example designer",
+            "url": "https://example.org/designer"
+          },
+          "sourceUrl": "https://example.org/font",
+          "licence": "OFL-1.1",
+          "licenceText": "Copyright 2026 An example designer. SIL Open Font License, Version 1.1. The whole text goes here."
+        }
+      ],
+      "items": [
+        {
+          "id": "crate-oak",
+          "kind": "thing",
+          "name": "Oak crate",
+          "tags": ["crate", "box", "wood"],
+          "view": "isometric"
+        },
+        {
+          "id": "floor-flagstone",
+          "kind": "tiles",
+          "name": "Flagstone floor",
+          "tags": ["floor", "stone"],
+          "view": "isometric"
+        },
+        {
+          "id": "crate-knock",
+          "kind": "sound",
+          "name": "Knock on wood",
+          "tags": ["wood", "hit", "crate"]
+        },
+        {
+          "id": "dungeon-loop",
+          "kind": "music",
+          "name": "Under the hill",
+          "tags": ["calm", "mysterious"]
+        },
+        {
+          "id": "plain-letters",
+          "kind": "font",
+          "name": "Plain letters",
+          "tags": ["letters"]
+        }
+      ]
+    },
+    {
+      "id": "harbour",
+      "revision": 1,
+      "title": "Harbour",
+      "description": "Boats and jetties",
+      "view": "top",
+      "style": "rendered",
+      "bytes": 120000,
+      "sha256": "aa74f6fd03bf68be7e0f4bd06cae61a72ab8025b50d00888f3e1068f22067463",
+      "preview": {
+        "bytes": 9000,
+        "sha256": "b578c3343349f1713ff79f012b3314b736f716cc5e77012d922dce643899845f"
+      },
+      "sources": [
+        {
+          "id": "kaykit-dungeon-remastered",
+          "title": "KayKit Dungeon Pack Remastered",
+          "author": {
+            "name": "Kay Lousberg",
+            "url": "https://kaylousberg.com"
+          },
+          "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Dungeon-Remastered-1.0",
+          "licence": "CC0-1.0"
+        }
+      ],
+      "items": [
+        {
+          "id": "jetty",
+          "kind": "backdrop",
+          "name": "Jetty",
+          "tags": ["sea"],
+          "view": "top"
+        }
+      ],
+      "withdrawn": "The artist asked us to stop sharing it."
+    }
+  ],
+  "removed": [
+    {
+      "sha256": "ebc3ae3876b191a7b1768ef24b3cbbbec119afddaccc356c925b4ea7fb5b1c6d",
+      "name": "Jetty",
+      "reason": "The artist asked us to stop sharing it.",
+      "replacement": "floor-flagstone"
+    }
+  ]
+}

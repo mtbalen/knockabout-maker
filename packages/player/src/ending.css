@@ -1,0 +1,102 @@
+/* The panel at the end of a game, in the Play frame and in exported games. The colours are the editor's: ink, court lines
+   and the yellow ball. */
+.ending {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow: auto;
+  box-sizing: border-box;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) calc(12px + env(safe-area-inset-right, 0px))
+    calc(12px + env(safe-area-inset-bottom, 0px)) calc(12px + env(safe-area-inset-left, 0px));
+  background: rgb(20 35 30 / 45%);
+  color: #14231e;
+  font:
+    18px / 1.4 system-ui,
+    sans-serif;
+  text-align: center;
+}
+.ending[hidden] {
+  display: none;
+}
+.ending .ending-card {
+  --court: #4c78db;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 400px;
+  margin: auto;
+  padding: 0 0 clamp(12px, 5vh, 28px);
+  border: 4px solid #14231e;
+  border-radius: 10px;
+  background: #fff;
+  /* Ink alone is lost on a dark picture. */
+  box-shadow: 0 0 0 2px #fff;
+  overflow-wrap: anywhere;
+}
+.ending .won {
+  --court: #2f9477;
+}
+.ending .lost {
+  --court: #d0623f;
+}
+/* A court line along the top. What happened is said in words. */
+.ending .ending-card::before {
+  display: block;
+  height: clamp(8px, 3vh, 16px);
+  border-bottom: 4px solid #14231e;
+  border-radius: 5px 5px 0 0;
+  background: var(--court);
+  content: "";
+}
+.ending h1 {
+  margin: 0;
+  padding: clamp(10px, 4vh, 24px) 20px clamp(8px, 3vh, 16px);
+  font-size: clamp(28px, 11vmin, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+}
+.ending h1.long {
+  font-size: clamp(20px, 6vmin, 28px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.ending .ending-score {
+  margin: 0 20px clamp(10px, 4vh, 20px);
+}
+.ending .ending-score strong {
+  margin-left: 6px;
+  font-size: 28px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.ending button {
+  min-width: 180px;
+  min-height: 48px;
+  margin: 0 20px;
+  padding: 8px 20px;
+  border: 3px solid #14231e;
+  border-radius: 8px;
+  background: #ffd23f;
+  color: #14231e;
+  font:
+    700 20px system-ui,
+    sans-serif;
+  touch-action: manipulation;
+  cursor: pointer;
+}
+.ending button:hover {
+  background: #ffe07a;
+}
+.ending button:focus-visible {
+  outline: 3px solid #1d4fc4;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ending .ending-card {
+    animation: ending-comes 140ms ease-out;
+  }
+  @keyframes ending-comes {
+    from {
+      transform: translateY(12px);
+    }
+  }
+}

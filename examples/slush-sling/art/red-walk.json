@@ -1,0 +1,82 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 20,
+      "y": 20
+    },
+    "shape": {
+      "kind": "box",
+      "x": -10,
+      "y": -6,
+      "w": 20,
+      "h": 24
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          },
+          {
+            "x": 160,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 320,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          },
+          {
+            "x": 480,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 640,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          },
+          {
+            "x": 800,
+            "y": 0,
+            "w": 160,
+            "h": 160
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "red-walk.png",
+    "sha256": "392be0d629782aef48eeac5ac5be7ce6d5118f46ef47577fd6def226bbd9ddcb",
+    "width": 960,
+    "height": 160
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,76 @@
+/* The design tokens: spec 04 section 9. Use these names only; no other file may hold a colour. */
+@font-face {
+  font-family: "Atkinson Next";
+  font-weight: 200 800;
+  font-display: block;
+  src: url("./fonts/atkinson-next.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Atkinson Mono";
+  font-weight: 200 800;
+  font-display: block;
+  src: url("./fonts/atkinson-mono.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bricolage";
+  font-weight: 200 800;
+  font-display: block;
+  src: url("./fonts/bricolage.woff2") format("woff2");
+}
+
+:root {
+  --font: "Atkinson Next", system-ui, sans-serif;
+  --font-mono: "Atkinson Mono", ui-monospace, monospace;
+  --font-head: "Bricolage", "Atkinson Next", system-ui, sans-serif;
+  --size-text: 0.9375rem; /* 15 px: the interface */
+  --size-rule: 1rem; /* 16 px: rules */
+  --size-small: 0.875rem;
+  --size-least: 0.8125rem; /* 13 px: nothing is smaller */
+  --size-head: 1.2rem;
+
+  --row: 32px;
+  --row-compact: 28px;
+  --stroke: 1.5px;
+
+  color-scheme: light;
+  --floor: #edf2f0;
+  --panel: #ffffff;
+  --text: #14231e;
+  --quiet: #4c5e57;
+  --line: #74867e; /* the outline of a control */
+  --hair: #cbd6d1; /* divides; never the only sign of a control */
+  --when: #1d4fc4; /* when, links, focus */
+  --do: #a83e08;
+  --good: #0b6b45;
+  --bad: #b3203a;
+  --live: #ffd23f; /* Play, firing rules and the active gap only */
+  --on-live: #14231e;
+  --on-tape: #ffffff; /* words on --when, --do, --good and --bad */
+  --selected: #e4ecfb;
+  --behind: #ccd8d2; /* under pictures: white and dark can both be seen on it */
+  --shade: rgb(15 26 23 / 0.5);
+  /* Court lines: decoration and the edges of panels. Never words. */
+  --court-1: #2f9477;
+  --court-2: #d0623f;
+  --court-3: #4c78db;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --floor: #0f1a17;
+  --panel: #1a2824;
+  --text: #e8f1ed;
+  --quiet: #a3b5ad;
+  --line: #6f857c;
+  --hair: #33453f;
+  --when: #93b4ff;
+  --do: #ffa36b;
+  --good: #5fd39b;
+  --bad: #ff8c9b;
+  --on-tape: #0f1a17;
+  --selected: #253853;
+  --behind: #7d918a;
+  --shade: rgb(0 0 0 / 0.6);
+  --court-1: #2b7a64;
+  --court-2: #a64f34;
+  --court-3: #4767b5;
+}

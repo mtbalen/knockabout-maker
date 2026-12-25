@@ -1,0 +1,1250 @@
+{
+  "set": "spooky-side",
+  "title": "Spooky from the side",
+  "about": "Ghosts, a haunted house, graves, pumpkins and a big moon",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "side",
+  "density": 4,
+  "items": [
+    {
+      "id": "pyjama-child",
+      "kind": "thing",
+      "name": "Child in pyjamas",
+      "description": "A child in striped pyjamas with a purple nightcap and a lantern",
+      "words": "hero player kid boy girl brave night lantern",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "pyjama-child.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "pyjama-child-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Jump",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "pyjama-child-jump.png",
+            "count": 3
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "pyjama-child-hurt.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Down",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "pyjama-child-down.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        27.5,
+        10,
+        16,
+        34
+      ],
+      "anchor": [
+        35.5,
+        44
+      ]
+    },
+    {
+      "id": "bedsheet-ghost",
+      "kind": "thing",
+      "name": "Bedsheet ghost",
+      "description": "A ghost under a patchwork sheet that says boo",
+      "words": "spirit spook boo scary halloween monster enemy",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "bedsheet-ghost.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "bedsheet-ghost-hurt.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Attack",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "bedsheet-ghost-attack.png",
+            "count": 3
+          }
+        },
+        {
+          "name": "Down",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "bedsheet-ghost-down.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 50
+          }
+        }
+      ],
+      "body": [
+        7.5,
+        8,
+        24,
+        40
+      ],
+      "anchor": [
+        19.5,
+        48
+      ]
+    },
+    {
+      "id": "butler-ghost",
+      "kind": "thing",
+      "name": "Butler ghost",
+      "description": "A tall silver ghost with a monocle and a tray",
+      "words": "spirit spook waiter servant halloween posh",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "butler-ghost.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "butler-ghost-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 40
+          }
+        }
+      ],
+      "body": [
+        7.25,
+        6.75,
+        22,
+        53
+      ],
+      "anchor": [
+        18.25,
+        62.75
+      ]
+    },
+    {
+      "id": "baby-ghost",
+      "kind": "thing",
+      "name": "Baby ghost",
+      "description": "A small blue ghost with a dummy",
+      "words": "spirit spook cute little halloween friend",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "baby-ghost.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "baby-ghost-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 60
+          }
+        }
+      ],
+      "body": [
+        5.25,
+        13,
+        18,
+        23.75
+      ],
+      "anchor": [
+        14.25,
+        37
+      ]
+    },
+    {
+      "id": "crow",
+      "kind": "thing",
+      "name": "Crow",
+      "description": "A black crow that pecks and flies",
+      "words": "bird raven black fly caw",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "crow.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Fly",
+          "fps": 12,
+          "frames": {
+            "strip": "crow-fly.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": [
+        9.75,
+        22.5,
+        14,
+        16
+      ],
+      "anchor": [
+        16.75,
+        38.5
+      ]
+    },
+    {
+      "id": "rat",
+      "kind": "thing",
+      "name": "Rat",
+      "description": "A grey rat with a pink tail",
+      "words": "mouse rodent pest sewer animal enemy",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "rat.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 14,
+          "frames": {
+            "strip": "rat-walk.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "rat-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 70
+          }
+        }
+      ],
+      "body": [
+        15,
+        3.75,
+        20,
+        13
+      ],
+      "anchor": [
+        25,
+        16.75
+      ]
+    },
+    {
+      "id": "snapping-book",
+      "kind": "thing",
+      "name": "Snapping book",
+      "description": "A purple book with teeth that hops and bites",
+      "words": "magic bite monster enemy library read",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "snapping-book.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "snapping-book-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        11.5,
+        19,
+        24,
+        18
+      ],
+      "anchor": [
+        23.5,
+        37
+      ]
+    },
+    {
+      "id": "owl",
+      "kind": "thing",
+      "name": "Owl",
+      "description": "A round brown owl on a branch that looks about and blinks",
+      "words": "bird night wise hoot tree",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "owl.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        19.5,
+        34.5
+      ]
+    },
+    {
+      "id": "grabbing-hand",
+      "kind": "thing",
+      "name": "Grabbing hand",
+      "description": "A green hand that reaches out of the earth",
+      "words": "monster zombie grave danger grab halloween",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "grabbing-hand.png",
+            "count": 6
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        18.25,
+        37
+      ]
+    },
+    {
+      "id": "haunted-house",
+      "kind": "thing",
+      "name": "Haunted house",
+      "description": "A tall crooked house with a tower, and a ghost at the attic window",
+      "words": "mansion home building scary halloween old",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "haunted-house.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "haunted-house-open.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        82.5,
+        218
+      ]
+    },
+    {
+      "id": "crypt",
+      "kind": "thing",
+      "name": "Crypt",
+      "description": "A small stone building in a graveyard with a green iron door",
+      "words": "tomb grave building door old",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "crypt.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "crypt-open.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        45.75,
+        82
+      ]
+    },
+    {
+      "id": "graveyard-fence",
+      "kind": "thing",
+      "name": "Iron railings",
+      "description": "A piece of black iron fence with points, to be laid side by side",
+      "words": "fence graveyard spikes wall garden",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "graveyard-fence.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        19.5,
+        45.25
+      ]
+    },
+    {
+      "id": "graveyard-gate",
+      "kind": "thing",
+      "name": "Graveyard gate",
+      "description": "An iron gate between two stone posts, shut or open",
+      "words": "door entrance fence iron open close",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "graveyard-gate.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "graveyard-gate-open.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        39.75,
+        62.75
+      ]
+    },
+    {
+      "id": "crooked-lamp",
+      "kind": "thing",
+      "name": "Crooked lamp",
+      "description": "A bent street lamp with a green light",
+      "words": "light lantern street night glow",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "crooked-lamp.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        10,
+        81.75
+      ]
+    },
+    {
+      "id": "gravestone",
+      "kind": "thing",
+      "name": "Gravestone",
+      "description": "A round grey gravestone with a moon and some flowers",
+      "words": "grave tomb stone graveyard halloween",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "gravestone.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        21,
+        38.5
+      ]
+    },
+    {
+      "id": "broken-gravestone",
+      "kind": "thing",
+      "name": "Broken gravestone",
+      "description": "A cracked gravestone with a piece lying in front",
+      "words": "grave tomb stone graveyard ruin",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "broken-gravestone.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        22.25,
+        27.75
+      ]
+    },
+    {
+      "id": "tall-gravestone",
+      "kind": "thing",
+      "name": "Tall gravestone",
+      "description": "A tall pointed stone with an urn on top",
+      "words": "grave tomb obelisk graveyard monument",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "tall-gravestone.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        19.5,
+        73.5
+      ]
+    },
+    {
+      "id": "crooked-tree",
+      "kind": "thing",
+      "name": "Crooked tree",
+      "description": "A bare twisted tree",
+      "words": "dead branch scary forest winter",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "crooked-tree.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        39.75,
+        92.5
+      ]
+    },
+    {
+      "id": "grumpy-tree",
+      "kind": "thing",
+      "name": "Grumpy tree",
+      "description": "A tree stump with a cross face and arms of branches",
+      "words": "face monster forest scary wood",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "grumpy-tree.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        43.75,
+        88.5
+      ]
+    },
+    {
+      "id": "thorn-bush",
+      "kind": "thing",
+      "name": "Thorn bush",
+      "description": "Purple brambles with thorns and red berries",
+      "words": "spikes prickly plant hurt ouch danger",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "thorn-bush.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        27.75,
+        33
+      ]
+    },
+    {
+      "id": "glowing-toadstools",
+      "kind": "thing",
+      "name": "Glowing toadstools",
+      "description": "Purple toadstools with spots that glow",
+      "words": "mushroom fungus magic light plant",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "glowing-toadstools.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        22.25,
+        31.75
+      ]
+    },
+    {
+      "id": "pumpkin-lantern",
+      "kind": "thing",
+      "name": "Pumpkin lantern",
+      "description": "A pumpkin with a grinning face, lit or dark",
+      "words": "halloween jack light face orange",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "pumpkin-lantern.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Off",
+          "frames": [
+            "pumpkin-lantern-off.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        18.25,
+        34.5
+      ]
+    },
+    {
+      "id": "pumpkin-patch",
+      "kind": "thing",
+      "name": "Pumpkin patch",
+      "description": "Five pumpkins growing in dark earth",
+      "words": "garden field vegetable orange halloween farm",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "pumpkin-patch.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        53.25,
+        26.25
+      ]
+    },
+    {
+      "id": "coffin",
+      "kind": "thing",
+      "name": "Coffin",
+      "description": "A wooden coffin; open, there is a toy bear asleep in it",
+      "words": "box vampire dead bed teddy halloween",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "coffin.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "coffin-open.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        18.25,
+        58.75
+      ]
+    },
+    {
+      "id": "haunted-clock",
+      "kind": "thing",
+      "name": "Clock",
+      "description": "A tall old clock with a pendulum and eyes that follow it",
+      "words": "time grandfather midnight tick furniture",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "haunted-clock.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        18.25,
+        88.5
+      ]
+    },
+    {
+      "id": "watching-portrait",
+      "kind": "thing",
+      "name": "Watching portrait",
+      "description": "A painting of a lady whose eyes move",
+      "words": "picture frame eyes wall lady scary",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "watching-portrait.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        26.25,
+        52
+      ]
+    },
+    {
+      "id": "candelabra",
+      "kind": "thing",
+      "name": "Candelabra",
+      "description": "A golden candle holder with three flames",
+      "words": "candle light fire gold flame",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "candelabra.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        22.25,
+        61.5
+      ]
+    },
+    {
+      "id": "chandelier",
+      "kind": "thing",
+      "name": "Chandelier",
+      "description": "An iron ring of candles on a chain",
+      "words": "candle light lamp ceiling fall",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "chandelier.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        29,
+        57.25
+      ]
+    },
+    {
+      "id": "rocking-chair",
+      "kind": "thing",
+      "name": "Rocking chair",
+      "description": "An old wooden chair that rocks by itself",
+      "words": "seat furniture granny sit haunted",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "rocking-chair.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        25,
+        60
+      ]
+    },
+    {
+      "id": "pipe-organ",
+      "kind": "thing",
+      "name": "Pipe organ",
+      "description": "A big old organ with golden pipes and a red bench",
+      "words": "music piano keyboard church instrument",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "pipe-organ.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        34.5,
+        99.25
+      ]
+    },
+    {
+      "id": "ghost-mirror",
+      "kind": "thing",
+      "name": "Ghost mirror",
+      "description": "A cracked golden mirror with a ghost in it",
+      "words": "glass reflection magic spook furniture",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ghost-mirror.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        23.5,
+        62.75
+      ]
+    },
+    {
+      "id": "cauldron",
+      "kind": "thing",
+      "name": "Bubbling cauldron",
+      "description": "A black pot of green soup over a fire",
+      "words": "witch potion brew pot magic cook",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "cauldron.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        27.75,
+        58.75
+      ]
+    },
+    {
+      "id": "wrapped-sweet",
+      "kind": "thing",
+      "name": "Toffee",
+      "description": "A pink and white sweet in a twist of paper",
+      "words": "sweet candy treat sugar halloween collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "wrapped-sweet.png"
+          ]
+        }
+      ],
+      "anchor": [
+        15.5,
+        11.5
+      ]
+    },
+    {
+      "id": "bucket-of-sweets",
+      "kind": "thing",
+      "name": "Bucket of sweets",
+      "description": "A pumpkin bucket full of sweets",
+      "words": "candy treat halloween pumpkin collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bucket-of-sweets.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12.75,
+        31.75
+      ]
+    },
+    {
+      "id": "rusty-key",
+      "kind": "thing",
+      "name": "Rusty key",
+      "description": "An old brown key",
+      "words": "open door lock unlock collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "rusty-key.png"
+          ]
+        }
+      ],
+      "anchor": [
+        10,
+        23.5
+      ]
+    },
+    {
+      "id": "bottled-ghost",
+      "kind": "thing",
+      "name": "Ghost in a bottle",
+      "description": "A tiny ghost caught in a glass bottle",
+      "words": "spirit jar potion magic trapped",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "bottled-ghost.png",
+            "count": 4
+          }
+        }
+      ],
+      "anchor": [
+        11.5,
+        29
+      ]
+    },
+    {
+      "id": "moon-charm",
+      "kind": "thing",
+      "name": "Moon charm",
+      "description": "A golden half moon with a pink stone",
+      "words": "necklace magic jewel amulet treasure",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "moon-charm.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12.75,
+        19.5
+      ]
+    },
+    {
+      "id": "bone",
+      "kind": "thing",
+      "name": "Bone",
+      "description": "A white bone",
+      "words": "dog skeleton collect throw halloween",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bone.png"
+          ]
+        }
+      ],
+      "anchor": [
+        15.5,
+        12.75
+      ]
+    },
+    {
+      "id": "green-slop",
+      "kind": "thing",
+      "name": "Green slop",
+      "description": "A bubbling green puddle",
+      "words": "poison acid goo slime danger toxic",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "green-slop.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        26.25,
+        10
+      ]
+    },
+    {
+      "id": "cobweb",
+      "kind": "thing",
+      "name": "Cobweb",
+      "description": "A web for a top corner with a small purple spider in it",
+      "words": "spider net corner dusty scary",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cobweb.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "graveyard-ground",
+      "kind": "tiles",
+      "name": "Graveyard ground",
+      "description": "Purple earth with stones and bones, grass on top and wooden ledges",
+      "words": "soil dirt grass platform night spooky",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "graveyard-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "crypt-stones",
+      "kind": "tiles",
+      "name": "Crypt stones",
+      "description": "Grey stone walls with a mossy top, ledges and a dark wall behind",
+      "words": "brick wall castle dungeon platform stone",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "crypt-stones.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "graveyard-night",
+      "kind": "backdrop",
+      "name": "Graveyard at night",
+      "description": "A big moon over hills, a crooked house and bare trees",
+      "words": "sky moon spooky halloween background dark",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#272350",
+      "layers": [
+        {
+          "file": "graveyard-night-1.png",
+          "follows": 0
+        },
+        {
+          "file": "graveyard-night-2.png",
+          "follows": 0.3
+        },
+        {
+          "file": "graveyard-night-3.png",
+          "follows": 0.6
+        }
+      ]
+    },
+    {
+      "id": "haunted-hall",
+      "kind": "backdrop",
+      "name": "Haunted hall",
+      "description": "Purple wallpaper, old paintings and a tall window with the moon",
+      "words": "room house inside wall spooky background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#4f4064",
+      "layers": [
+        {
+          "file": "haunted-hall-1.png",
+          "follows": 0.6
+        }
+      ]
+    }
+  ]
+}

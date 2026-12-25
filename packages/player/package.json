@@ -1,0 +1,20 @@
+{
+  "name": "@knockabout/player",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./bridge": "./src/bridge.ts",
+    "./page": "./src/page.ts",
+    "./ending": "./src/ending.ts",
+    "./card": "./src/card.ts",
+    "./keeper": "./src/keeper.ts",
+    "./speech": "./src/speech.ts",
+    "./build": "./build/index.ts"
+  },
+  "dependencies": {
+    "@knockabout/model": "0.0.0",
+    "@knockabout/runtime": "0.0.0"
+  }
+}

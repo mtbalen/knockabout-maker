@@ -1,0 +1,1569 @@
+{
+  "pack": {
+    "id": "knockabout-made-sounds",
+    "title": "Knockabout made sounds",
+    "author": {
+      "name": "Knockabout contributors",
+      "url": ""
+    },
+    "sourceUrl": "",
+    "licence": "CC0-1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "evidence": {
+      "quote": "Made for Knockabout from recipes.json by packages/soundmaker. No recording or outside preset was used. Released under CC0 1.0.",
+      "checkedOn": "2026-12-24"
+    },
+    "authorship": "original",
+    "ai": "disclosed",
+    "aiNote": "The recipes and the synthesiser code were written by an AI coding agent. The sounds are plain synthesis, not the output of an audio model.",
+    "status": "active",
+    "statusNote": "The project owner listened and approved these on 24 December 2026, except rain takes 2 and 3, which were not played. Use rain take 1."
+  },
+  "items": [
+    {
+      "id": "shutter-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Shutter 1",
+      "description": "A metal shutter rattles up and stops",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/shutter-1.wav",
+          "sha256": "3a590e1f94377b9f4b27206a9bc00bbfd1c730f64c25d31f0fbe25ad964161b5",
+          "bytes": 105392
+        }
+      ],
+      "audio": {
+        "seconds": 1.194421768707483,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 1140,
+        "centreFirstThird": 1172,
+        "centreLastThird": 650
+      }
+    },
+    {
+      "id": "shutter-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Shutter 2",
+      "description": "A metal shutter rattles up and stops",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/shutter-2.wav",
+          "sha256": "bfd533a2bd8fbe7347a527abf4543a0853bb4356f7d7157a54b0f147e3b3d7a1",
+          "bytes": 105466
+        }
+      ],
+      "audio": {
+        "seconds": 1.1952607709750567,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.1,
+        "centreHertz": 981,
+        "centreFirstThird": 1003,
+        "centreLastThird": 489
+      }
+    },
+    {
+      "id": "shutter-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Shutter 3",
+      "description": "A metal shutter rattles up and stops",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/shutter-3.wav",
+          "sha256": "b319458577209a794698fc8ac39aabdc842bfe59b52eb677b222ab984c12d39b",
+          "bytes": 104752
+        }
+      ],
+      "audio": {
+        "seconds": 1.1871655328798185,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.1,
+        "centreHertz": 964,
+        "centreFirstThird": 969,
+        "centreLastThird": 548
+      }
+    },
+    {
+      "id": "baler-grind-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the Baler) 1",
+      "description": "Heavy metal teeth turning",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/baler-grind-1.wav",
+          "sha256": "195e570f08063098af97e581f10fd4a80fdfcc625225d5d0db85fdc52e9b9113",
+          "bytes": 94770
+        }
+      ],
+      "audio": {
+        "seconds": 1.0739909297052155,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.6,
+        "centreHertz": 755,
+        "centreFirstThird": 857,
+        "centreLastThird": 669
+      }
+    },
+    {
+      "id": "baler-grind-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the Baler) 2",
+      "description": "Heavy metal teeth turning",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/baler-grind-2.wav",
+          "sha256": "ef59c3eadca3ca1c1007451dca7bafe1d2dcddb10f276da48194bba0d918d143",
+          "bytes": 95340
+        }
+      ],
+      "audio": {
+        "seconds": 1.0804535147392291,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 989,
+        "centreFirstThird": 1032,
+        "centreLastThird": 918
+      }
+    },
+    {
+      "id": "baler-grind-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the Baler) 3",
+      "description": "Heavy metal teeth turning",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/baler-grind-3.wav",
+          "sha256": "64f11a78d5db69eff4895ea697ae623e371b5bf9d45d9791bcbacde86e49c68a",
+          "bytes": 95478
+        }
+      ],
+      "audio": {
+        "seconds": 1.0820181405895692,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 835,
+        "centreFirstThird": 792,
+        "centreLastThird": 779
+      }
+    },
+    {
+      "id": "hiss-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Hiss 1",
+      "description": "A valve snaps open and steam rushes out as the Baler opens",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/hiss-1.wav",
+          "sha256": "a9bfe27e25455fdb67f4ff15c9b60c02e30bf1d00c60004653520f066cfb9196",
+          "bytes": 92226
+        }
+      ],
+      "audio": {
+        "seconds": 1.0451473922902494,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -6.3,
+        "loudnessLufs": -16,
+        "centreHertz": 4860,
+        "centreFirstThird": 4883,
+        "centreLastThird": 4434
+      }
+    },
+    {
+      "id": "hiss-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Hiss 2",
+      "description": "A valve snaps open and steam rushes out as the Baler opens",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/hiss-2.wav",
+          "sha256": "4ad951d77ed5c827a808f7b671db508ce7027680bc43d8161e3cead1113aa528",
+          "bytes": 80150
+        }
+      ],
+      "audio": {
+        "seconds": 0.9082312925170068,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3.9,
+        "loudnessLufs": -16,
+        "centreHertz": 5693,
+        "centreFirstThird": 5719,
+        "centreLastThird": 5202
+      }
+    },
+    {
+      "id": "hiss-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Hiss 3",
+      "description": "A valve snaps open and steam rushes out as the Baler opens",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/hiss-3.wav",
+          "sha256": "9ffde3cb29246ae1b0dbf5bed54aaf7f533d77f89e3aa53e686471e60efe3470",
+          "bytes": 74948
+        }
+      ],
+      "audio": {
+        "seconds": 0.8492517006802721,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -5.7,
+        "loudnessLufs": -16,
+        "centreHertz": 4991,
+        "centreFirstThird": 5053,
+        "centreLastThird": 4214
+      }
+    },
+    {
+      "id": "charge-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Charge 1",
+      "description": "A cell tops up the battery",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/charge-1.wav",
+          "sha256": "b60860699dba5e7e582089523330eb9d735523f507d848fdd104e906d675a5a9",
+          "bytes": 72110
+        }
+      ],
+      "audio": {
+        "seconds": 0.8170748299319728,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -7.4,
+        "loudnessLufs": -16,
+        "centreHertz": 467,
+        "centreFirstThird": 309,
+        "centreLastThird": 1461
+      }
+    },
+    {
+      "id": "charge-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Charge 2",
+      "description": "A cell tops up the battery",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/charge-2.wav",
+          "sha256": "997abef29ae2d2dee161d2fd592e731f14dab994011a7abe8e5119d827c02215",
+          "bytes": 75868
+        }
+      ],
+      "audio": {
+        "seconds": 0.8596825396825397,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -7.6,
+        "loudnessLufs": -16,
+        "centreHertz": 507,
+        "centreFirstThird": 359,
+        "centreLastThird": 1293
+      }
+    },
+    {
+      "id": "charge-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Charge 3",
+      "description": "A cell tops up the battery",
+      "game": "Six Loose Bolts",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/charge-3.wav",
+          "sha256": "2d4adfab6b4db4cf2fb02496ba939ca2b8c587b329f55e8331b38b231de07f6c",
+          "bytes": 69142
+        }
+      ],
+      "audio": {
+        "seconds": 0.7834240362811792,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -5.2,
+        "loudnessLufs": -16,
+        "centreHertz": 480,
+        "centreFirstThird": 323,
+        "centreLastThird": 1343
+      }
+    },
+    {
+      "id": "splash-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Splash 1",
+      "description": "The ball slaps into a puddle, throws up spray, and drops fall back",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/splash-1.wav",
+          "sha256": "726bf0f3690846a2a4d3ad64503b83472b0b788f57f0892f2754e7179e5688f4",
+          "bytes": 52558
+        }
+      ],
+      "audio": {
+        "seconds": 0.5953968253968254,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 1836,
+        "centreFirstThird": 1957,
+        "centreLastThird": 853
+      }
+    },
+    {
+      "id": "splash-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Splash 2",
+      "description": "The ball slaps into a puddle, throws up spray, and drops fall back",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/splash-2.wav",
+          "sha256": "54961476525e97a50c98697856c4feb167418437dadd94cbd1610f85b118b689",
+          "bytes": 49888
+        }
+      ],
+      "audio": {
+        "seconds": 0.565124716553288,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 2037,
+        "centreFirstThird": 2079,
+        "centreLastThird": 990
+      }
+    },
+    {
+      "id": "splash-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Splash 3",
+      "description": "The ball slaps into a puddle, throws up spray, and drops fall back",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/splash-3.wav",
+          "sha256": "593c282038383006cdaeda32d154a89c71280e01e2e43c78e3b2c24d83c1375c",
+          "bytes": 43878
+        }
+      ],
+      "audio": {
+        "seconds": 0.496984126984127,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 2102,
+        "centreFirstThird": 2178,
+        "centreLastThird": 623
+      }
+    },
+    {
+      "id": "groan-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Groan 1",
+      "description": "A small crowd goes \"ohhh\", let down",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/groan-1.wav",
+          "sha256": "30477c45ae83c6202923e5e6500ff49685ffe9c0347625324990b14823ad875c",
+          "bytes": 127900
+        }
+      ],
+      "audio": {
+        "seconds": 1.4496145124716553,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3.3,
+        "loudnessLufs": -16,
+        "centreHertz": 454,
+        "centreFirstThird": 485,
+        "centreLastThird": 410
+      }
+    },
+    {
+      "id": "groan-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Groan 2",
+      "description": "A small crowd goes \"ohhh\", let down",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/groan-2.wav",
+          "sha256": "5bb48320ab50c3e18b7e0a563f26719d687534c5115bbcbfcd219d9ccf10327e",
+          "bytes": 128340
+        }
+      ],
+      "audio": {
+        "seconds": 1.4546031746031747,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -5,
+        "loudnessLufs": -16,
+        "centreHertz": 453,
+        "centreFirstThird": 505,
+        "centreLastThird": 399
+      }
+    },
+    {
+      "id": "groan-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Groan 3",
+      "description": "A small crowd goes \"ohhh\", let down",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/groan-3.wav",
+          "sha256": "9baf334f7795e52111b55699b4f82545407cdf0cd11c2b17c86cd169a0039631",
+          "bytes": 134670
+        }
+      ],
+      "audio": {
+        "seconds": 1.5263718820861678,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 477,
+        "centreFirstThird": 517,
+        "centreLastThird": 404
+      }
+    },
+    {
+      "id": "rain-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Rain 1",
+      "description": "Steady soft rain on grass, going round every 8 seconds",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/rain-1.wav",
+          "sha256": "993a4e4e5fc55dea4f7998254837b9d94842b468973454bbe245c355b0710549",
+          "bytes": 705644
+        }
+      ],
+      "audio": {
+        "seconds": 8,
+        "loopStart": 0,
+        "loopEnd": 8,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -12.8,
+        "loudnessLufs": -28,
+        "centreHertz": 3411,
+        "centreFirstThird": 3409,
+        "centreLastThird": 3410
+      }
+    },
+    {
+      "id": "rain-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Rain 2",
+      "description": "Steady soft rain on grass, going round every 8 seconds",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/rain-2.wav",
+          "sha256": "581ea0f98b4ba6f51a939aad0a9008bf3d09b52e66e9d552a061d226665e8114",
+          "bytes": 705644
+        }
+      ],
+      "audio": {
+        "seconds": 8,
+        "loopStart": 0,
+        "loopEnd": 8,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -15.8,
+        "loudnessLufs": -28,
+        "centreHertz": 3227,
+        "centreFirstThird": 3224,
+        "centreLastThird": 3245
+      }
+    },
+    {
+      "id": "rain-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Rain 3",
+      "description": "Steady soft rain on grass, going round every 8 seconds",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/rain-3.wav",
+          "sha256": "b8a23de84888c14536e5ce3cbe0c0d01369e7fb9b50badd55b849a87f8b1349b",
+          "bytes": 705644
+        }
+      ],
+      "audio": {
+        "seconds": 8,
+        "loopStart": 0,
+        "loopEnd": 8,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -14.5,
+        "loudnessLufs": -28,
+        "centreHertz": 3562,
+        "centreFirstThird": 3572,
+        "centreLastThird": 3569
+      }
+    },
+    {
+      "id": "whistle-short-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, short 1",
+      "description": "One pip on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-short-1.wav",
+          "sha256": "37653ad0738266f02b7cc68a20861f60f50df256d545a3a6c06849b7a1e0196c",
+          "bytes": 24942
+        }
+      ],
+      "audio": {
+        "seconds": 0.2822902494331066,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -7.1,
+        "loudnessLufs": -16,
+        "centreHertz": 2494,
+        "centreFirstThird": 2492,
+        "centreLastThird": 2489
+      }
+    },
+    {
+      "id": "whistle-short-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, short 2",
+      "description": "One pip on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-short-2.wav",
+          "sha256": "908864a9957229d9c461969a09b4865959cfe1f89c31dc2c95e81137b2b375d3",
+          "bytes": 24254
+        }
+      ],
+      "audio": {
+        "seconds": 0.27448979591836736,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -7.1,
+        "loudnessLufs": -16,
+        "centreHertz": 2658,
+        "centreFirstThird": 2647,
+        "centreLastThird": 2643
+      }
+    },
+    {
+      "id": "whistle-short-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, short 3",
+      "description": "One pip on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-short-3.wav",
+          "sha256": "360ef0eb76f96ca9b9f94b601d2acea0c1fa729da361dc412c83e564fb192d65",
+          "bytes": 27812
+        }
+      ],
+      "audio": {
+        "seconds": 0.31482993197278913,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -7.3,
+        "loudnessLufs": -16,
+        "centreHertz": 2589,
+        "centreFirstThird": 2589,
+        "centreLastThird": 2592
+      }
+    },
+    {
+      "id": "whistle-long-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, long 1",
+      "description": "A long blast on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-long-1.wav",
+          "sha256": "5708226f5c83b0d156f6c9335c2648f4541988e14019e6820640f07162493196",
+          "bytes": 88912
+        }
+      ],
+      "audio": {
+        "seconds": 1.0075736961451247,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -9.7,
+        "loudnessLufs": -16,
+        "centreHertz": 2820,
+        "centreFirstThird": 2817,
+        "centreLastThird": 2822
+      }
+    },
+    {
+      "id": "whistle-long-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, long 2",
+      "description": "A long blast on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-long-2.wav",
+          "sha256": "70536387f12f1a5d3dd851318976fd18287feafb268cf19e9091b93f2df8fd6e",
+          "bytes": 90838
+        }
+      ],
+      "audio": {
+        "seconds": 1.0294104308390022,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -9.8,
+        "loudnessLufs": -16,
+        "centreHertz": 2698,
+        "centreFirstThird": 2696,
+        "centreLastThird": 2698
+      }
+    },
+    {
+      "id": "whistle-long-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Whistle, long 3",
+      "description": "A long blast on a referee's whistle",
+      "game": "Puddle Cup",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/whistle-long-3.wav",
+          "sha256": "70fd068d7c62dd9622710baeea31d5a80c42114bd3a248764c544dca1db89f5d",
+          "bytes": 82728
+        }
+      ],
+      "audio": {
+        "seconds": 0.9374603174603174,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -10.1,
+        "loudnessLufs": -16,
+        "centreHertz": 2758,
+        "centreFirstThird": 2757,
+        "centreLastThird": 2758
+      }
+    },
+    {
+      "id": "door-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Door 1",
+      "description": "A wooden door creaks, shuts, and latches",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/door-1.wav",
+          "sha256": "d2e5e2ccdda0c798c27aa8d98886a5bc9b416c50315672fa5aab7f9241295cac",
+          "bytes": 70658
+        }
+      ],
+      "audio": {
+        "seconds": 0.8006122448979592,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -17,
+        "centreHertz": 753,
+        "centreFirstThird": 912,
+        "centreLastThird": 416
+      }
+    },
+    {
+      "id": "door-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Door 2",
+      "description": "A wooden door creaks, shuts, and latches",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/door-2.wav",
+          "sha256": "160de814dbe7959ee6f5d1b25e7db31e1e749ffa802b22b47e0fcc62f0b6aee9",
+          "bytes": 67690
+        }
+      ],
+      "audio": {
+        "seconds": 0.7669614512471655,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.1,
+        "centreHertz": 1001,
+        "centreFirstThird": 1180,
+        "centreLastThird": 547
+      }
+    },
+    {
+      "id": "door-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Door 3",
+      "description": "A wooden door creaks, shuts, and latches",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/door-3.wav",
+          "sha256": "c17d395e86ba2805cb833b6d79fe72fd507289973beecc792402c79b1187f0b5",
+          "bytes": 70276
+        }
+      ],
+      "audio": {
+        "seconds": 0.796281179138322,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -17.9,
+        "centreHertz": 696,
+        "centreFirstThird": 841,
+        "centreLastThird": 422
+      }
+    },
+    {
+      "id": "clunk-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Clunk 1",
+      "description": "A gear drops onto its peg",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/clunk-1.wav",
+          "sha256": "360229eb6266fd63e3012230fd4d2ff7555391992a1f52e1424a1f0799aa3715",
+          "bytes": 20410
+        }
+      ],
+      "audio": {
+        "seconds": 0.23090702947845804,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19.5,
+        "centreHertz": 475,
+        "centreFirstThird": 482,
+        "centreLastThird": 221
+      }
+    },
+    {
+      "id": "clunk-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Clunk 2",
+      "description": "A gear drops onto its peg",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/clunk-2.wav",
+          "sha256": "cd42e968f28d49ed6da0130f80156076c9f8bbef322d77263448598b7a6d6211",
+          "bytes": 20180
+        }
+      ],
+      "audio": {
+        "seconds": 0.22829931972789116,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -20.4,
+        "centreHertz": 482,
+        "centreFirstThird": 491,
+        "centreLastThird": 208
+      }
+    },
+    {
+      "id": "clunk-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Clunk 3",
+      "description": "A gear drops onto its peg",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/clunk-3.wav",
+          "sha256": "740d71f455feb26992321070945704aae1945a2800566b027edbf25aa37d37d0",
+          "bytes": 20948
+        }
+      ],
+      "audio": {
+        "seconds": 0.23700680272108843,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19,
+        "centreHertz": 498,
+        "centreFirstThird": 505,
+        "centreLastThird": 229
+      }
+    },
+    {
+      "id": "scrape-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Scrape 1",
+      "description": "A gear that does not fit slides off",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/scrape-1.wav",
+          "sha256": "425de46eb211469df3500a42c9ecc8f2fba2067455ab02af1d8fec2ae58ea3a9",
+          "bytes": 39078
+        }
+      ],
+      "audio": {
+        "seconds": 0.442562358276644,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 2740,
+        "centreFirstThird": 2712,
+        "centreLastThird": 2845
+      }
+    },
+    {
+      "id": "scrape-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Scrape 2",
+      "description": "A gear that does not fit slides off",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/scrape-2.wav",
+          "sha256": "a6b06b893b4cebfebd51d24bb745b16470785b73e0d17949424c4c17fd2d69fe",
+          "bytes": 32486
+        }
+      ],
+      "audio": {
+        "seconds": 0.3678231292517007,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 2437,
+        "centreFirstThird": 2549,
+        "centreLastThird": 2161
+      }
+    },
+    {
+      "id": "scrape-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Scrape 3",
+      "description": "A gear that does not fit slides off",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/scrape-3.wav",
+          "sha256": "e956958bfed749cd14cdfc395aeabd216c28d59387d1e26a830a40ae50d11ce7",
+          "bytes": 33374
+        }
+      ],
+      "audio": {
+        "seconds": 0.37789115646258503,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 1987,
+        "centreFirstThird": 2002,
+        "centreLastThird": 1939
+      }
+    },
+    {
+      "id": "gate-grind-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the sluice gate) 1",
+      "description": "Wooden gears turn and a stone gate rises",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/gate-grind-1.wav",
+          "sha256": "22d41022a8463de9cda00e5af4c2d0743f372c65f17bb55d57ae661fa272143c",
+          "bytes": 108278
+        }
+      ],
+      "audio": {
+        "seconds": 1.227142857142857,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 350,
+        "centreFirstThird": 326,
+        "centreLastThird": 456
+      }
+    },
+    {
+      "id": "gate-grind-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the sluice gate) 2",
+      "description": "Wooden gears turn and a stone gate rises",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/gate-grind-2.wav",
+          "sha256": "ff590e6ae62271b47e1485d414a35384caa7c3e1f15e9e7d0f66e229fbacd64a",
+          "bytes": 111258
+        }
+      ],
+      "audio": {
+        "seconds": 1.2609297052154196,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 305,
+        "centreFirstThird": 302,
+        "centreLastThird": 308
+      }
+    },
+    {
+      "id": "gate-grind-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Grind (the sluice gate) 3",
+      "description": "Wooden gears turn and a stone gate rises",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/gate-grind-3.wav",
+          "sha256": "359d7039303f09f186238ff77f1955fcc78ffe30c193a7c6f8c6b69fca3c78e6",
+          "bytes": 108628
+        }
+      ],
+      "audio": {
+        "seconds": 1.231111111111111,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.3,
+        "centreHertz": 396,
+        "centreFirstThird": 370,
+        "centreLastThird": 460
+      }
+    },
+    {
+      "id": "bun-munch-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (a bun) 1",
+      "description": "A crusty bite, then two softer chews",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/bun-munch-1.wav",
+          "sha256": "c9ccdc50ff8e916f6614bd7396cfb3995896239fe49207ec062d013f94661f76",
+          "bytes": 50710
+        }
+      ],
+      "audio": {
+        "seconds": 0.5744444444444444,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -20.6,
+        "centreHertz": 1081,
+        "centreFirstThird": 1513,
+        "centreLastThird": 571
+      }
+    },
+    {
+      "id": "bun-munch-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (a bun) 2",
+      "description": "A crusty bite, then two softer chews",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/bun-munch-2.wav",
+          "sha256": "e320199b4f50cdfa3c0c1e3a4c0467ae70827138f52d88f4909528fd05181eca",
+          "bytes": 58232
+        }
+      ],
+      "audio": {
+        "seconds": 0.6597278911564626,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19.6,
+        "centreHertz": 1149,
+        "centreFirstThird": 1588,
+        "centreLastThird": 663
+      }
+    },
+    {
+      "id": "bun-munch-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (a bun) 3",
+      "description": "A crusty bite, then two softer chews",
+      "game": "The Ninth Loaf",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/bun-munch-3.wav",
+          "sha256": "8b4e5a2102d257666bebed78f9acc2bcd9edf1444467ece5bd56387c63bd8a2c",
+          "bytes": 59080
+        }
+      ],
+      "audio": {
+        "seconds": 0.6693424036281179,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19.5,
+        "centreHertz": 1172,
+        "centreFirstThird": 1518,
+        "centreLastThird": 829
+      }
+    },
+    {
+      "id": "moth-munch-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (wool) 1",
+      "description": "Tiny quick nibbles",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/moth-munch-1.wav",
+          "sha256": "d4f368d00354aa45dae41d01edfe683c87019fce63d96e0c2d69c6018f5082c9",
+          "bytes": 40286
+        }
+      ],
+      "audio": {
+        "seconds": 0.45625850340136054,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -18.8,
+        "centreHertz": 2743,
+        "centreFirstThird": 2805,
+        "centreLastThird": 2730
+      }
+    },
+    {
+      "id": "moth-munch-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (wool) 2",
+      "description": "Tiny quick nibbles",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/moth-munch-2.wav",
+          "sha256": "2cd2512d01dfe940b49b7981baa556122cc1dd002cf99429a5170b1764997b32",
+          "bytes": 42434
+        }
+      ],
+      "audio": {
+        "seconds": 0.4806122448979592,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19,
+        "centreHertz": 2546,
+        "centreFirstThird": 2637,
+        "centreLastThird": 2572
+      }
+    },
+    {
+      "id": "moth-munch-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Munch (wool) 3",
+      "description": "Tiny quick nibbles",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/moth-munch-3.wav",
+          "sha256": "1a76d56ab5fb1c9d7bbe679d9a44ed58afae651fc72a1551193fafdcc59ec2b6",
+          "bytes": 34878
+        }
+      ],
+      "audio": {
+        "seconds": 0.39494331065759636,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -21.4,
+        "centreHertz": 2906,
+        "centreFirstThird": 2940,
+        "centreLastThird": 2888
+      }
+    },
+    {
+      "id": "wool-rustle-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wool rustle 1",
+      "description": "A jumper brushed past",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wool-rustle-1.wav",
+          "sha256": "a6918d10253162fcd672c5b84a7ff9cea3a812f6d2d4076c15d891ccacc2eb70",
+          "bytes": 36124
+        }
+      ],
+      "audio": {
+        "seconds": 0.4090702947845805,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 3447,
+        "centreFirstThird": 3262,
+        "centreLastThird": 2627
+      }
+    },
+    {
+      "id": "wool-rustle-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wool rustle 2",
+      "description": "A jumper brushed past",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wool-rustle-2.wav",
+          "sha256": "25ed8d251d4cf0dd4b123420c512cb3ffdd5896edba29b7eaf8ff4409bb3c5f9",
+          "bytes": 33954
+        }
+      ],
+      "audio": {
+        "seconds": 0.3844671201814059,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16,
+        "centreHertz": 3525,
+        "centreFirstThird": 3380,
+        "centreLastThird": 3685
+      }
+    },
+    {
+      "id": "wool-rustle-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wool rustle 3",
+      "description": "A jumper brushed past",
+      "game": "Moth Supper",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wool-rustle-3.wav",
+          "sha256": "3072fed3dab12b197ddfdd5590ffc0d5a318f61a87537bb2f86fe0ac4ceb30bb",
+          "bytes": 34160
+        }
+      ],
+      "audio": {
+        "seconds": 0.3868027210884354,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.1,
+        "centreHertz": 3418,
+        "centreFirstThird": 3311,
+        "centreLastThird": 2902
+      }
+    },
+    {
+      "id": "squelch-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Squelch 1",
+      "description": "A wet mop steps",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/squelch-1.wav",
+          "sha256": "ab5b1c28bc1bcb7caf9f1e9210202c9987252f480735fb1167307a5b2d15fb03",
+          "bytes": 13302
+        }
+      ],
+      "audio": {
+        "seconds": 0.15031746031746032,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -19.8,
+        "centreHertz": 876,
+        "centreFirstThird": 763,
+        "centreLastThird": 1881
+      }
+    },
+    {
+      "id": "squelch-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Squelch 2",
+      "description": "A wet mop steps",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/squelch-2.wav",
+          "sha256": "239273df49fccf4d47b3c1cf637572b90d09f789df5068ac2ef68a912fe4a866",
+          "bytes": 13328
+        }
+      ],
+      "audio": {
+        "seconds": 0.15061224489795919,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -17.5,
+        "centreHertz": 891,
+        "centreFirstThird": 753,
+        "centreLastThird": 2048
+      }
+    },
+    {
+      "id": "squelch-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Squelch 3",
+      "description": "A wet mop steps",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/squelch-3.wav",
+          "sha256": "ba6cd994648bdd221896a0203aa57291b9bf280e1bbf419a9bd9d6404e47500c",
+          "bytes": 13072
+        }
+      ],
+      "audio": {
+        "seconds": 0.14770975056689342,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -18.2,
+        "centreHertz": 804,
+        "centreFirstThird": 716,
+        "centreLastThird": 1733
+      }
+    },
+    {
+      "id": "wring-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wring 1",
+      "description": "Twisted tight, and the water runs out",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wring-1.wav",
+          "sha256": "5cfaf0550d69d2b1105b5e688edb928b9e69e40d8308fd8decda40a39dc5aa1b",
+          "bytes": 79886
+        }
+      ],
+      "audio": {
+        "seconds": 0.9052380952380953,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3.6,
+        "loudnessLufs": -16,
+        "centreHertz": 1944,
+        "centreFirstThird": 1576,
+        "centreLastThird": 754
+      }
+    },
+    {
+      "id": "wring-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wring 2",
+      "description": "Twisted tight, and the water runs out",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wring-2.wav",
+          "sha256": "2395d8a48893106d02d65ecb834d1063d86f12cdb02eff5f919ec880347be106",
+          "bytes": 79402
+        }
+      ],
+      "audio": {
+        "seconds": 0.899750566893424,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3.8,
+        "loudnessLufs": -16,
+        "centreHertz": 1711,
+        "centreFirstThird": 1581,
+        "centreLastThird": 585
+      }
+    },
+    {
+      "id": "wring-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Wring 3",
+      "description": "Twisted tight, and the water runs out",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/wring-3.wav",
+          "sha256": "0d0558924c70980e28a13d8cb7597de7fad85e9ba65c8b334d141bb516f7849c",
+          "bytes": 92658
+        }
+      ],
+      "audio": {
+        "seconds": 1.050045351473923,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -4,
+        "loudnessLufs": -16,
+        "centreHertz": 1627,
+        "centreFirstThird": 1523,
+        "centreLastThird": 660
+      }
+    },
+    {
+      "id": "drip-1",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Drip 1",
+      "description": "One drop into water",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/drip-1.wav",
+          "sha256": "396602ca5b5f4dd168ad32d0c0912c947e473df0f48b0519d806f434ece57be1",
+          "bytes": 11526
+        }
+      ],
+      "audio": {
+        "seconds": 0.1301814058956916,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.4,
+        "centreHertz": 1049,
+        "centreFirstThird": 977,
+        "centreLastThird": 1331
+      }
+    },
+    {
+      "id": "drip-2",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Drip 2",
+      "description": "One drop into water",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/drip-2.wav",
+          "sha256": "e17f1a881facae9e508fd995214d5280877ce3ed4d6f37220f90286e9461eb73",
+          "bytes": 9810
+        }
+      ],
+      "audio": {
+        "seconds": 0.11072562358276644,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.2,
+        "centreHertz": 903,
+        "centreFirstThird": 783,
+        "centreLastThird": 1818
+      }
+    },
+    {
+      "id": "drip-3",
+      "revision": 1,
+      "kind": "sound",
+      "name": "Drip 3",
+      "description": "One drop into water",
+      "game": "Wring",
+      "pack": "knockabout-made-sounds",
+      "files": [
+        {
+          "from": "wav/drip-3.wav",
+          "sha256": "7ada7c1701fc86783677e5e2ed6c063edb38a64c1159ae3c80d4ecd95e564b1e",
+          "bytes": 11734
+        }
+      ],
+      "audio": {
+        "seconds": 0.13253968253968254,
+        "gainDb": 0
+      },
+      "measured": {
+        "peakDbfs": -3,
+        "loudnessLufs": -16.3,
+        "centreHertz": 941,
+        "centreFirstThird": 878,
+        "centreLastThird": 1270
+      }
+    }
+  ]
+}

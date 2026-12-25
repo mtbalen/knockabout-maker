@@ -1,0 +1,21 @@
+{
+  "id": "nieobie-game-icons",
+  "title": "Game Icon Pack",
+  "author": {
+    "name": "Nieobie",
+    "url": "https://github.com/Nieobie"
+  },
+  "sourceUrl": "https://github.com/Nieobie/game-icon-pack",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "CC0 1.0 Universal",
+    "pageCapture": "",
+    "archiveLicence": "LICENSE",
+    "archiveSha256": "dc7cc239ad4aa13ddb3d3b6cea9b575190df2f63f32af1017ff2fcfa224603f4",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

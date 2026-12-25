@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Knockabout sound maker</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<header>
+  <h1>Sound maker</h1>
+  <p>Press a kind of sound to get a new one. Press it again for another.</p>
+</header>
+<main>
+  <section aria-labelledby="kinds">
+    <h2 id="kinds">New sound</h2>
+    <div id="families" class="families"></div>
+  </section>
+
+  <section aria-labelledby="title" class="maker">
+    <h2 id="title">Jump</h2>
+    <canvas id="wave" role="img"></canvas>
+    <div class="actions">
+      <button type="button" id="play" class="play">Play</button>
+      <button type="button" id="more">More like this</button>
+      <button type="button" id="undo">Undo</button>
+      <button type="button" id="redo">Redo</button>
+      <button type="button" id="save">Save as WAV</button>
+    </div>
+    <div id="sliders" class="sliders"></div>
+    <button type="button" id="reset">Put sliders back</button>
+  </section>
+
+  <section aria-labelledby="games">
+    <h2 id="games">Sounds for the sample games</h2>
+    <p>These were made and measured by computer. <strong>Nobody has listened to them yet, so please judge them by ear.</strong> Start with hiss, splash, groan, munch, door, rain and whistle, because no recording exists to replace most of them. Groan and munch are the likeliest to sound false. Pressing a number plays the sound and opens it above, where you can change it. Rain goes round until you press its number again, or Escape.</p>
+    <div id="list"></div>
+  </section>
+</main>
+<p id="said" class="unseen" role="status"></p>
+<script>/*SCRIPT*/</script>
+</body>
+</html>

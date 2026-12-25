@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-city-builder-bits",
+  "title": "KayKit City Builder Bits",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_city_builder_bits/Assets/LICENSE.txt",
+    "archiveSha256": "d87580919b2102a1454fa01f42b04f185f32cd11787135ee78d137ef8c90804e",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

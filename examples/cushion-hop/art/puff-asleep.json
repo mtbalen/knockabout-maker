@@ -1,0 +1,64 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 23,
+      "y": 42
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -32,
+      "w": 28,
+      "h": 32
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "puff-asleep.png",
+    "sha256": "7bfdce75cd9354ba861dc3352c29d10835f04fbf93b10a5cb1aa2740afbf1403",
+    "width": 552,
+    "height": 176
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

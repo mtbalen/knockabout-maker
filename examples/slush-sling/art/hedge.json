@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 320,
+      "y": 12
+    },
+    "shape": {
+      "kind": "box",
+      "x": -320,
+      "y": -8,
+      "w": 640,
+      "h": 18
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 2560,
+            "h": 96
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "hedge.png",
+    "sha256": "4426e2ce99a5282bbd6794210fe9b5b899355890968b71bc01d210091b09feaa",
+    "width": 2560,
+    "height": 96
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "id": "tansy-idle",
+  "thing": "Tansy",
+  "look": {
+    "name": "idle",
+    "madeFor": "isometric",
+    "fps": 4,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 29,
+      "y": 37
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 10
+    },
+    "solidHeight": 28,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 0,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 0,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 0,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 180,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 180,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 180,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 180,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 360,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 360,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 360,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 360,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 540,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 540,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 540,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 540,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 720,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 720,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 720,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 720,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 900,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 900,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 900,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 900,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 1080,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 1080,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 1080,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 1080,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 1260,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 232,
+            "y": 1260,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 464,
+            "y": 1260,
+            "w": 232,
+            "h": 180
+          },
+          {
+            "x": 696,
+            "y": 1260,
+            "w": 232,
+            "h": 180
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "tansy-idle.webp",
+    "bytes": 537356,
+    "sha256": "d526a08942651d6fb5ca4aa66d79225cf89ba1c8d31ba47dd9b150dc19142506",
+    "width": 928,
+    "height": 1440,
+    "drawnAs": {
+      "file": "tansy-idle.png",
+      "sha256": "9a32df17c8d3635b15de6e0cc9cdb3edbb8a0270d2459f89acce95bb4d934da8"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Tansy",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/machines.mjs",
+        "sha256": "e7835b552853c3797a91e1664fff05a6365365fe60d4d39e8f68faa3182395e7"
+      },
+      {
+        "file": "tools/render/models/yard.mjs",
+        "sha256": "080f0d29f679004e888c4eaf0ba31b95e7bb46fa8fab67a32b4e9258b72c0375"
+      },
+      {
+        "file": "tools/render/models/names.mjs",
+        "sha256": "eb94b3653d1d1f5e9af255144e1c55d004b71cd42fde539ddd6f5afe8fa83b98"
+      },
+      {
+        "file": "tools/render/models/letterforms.mjs",
+        "sha256": "95c2e1dd250a7e182627ba433c8dc281d2a779c476f4adf44d141a371e7bd3fa"
+      },
+      {
+        "file": "tools/render/models/title.mjs",
+        "sha256": "9a0eeadca9d79f244dacd7cac43008a75f0ff8aad46eddcf1edfb8ed4eea0565"
+      },
+      {
+        "file": "tools/render/models/shooter-ui.mjs",
+        "sha256": "f94e139689fd71b9d8b7b79db8072ba2ff165f5aa8fbb00e47ba1890fb21108e"
+      },
+      {
+        "file": "tools/render/models/finish.mjs",
+        "sha256": "9dc424431f1628c01722106fff5e8c7118dad7c3af7a53d40c97ec2cd0f5d013"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

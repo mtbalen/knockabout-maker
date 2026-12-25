@@ -1,0 +1,64 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pip-jump.png",
+    "sha256": "2742410e3701b7c38ed7c62eb6c004b6175ac13cd5d7ea62884717ebf72b1053",
+    "width": 600,
+    "height": 208
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 28,
+      "y": 30
+    },
+    "shape": {
+      "kind": "box",
+      "x": -24,
+      "y": -8,
+      "w": 48,
+      "h": 30
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 224
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "stand-blue.png",
+    "sha256": "c1eb911bd2dcf1b24b23f126f0238f032740e2c58fc3bb0af4686b7b324cb65e",
+    "width": 224,
+    "height": 224
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

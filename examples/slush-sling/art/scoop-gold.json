@@ -1,0 +1,40 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 13,
+      "y": 14
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 12
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 104,
+            "h": 112
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "scoop-gold.png",
+    "sha256": "6285276a12b8c1b00fab47dd5cb684e39111a5660b8e3f7a19f8712d797c4aa5",
+    "width": 104,
+    "height": 112
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

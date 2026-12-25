@@ -1,0 +1,1255 @@
+{
+  "set": "town",
+  "title": "Modern town",
+  "about": "Roads, a town square, a playground and rooms",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "top",
+  "density": 4,
+  "items": [
+    {
+      "id": "skateboarder",
+      "kind": "thing",
+      "name": "Skateboarder",
+      "description": "A child with a green helmet and a purple rucksack on a red skateboard",
+      "words": "hero player skate boy girl kid person",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "skateboarder.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 8,
+          "facings": {
+            "sheet": "skateboarder-walk.png",
+            "columns": 6,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "skateboarder-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Down",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "skateboarder-down.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        29.5,
+        29.25,
+        18,
+        15
+      ],
+      "anchor": [
+        38.5,
+        41.25
+      ]
+    },
+    {
+      "id": "burglar",
+      "kind": "thing",
+      "name": "Burglar",
+      "description": "Somebody on tiptoe in socks, with a spotted scarf over the nose and a sack",
+      "words": "thief robber enemy sneaky night person",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "burglar.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "burglar-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "burglar-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "chaser"
+      ],
+      "body": [
+        18.25,
+        32,
+        18,
+        15
+      ],
+      "anchor": [
+        27.25,
+        44
+      ]
+    },
+    {
+      "id": "parking-meter",
+      "kind": "thing",
+      "name": "Cross parking meter",
+      "description": "A green parking meter that hops about and wants your coins",
+      "words": "enemy monster money street funny robot",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "parking-meter.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "parking-meter-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "parking-meter-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "chaser"
+      ],
+      "body": [
+        12.5,
+        40.25,
+        20,
+        16.75
+      ],
+      "anchor": [
+        22.5,
+        53.5
+      ]
+    },
+    {
+      "id": "pigeon",
+      "kind": "thing",
+      "name": "Pigeon",
+      "description": "A grey town pigeon that struts and flies",
+      "words": "bird dove fly park animal",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "pigeon.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "pigeon-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "pigeon-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Fly",
+          "fps": 12,
+          "facings": {
+            "sheet": "pigeon-fly.png",
+            "columns": 6,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        13.75,
+        22,
+        20,
+        16.75
+      ],
+      "anchor": [
+        23.75,
+        35.25
+      ]
+    },
+    {
+      "id": "town-hall",
+      "kind": "thing",
+      "name": "Town hall",
+      "description": "A grand house with pillars, a clock tower and a flag",
+      "words": "council mayor building clock tower big",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "town-hall.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.5,
+        82,
+        175,
+        75
+      ],
+      "anchor": [
+        92,
+        157
+      ]
+    },
+    {
+      "id": "cinema",
+      "kind": "thing",
+      "name": "Cinema",
+      "description": "A dark red picture house with a golden star and running lights",
+      "words": "film movie theatre show building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "cinema.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.5,
+        60.75,
+        137.5,
+        62.5
+      ],
+      "anchor": [
+        73.25,
+        123.25
+      ]
+    },
+    {
+      "id": "cafe",
+      "kind": "thing",
+      "name": "Café",
+      "description": "A small brick house with a green and white blind and a cup on its sign",
+      "words": "cafe coffee shop restaurant tea building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cafe.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        7.25,
+        44.75,
+        109,
+        57.25
+      ],
+      "anchor": [
+        61.75,
+        102
+      ]
+    },
+    {
+      "id": "post-office",
+      "kind": "thing",
+      "name": "Post office",
+      "description": "A brick house with an envelope on its sign",
+      "words": "mail letter parcel building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "post-office.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        6,
+        42.5,
+        106.5,
+        54.5
+      ],
+      "anchor": [
+        59.25,
+        97
+      ]
+    },
+    {
+      "id": "underground",
+      "kind": "thing",
+      "name": "Underground station",
+      "description": "Steps that go down to the trains, under a green glass roof",
+      "words": "subway metro tube train stairs entrance",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "underground.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        30.5,
+        63
+      ]
+    },
+    {
+      "id": "news-stand",
+      "kind": "thing",
+      "name": "News stand",
+      "description": "A blue stand full of papers and magazines",
+      "words": "newspaper kiosk shop street sell",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "news-stand.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        5.75,
+        33.25,
+        60,
+        33.75
+      ],
+      "anchor": [
+        35.75,
+        67
+      ]
+    },
+    {
+      "id": "scaffolding",
+      "kind": "thing",
+      "name": "Scaffolding",
+      "description": "Poles with two floors of planks, a ladder and a pot of paint",
+      "words": "climb platform building site ladder",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "scaffolding.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.5,
+        69.5,
+        80,
+        22.5
+      ],
+      "anchor": [
+        44.5,
+        92
+      ]
+    },
+    {
+      "id": "billboard",
+      "kind": "thing",
+      "name": "Billboard",
+      "description": "A big picture of an ice cream on two posts",
+      "words": "poster sign advert street roof",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "billboard.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15.75,
+        50.75,
+        67.5,
+        10
+      ],
+      "anchor": [
+        49.5,
+        60.75
+      ]
+    },
+    {
+      "id": "roof-door",
+      "kind": "thing",
+      "name": "Roof door",
+      "description": "A little brick house on a roof with an orange door that opens",
+      "words": "exit entrance stairs rooftop open close",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "roof-door.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "roof-door-open.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        7.5,
+        33,
+        43,
+        36.5
+      ],
+      "anchor": [
+        29,
+        69.5
+      ]
+    },
+    {
+      "id": "street-tree",
+      "kind": "thing",
+      "name": "Street tree",
+      "description": "A round green tree in an iron grate",
+      "words": "nature leaves park town",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "street-tree.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        28,
+        70.75,
+        15.5,
+        11.75
+      ],
+      "anchor": [
+        35.75,
+        82.5
+      ]
+    },
+    {
+      "id": "phone-box",
+      "kind": "thing",
+      "name": "Phone box",
+      "description": "A green glass box with a telephone in it",
+      "words": "telephone call booth street",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "phone-box.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.25,
+        34.25,
+        25.5,
+        23
+      ],
+      "anchor": [
+        17,
+        57.25
+      ]
+    },
+    {
+      "id": "bike-stand",
+      "kind": "thing",
+      "name": "Bike stand",
+      "description": "Two bicycles with baskets, locked to a rail",
+      "words": "bicycle cycle park street",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bike-stand.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        2,
+        10.25,
+        59.5,
+        21.5
+      ],
+      "anchor": [
+        31.75,
+        31.75
+      ]
+    },
+    {
+      "id": "cafe-table",
+      "kind": "thing",
+      "name": "Café table",
+      "description": "A round table with two red chairs under a sunshade",
+      "words": "cafe chair parasol umbrella drink sit",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cafe-table.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        9.25,
+        50,
+        48,
+        19.25
+      ],
+      "anchor": [
+        33.25,
+        69.25
+      ]
+    },
+    {
+      "id": "climbing-frame",
+      "kind": "thing",
+      "name": "Climbing frame",
+      "description": "Coloured bars with a short slide and a hanging ring",
+      "words": "playground park play children slide",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "climbing-frame.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        1,
+        28.25,
+        67.25,
+        27.5
+      ],
+      "anchor": [
+        34.5,
+        55.75
+      ]
+    },
+    {
+      "id": "sandpit",
+      "kind": "thing",
+      "name": "Sandpit",
+      "description": "A square of sand with a castle and a bucket",
+      "words": "playground park play children beach",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "sandpit.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        32,
+        24.5
+      ]
+    },
+    {
+      "id": "basketball-hoop",
+      "kind": "thing",
+      "name": "Basketball hoop",
+      "description": "A net on a tall post",
+      "words": "sport ball basket goal play",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "basketball-hoop.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15.75,
+        50.75,
+        17.5,
+        15
+      ],
+      "anchor": [
+        24.5,
+        65.75
+      ]
+    },
+    {
+      "id": "skate-ramp",
+      "kind": "thing",
+      "name": "Skate ramp",
+      "description": "A curved slope for skateboards",
+      "words": "jump slide half pipe skateboard park",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "skate-ramp.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        30.5,
+        50
+      ]
+    },
+    {
+      "id": "street-barrier",
+      "kind": "thing",
+      "name": "Street barrier",
+      "description": "A red and white bar that lifts to let you pass",
+      "words": "gate stop car park open close",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "street-barrier.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "street-barrier-open.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.5,
+        54,
+        83,
+        13
+      ],
+      "anchor": [
+        45,
+        67
+      ]
+    },
+    {
+      "id": "chimney-pots",
+      "kind": "thing",
+      "name": "Chimney pots",
+      "description": "Three smoking pots on a brick chimney",
+      "words": "smoke roof house rooftop",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "chimney-pots.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.5,
+        52.5,
+        43,
+        21.5
+      ],
+      "anchor": [
+        26,
+        74
+      ]
+    },
+    {
+      "id": "satellite-dish",
+      "kind": "thing",
+      "name": "Satellite dish",
+      "description": "A white dish on a pole",
+      "words": "aerial tv roof signal antenna",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "satellite-dish.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15,
+        28,
+        13,
+        10.5
+      ],
+      "anchor": [
+        21.5,
+        38.5
+      ]
+    },
+    {
+      "id": "air-vent",
+      "kind": "thing",
+      "name": "Air vent",
+      "description": "A roof fan that blows warm air upwards",
+      "words": "fan wind blow roof lift",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 10,
+          "frames": {
+            "strip": "air-vent.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.25,
+        28.25,
+        36,
+        26.5
+      ],
+      "anchor": [
+        21.25,
+        54.75
+      ]
+    },
+    {
+      "id": "washing-line",
+      "kind": "thing",
+      "name": "Roof washing line",
+      "description": "A shirt, trousers, a sock and a towel in the wind",
+      "words": "clothes laundry dry garden roof",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "washing-line.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        54.5,
+        43.25
+      ]
+    },
+    {
+      "id": "street-clock",
+      "kind": "thing",
+      "name": "Street clock",
+      "description": "A green clock on a post",
+      "words": "time watch hour town",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "street-clock.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        8.25,
+        54.5,
+        12.5,
+        10
+      ],
+      "anchor": [
+        14.5,
+        64.5
+      ]
+    },
+    {
+      "id": "runaway-trolley",
+      "kind": "thing",
+      "name": "Runaway trolley",
+      "description": "A shopping trolley that rattles along by itself",
+      "words": "shop cart danger enemy wheels supermarket",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 10,
+          "frames": {
+            "strip": "runaway-trolley.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "pathFollower"
+      ],
+      "body": [
+        7,
+        20.75,
+        37.5,
+        20
+      ],
+      "anchor": [
+        25.75,
+        40.75
+      ]
+    },
+    {
+      "id": "banana-skin",
+      "kind": "thing",
+      "name": "Banana skin",
+      "description": "A yellow banana skin to slip on",
+      "words": "slip fall peel danger joke",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "banana-skin.png"
+          ]
+        }
+      ],
+      "anchor": [
+        14,
+        10.75
+      ]
+    },
+    {
+      "id": "hole-in-the-road",
+      "kind": "thing",
+      "name": "Hole in the road",
+      "description": "A deep hole with a red and white fence behind it",
+      "words": "danger dig fall work street",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "hole-in-the-road.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        27,
+        37
+      ]
+    },
+    {
+      "id": "puddle",
+      "kind": "thing",
+      "name": "Puddle",
+      "description": "A flat puddle of rain with rings in it",
+      "words": "water rain wet splash street",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "puddle.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        26,
+        16.5
+      ]
+    },
+    {
+      "id": "cycle-helmet",
+      "kind": "thing",
+      "name": "Helmet",
+      "description": "A green helmet for bicycles and skateboards",
+      "words": "hat safety bike skate collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cycle-helmet.png"
+          ]
+        }
+      ],
+      "anchor": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "wallet",
+      "kind": "thing",
+      "name": "Wallet",
+      "description": "A brown wallet with green banknotes",
+      "words": "money purse cash collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "wallet.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12.5,
+        14.5
+      ]
+    },
+    {
+      "id": "mobile-phone",
+      "kind": "thing",
+      "name": "Mobile phone",
+      "description": "A flat telephone with coloured squares",
+      "words": "smartphone cell call screen collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "mobile-phone.png"
+          ]
+        }
+      ],
+      "anchor": [
+        7,
+        16
+      ]
+    },
+    {
+      "id": "headphones",
+      "kind": "thing",
+      "name": "Headphones",
+      "description": "Purple headphones",
+      "words": "music listen sound collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "headphones.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12.5,
+        16.75
+      ]
+    },
+    {
+      "id": "spray-paint",
+      "kind": "thing",
+      "name": "Spray paint",
+      "description": "An orange can of paint",
+      "words": "colour graffiti can art",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "spray-paint.png"
+          ]
+        }
+      ],
+      "anchor": [
+        7,
+        17
+      ]
+    },
+    {
+      "id": "newspaper",
+      "kind": "thing",
+      "name": "Newspaper",
+      "description": "A rolled newspaper with a red band",
+      "words": "paper read deliver throw news",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "newspaper.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "paper-cup",
+      "kind": "thing",
+      "name": "Paper cup",
+      "description": "Hot coffee to take away",
+      "words": "coffee tea drink takeaway",
+      "group": "Food",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "paper-cup.png"
+          ]
+        }
+      ],
+      "anchor": [
+        8.25,
+        16.75
+      ]
+    },
+    {
+      "id": "shopping-bag",
+      "kind": "thing",
+      "name": "Shopping bag",
+      "description": "A pink paper bag with a white heart",
+      "words": "shop buy present collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "shopping-bag.png"
+          ]
+        }
+      ],
+      "anchor": [
+        9,
+        19
+      ]
+    },
+    {
+      "id": "train-ticket",
+      "kind": "thing",
+      "name": "Ticket",
+      "description": "A yellow ticket with a red dot",
+      "words": "train bus cinema pass collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "train-ticket.png"
+          ]
+        }
+      ],
+      "anchor": [
+        13.5,
+        11.5
+      ]
+    },
+    {
+      "id": "town-roads",
+      "kind": "tiles",
+      "name": "Town roads",
+      "description": "Roads two tiles wide with kerbs, white lines and zebra crossings, and pavement, lawn and flowers",
+      "words": "street city car asphalt crossing",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "town-roads.png",
+      "tiles": [
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open"
+      ],
+      "first": 3
+    },
+    {
+      "id": "house-rooms",
+      "kind": "tiles",
+      "name": "House rooms",
+      "description": "Wooden and tiled floors, papered walls, a door, a window, rugs and a counter",
+      "words": "inside home shop wall floor kitchen",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "house-rooms.png",
+      "tiles": [
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "full",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "open",
+        "open",
+        "full"
+      ],
+      "first": 1
+    }
+  ]
+}

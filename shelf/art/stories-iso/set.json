@@ -1,0 +1,2744 @@
+{
+ "set": "stories-iso",
+ "title": "Story characters isometric",
+ "about": "Heroes, magic people, pirates, clowns and creepy ones",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "superhero",
+   "kind": "thing",
+   "name": "Superhero",
+   "description": "A hero in green and yellow with a violet cape and a mask",
+   "words": "hero fly strong cape power person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "superhero.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "superhero-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "superhero-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "superhero-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "superhero-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    33,
+    58
+   ],
+   "ground": 10.25,
+   "solidHeight": 49
+  },
+  {
+   "id": "prince",
+   "kind": "thing",
+   "name": "Prince",
+   "description": "A young prince in white with a small crown",
+   "words": "king royal castle fairy tale person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "prince.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "prince-walk.png",
+      "columns": 5,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "prince-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "prince-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "prince-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    45,
+    68
+   ],
+   "ground": 9,
+   "solidHeight": 50
+  },
+  {
+   "id": "princess",
+   "kind": "thing",
+   "name": "Princess",
+   "description": "A princess in a pink dress who is not afraid",
+   "words": "queen royal castle fairy tale girl person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "princess.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "princess-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "princess-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "princess-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "princess-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    41,
+    65
+   ],
+   "ground": 9,
+   "solidHeight": 50
+  },
+  {
+   "id": "fairy",
+   "kind": "thing",
+   "name": "Fairy",
+   "description": "A small fairy with shining wings and a wand",
+   "words": "magic wings fly wand tale story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "fairy.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "fairy-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "fairy-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "fairy-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "fairy-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    32,
+    49
+   ],
+   "ground": 7,
+   "solidHeight": 37
+  },
+  {
+   "id": "elf",
+   "kind": "thing",
+   "name": "Elf",
+   "description": "A cheerful elf in green with pointed ears",
+   "words": "magic christmas helper forest small story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "elf.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "elf-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "elf-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "elf-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "elf-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    57
+   ],
+   "ground": 7.25,
+   "solidHeight": 44
+  },
+  {
+   "id": "dwarf",
+   "kind": "thing",
+   "name": "Dwarf",
+   "description": "A broad dwarf with a red beard and a hammer",
+   "words": "miner mountain small beard hammer hero story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "dwarf.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "dwarf-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "dwarf-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "dwarf-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "dwarf-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    33,
+    56
+   ],
+   "ground": 10,
+   "solidHeight": 44
+  },
+  {
+   "id": "mermaid",
+   "kind": "thing",
+   "name": "Mermaid",
+   "description": "A mermaid with dark curls and an orange tail",
+   "words": "sea fish tail swim ocean magic story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "mermaid.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "facings": {
+      "sheet": "mermaid-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "mermaid-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "mermaid-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mermaid-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    49,
+    60
+   ],
+   "ground": 10,
+   "solidHeight": 52
+  },
+  {
+   "id": "genie",
+   "kind": "thing",
+   "name": "Genie",
+   "description": "A violet genie made of smoke who floats out of a lamp",
+   "words": "magic lamp wish spirit story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "genie.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "genie-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "genie-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "genie-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "genie-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    54,
+    70
+   ],
+   "ground": 10.75,
+   "solidHeight": 60
+  },
+  {
+   "id": "santa",
+   "kind": "thing",
+   "name": "Father Christmas",
+   "description": "A round old man in red with a white beard",
+   "words": "santa claus christmas presents winter story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "santa.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 15,
+     "facings": {
+      "sheet": "santa-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "santa-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "santa-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "santa-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    71
+   ],
+   "ground": 11.75,
+   "solidHeight": 54
+  },
+  {
+   "id": "snowman",
+   "kind": "thing",
+   "name": "Snowman",
+   "description": "A snowman with a carrot nose, a hat and a red scarf",
+   "words": "winter ice cold christmas snow story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "snowman.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "snowman-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "snowman-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "snowman-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "snowman-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowman-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    34,
+    66
+   ],
+   "ground": 11.75,
+   "solidHeight": 54
+  },
+  {
+   "id": "pirate-captain",
+   "kind": "thing",
+   "name": "Pirate captain",
+   "description": "A pirate captain with a big hat, an eye patch and a green coat",
+   "words": "pirate ship treasure sea hero person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "pirate-captain.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "pirate-captain-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 8,
+     "repeats": "once",
+     "facings": {
+      "sheet": "pirate-captain-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "pirate-captain-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-captain-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    46,
+    69
+   ],
+   "ground": 9,
+   "solidHeight": 51
+  },
+  {
+   "id": "pirate",
+   "kind": "thing",
+   "name": "Pirate",
+   "description": "A pirate with a red scarf and a striped shirt",
+   "words": "enemy baddie ship treasure sea sailor person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "pirate.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "pirate-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 8,
+     "repeats": "once",
+     "facings": {
+      "sheet": "pirate-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "pirate-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pirate-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    43,
+    66
+   ],
+   "ground": 9,
+   "solidHeight": 48
+  },
+  {
+   "id": "ninja",
+   "kind": "thing",
+   "name": "Ninja",
+   "description": "A ninja in black with a red belt",
+   "words": "fighter karate fast hidden hero person story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "ninja.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "ninja-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 8,
+     "repeats": "once",
+     "facings": {
+      "sheet": "ninja-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "ninja-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ninja-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    46,
+    69
+   ],
+   "ground": 8.5,
+   "solidHeight": 47
+  },
+  {
+   "id": "clown",
+   "kind": "thing",
+   "name": "Clown",
+   "description": "A clown with pink hair, a red nose and a suit with white dots",
+   "words": "circus funny party joke story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "clown.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "clown-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "facings": {
+      "sheet": "clown-wave.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "clown-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "clown-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    35,
+    62
+   ],
+   "ground": 10.5,
+   "solidHeight": 49
+  },
+  {
+   "id": "witch",
+   "kind": "thing",
+   "name": "Witch",
+   "description": "A witch with a pointed hat and a long nose",
+   "words": "magic spell halloween cauldron potion enemy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "witch.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "witch-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 8,
+     "repeats": "once",
+     "facings": {
+      "sheet": "witch-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "witch-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "witch-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    48,
+    75
+   ],
+   "ground": 9,
+   "solidHeight": 54
+  },
+  {
+   "id": "vampire",
+   "kind": "thing",
+   "name": "Vampire",
+   "description": "A pale vampire in a black cape",
+   "words": "enemy baddie halloween night bat count teeth creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "vampire.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "vampire-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "vampire-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "vampire-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "vampire-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    57
+   ],
+   "ground": 9,
+   "solidHeight": 47
+  },
+  {
+   "id": "zombie",
+   "kind": "thing",
+   "name": "Zombie",
+   "description": "A green zombie in torn clothes with its arms held out",
+   "words": "enemy baddie halloween undead monster creepy slow story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "zombie.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "zombie-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "zombie-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "zombie-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "zombie-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 26
+     }
+    }
+   ],
+   "anchor": [
+    35,
+    61
+   ],
+   "ground": 9,
+   "solidHeight": 49
+  },
+  {
+   "id": "skeleton",
+   "kind": "thing",
+   "name": "Skeleton",
+   "description": "A walking skeleton with a club",
+   "words": "enemy baddie halloween undead bones monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "skeleton.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "skeleton-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 8,
+     "repeats": "once",
+     "facings": {
+      "sheet": "skeleton-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "skeleton-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "skeleton-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    36,
+    62
+   ],
+   "ground": 7.5,
+   "solidHeight": 44
+  },
+  {
+   "id": "mummy",
+   "kind": "thing",
+   "name": "Mummy",
+   "description": "A mummy wrapped in old cloth",
+   "words": "enemy baddie egypt pyramid desert halloween undead monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "mummy.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "facings": {
+      "sheet": "mummy-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "mummy-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "mummy-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "mummy-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 24
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    53
+   ],
+   "ground": 9,
+   "solidHeight": 44
+  },
+  {
+   "id": "werewolf",
+   "kind": "thing",
+   "name": "Werewolf",
+   "description": "A big grey werewolf in torn trousers",
+   "words": "enemy baddie wolf halloween night moon monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "werewolf.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "facings": {
+      "sheet": "werewolf-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "werewolf-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "werewolf-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "werewolf-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    68
+   ],
+   "ground": 13,
+   "solidHeight": 56
+  },
+  {
+   "id": "pumpkin-head",
+   "kind": "thing",
+   "name": "Pumpkin head",
+   "description": "A scarecrow with a glowing pumpkin for a head",
+   "words": "enemy baddie halloween scarecrow monster creepy story",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "pumpkin-head.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "facings": {
+      "sheet": "pumpkin-head-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "pumpkin-head-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "pumpkin-head-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "pumpkin-head-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 46
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    57
+   ],
+   "ground": 9,
+   "solidHeight": 48
+  }
+ ]
+}

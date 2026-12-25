@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 320,
+      "y": 14
+    },
+    "shape": {
+      "kind": "box",
+      "x": -320,
+      "y": -14,
+      "w": 640,
+      "h": 38
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 2560,
+            "h": 120
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "wall.png",
+    "sha256": "823a2f71b019af9d4e68eed696df756e96e98ddea9f086bf6903138d53972cfb",
+    "width": 2560,
+    "height": 120
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

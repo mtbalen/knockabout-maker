@@ -1,0 +1,1374 @@
+{
+  "set": "village",
+  "title": "Village",
+  "about": "Houses, a bakery, villagers, trees, paths and a river",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "top",
+  "density": 4,
+  "items": [
+    {
+      "id": "weaver",
+      "kind": "thing",
+      "name": "Weaver",
+      "description": "A villager in a green dress with a knotted headscarf",
+      "words": "woman lady person neighbour farmer",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "weaver.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "weaver-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "weaver-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        14.25,
+        38.75,
+        18,
+        15
+      ],
+      "anchor": [
+        23.25,
+        50.75
+      ]
+    },
+    {
+      "id": "miller",
+      "kind": "thing",
+      "name": "Miller",
+      "description": "A stout villager in a pale coat with a wide hat and a moustache",
+      "words": "man person baker flour neighbour farmer",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "miller.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "miller-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "miller-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        18.75,
+        44.75,
+        18,
+        15
+      ],
+      "anchor": [
+        27.75,
+        56.75
+      ]
+    },
+    {
+      "id": "potter",
+      "kind": "thing",
+      "name": "Potter",
+      "description": "A villager in a rust-red coat with hair in a bun",
+      "words": "woman person craft neighbour lady",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "potter.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "potter-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "potter-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        17.25,
+        47.75,
+        18,
+        15
+      ],
+      "anchor": [
+        26.25,
+        59.75
+      ]
+    },
+    {
+      "id": "seamstress",
+      "kind": "thing",
+      "name": "Seamstress",
+      "description": "A round villager in a pink dress with grey hair in a bun",
+      "words": "woman granny lady person neighbour",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "seamstress.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "seamstress-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "seamstress-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        17.25,
+        44.75,
+        18,
+        15
+      ],
+      "anchor": [
+        26.25,
+        56.75
+      ]
+    },
+    {
+      "id": "carter",
+      "kind": "thing",
+      "name": "Carter",
+      "description": "A tall villager in a blue coat with a green hat",
+      "words": "man driver person neighbour farmer",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "carter.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "carter-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "carter-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        18.75,
+        47.75,
+        18,
+        15
+      ],
+      "anchor": [
+        27.75,
+        59.75
+      ]
+    },
+    {
+      "id": "elder",
+      "kind": "thing",
+      "name": "Old villager",
+      "description": "An old villager with a white moustache, a hat and a walking stick",
+      "words": "old man grandfather grandpa person stick",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "facings": {
+            "sheet": "elder.png",
+            "columns": 2,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "facings": {
+            "sheet": "elder-walk.png",
+            "columns": 8,
+            "rows": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "facings": {
+            "sheet": "elder-hurt.png",
+            "columns": 2,
+            "rows": 4
+          }
+        }
+      ],
+      "traits": [
+        "topDownMover"
+      ],
+      "body": [
+        18.75,
+        44.75,
+        18,
+        15
+      ],
+      "anchor": [
+        27.75,
+        56.75
+      ]
+    },
+    {
+      "id": "house-green",
+      "kind": "thing",
+      "name": "Green-roofed house",
+      "description": "A tall house with a green tiled roof, a gable and two round bushes",
+      "words": "home cottage building village door window",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "house-green.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "house-green-open.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        10,
+        98,
+        167.5,
+        116
+      ],
+      "anchor": [
+        93.75,
+        214
+      ]
+    },
+    {
+      "id": "house-blue",
+      "kind": "thing",
+      "name": "Blue-roofed house",
+      "description": "A house with a blue slate roof and a small window in it",
+      "words": "home cottage building village door window",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "house-blue.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        7.25,
+        94,
+        167.5,
+        116
+      ],
+      "anchor": [
+        91,
+        210
+      ]
+    },
+    {
+      "id": "house-thatched",
+      "kind": "thing",
+      "name": "Thatched cottage",
+      "description": "A cosy cottage with a thick straw roof",
+      "words": "home house building village straw farm",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "house-thatched.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        6,
+        96.5,
+        167.5,
+        116
+      ],
+      "anchor": [
+        89.75,
+        212.5
+      ]
+    },
+    {
+      "id": "bakery",
+      "kind": "thing",
+      "name": "Bakery",
+      "description": "A bakery with a striped awning, bread in the window and a big chimney",
+      "words": "shop bread baker store building village",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bakery.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        10,
+        76.25,
+        167.5,
+        116
+      ],
+      "anchor": [
+        93.75,
+        192.25
+      ]
+    },
+    {
+      "id": "bell",
+      "kind": "thing",
+      "name": "Bell",
+      "description": "A bronze bell on a wooden frame with a rope to pull",
+      "words": "ring alarm dong church tower sound",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bell.png"
+          ]
+        },
+        {
+          "name": "Ring",
+          "fps": 7,
+          "frames": {
+            "strip": "bell-ring.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        14,
+        79,
+        51.5,
+        13.5
+      ],
+      "anchor": [
+        39.75,
+        92.5
+      ],
+      "sounds": [
+        "bell"
+      ]
+    },
+    {
+      "id": "village-well",
+      "kind": "thing",
+      "name": "Village well",
+      "description": "A round stone well with a red tiled roof and a bucket",
+      "words": "water bucket drink wishing",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "village-well.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        8.75,
+        23.5,
+        43,
+        29.75
+      ],
+      "anchor": [
+        30.25,
+        53.25
+      ]
+    },
+    {
+      "id": "bridge",
+      "kind": "thing",
+      "name": "Bridge",
+      "description": "A long wooden footbridge to look at; to cross water, paint with the bridge tiles of Village river",
+      "words": "river cross wood planks water walk",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bridge.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        37,
+        180.25
+      ]
+    },
+    {
+      "id": "orchard-tree",
+      "kind": "thing",
+      "name": "Orchard tree",
+      "description": "A leafy round tree with small red fruit",
+      "words": "apple forest garden green leaves",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "orchard-tree.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        19.5,
+        70.75,
+        27,
+        19
+      ],
+      "anchor": [
+        33,
+        89.75
+      ]
+    },
+    {
+      "id": "village-fir",
+      "kind": "thing",
+      "name": "Fir tree",
+      "description": "A dark green fir in three round tiers",
+      "words": "pine tree christmas forest evergreen",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "village-fir.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15.5,
+        68,
+        27,
+        19
+      ],
+      "anchor": [
+        29,
+        87
+      ]
+    },
+    {
+      "id": "pear-tree",
+      "kind": "thing",
+      "name": "Pear tree",
+      "description": "An old forked tree with yellow pears",
+      "words": "fruit forest garden green leaves",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "pear-tree.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15.5,
+        70.75,
+        27,
+        19
+      ],
+      "anchor": [
+        29,
+        89.75
+      ]
+    },
+    {
+      "id": "bent-apple-tree",
+      "kind": "thing",
+      "name": "Bent apple tree",
+      "description": "A low apple tree that the wind has bent",
+      "words": "fruit forest garden red leaves crooked",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bent-apple-tree.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        18.25,
+        47.75,
+        27,
+        19
+      ],
+      "anchor": [
+        31.75,
+        66.75
+      ]
+    },
+    {
+      "id": "bench-tree",
+      "kind": "thing",
+      "name": "Old tree with a bench",
+      "description": "A great old tree with a round wooden bench",
+      "words": "seat park oak square rest green",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bench-tree.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        18,
+        81.5,
+        92,
+        46
+      ],
+      "anchor": [
+        64,
+        127.5
+      ]
+    },
+    {
+      "id": "reeds",
+      "kind": "thing",
+      "name": "Reeds",
+      "description": "Reeds and bulrushes that sway in the wind",
+      "words": "river pond water grass plant cattail",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "reeds.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        21,
+        38.5
+      ]
+    },
+    {
+      "id": "flower-bed",
+      "kind": "thing",
+      "name": "Flower bed",
+      "description": "Pink, yellow, white and purple flowers behind small stones",
+      "words": "garden plant pretty spring rose",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "flower-bed.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        6,
+        12.75,
+        54,
+        12.25
+      ],
+      "anchor": [
+        33,
+        25
+      ]
+    },
+    {
+      "id": "vegetable-patch",
+      "kind": "thing",
+      "name": "Vegetable patch",
+      "description": "Rows of cabbages and carrots in dark earth",
+      "words": "garden farm food plant grow field",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "vegetable-patch.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        2,
+        8.75,
+        105.5,
+        51.25
+      ],
+      "anchor": [
+        54.75,
+        60
+      ]
+    },
+    {
+      "id": "village-fence",
+      "kind": "thing",
+      "name": "Fence",
+      "description": "A piece of low wooden fence, to be laid side by side",
+      "words": "wood garden farm wall border",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "village-fence.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.5,
+        10.25,
+        43,
+        10.75
+      ],
+      "anchor": [
+        25,
+        21
+      ]
+    },
+    {
+      "id": "sandbags",
+      "kind": "thing",
+      "name": "Sandbags",
+      "description": "A small wall of filled sandbags",
+      "words": "flood wall army block barrier",
+      "group": "Ground and blocks",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "sandbags.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        6,
+        14.25,
+        62,
+        13.5
+      ],
+      "anchor": [
+        37,
+        27.75
+      ]
+    },
+    {
+      "id": "street-lamp",
+      "kind": "thing",
+      "name": "Street lamp",
+      "description": "A tall iron lamp with a warm light",
+      "words": "lantern light post night street",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "street-lamp.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.25,
+        58.75,
+        13.5,
+        10.75
+      ],
+      "anchor": [
+        10,
+        69.5
+      ]
+    },
+    {
+      "id": "washing-line",
+      "kind": "thing",
+      "name": "Washing line",
+      "description": "A sheet, a shirt, a sock and an apron drying on a line",
+      "words": "clothes laundry wash dry garden",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "washing-line.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        6,
+        33.25,
+        108,
+        8
+      ],
+      "anchor": [
+        60,
+        41.25
+      ]
+    },
+    {
+      "id": "village-signpost",
+      "kind": "thing",
+      "name": "Village signpost",
+      "description": "A signpost with two wooden arrows that point both ways",
+      "words": "sign direction way arrow road",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "village-signpost.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        27.5,
+        38.5,
+        11,
+        8
+      ],
+      "anchor": [
+        33,
+        46.5
+      ]
+    },
+    {
+      "id": "notice-board",
+      "kind": "thing",
+      "name": "Notice board",
+      "description": "A roofed wooden board with two papers pinned to it",
+      "words": "sign news message paper quest poster",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "notice-board.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        7.25,
+        41.25,
+        51.5,
+        10.75
+      ],
+      "anchor": [
+        33,
+        52
+      ]
+    },
+    {
+      "id": "flour-cart",
+      "kind": "thing",
+      "name": "Flour cart",
+      "description": "A two-wheeled wooden cart with sacks of flour",
+      "words": "wagon wheel carry farm transport",
+      "group": "Vehicles",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "flour-cart.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        1,
+        22.25,
+        65.75,
+        32.5
+      ],
+      "anchor": [
+        33,
+        54.75
+      ]
+    },
+    {
+      "id": "wheelbarrow",
+      "kind": "thing",
+      "name": "Wheelbarrow",
+      "description": "A wooden wheelbarrow full of straw",
+      "words": "garden farm cart hay carry",
+      "group": "Vehicles",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "wheelbarrow.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        15.5,
+        10,
+        38,
+        19
+      ],
+      "anchor": [
+        34.5,
+        29
+      ]
+    },
+    {
+      "id": "ale-barrel",
+      "kind": "thing",
+      "name": "Ale barrel",
+      "description": "A large old barrel with iron hoops",
+      "words": "keg wood cask drink jump",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ale-barrel.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.5,
+        18.25,
+        38,
+        27
+      ],
+      "anchor": [
+        23.5,
+        45.25
+      ]
+    },
+    {
+      "id": "tapped-barrel",
+      "kind": "thing",
+      "name": "Barrel with a tap",
+      "description": "A barrel lying on its stand, with a brass tap",
+      "words": "keg wood cask drink cellar",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "tapped-barrel.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        1,
+        23.75,
+        42.75,
+        21.5
+      ],
+      "anchor": [
+        22.25,
+        45.25
+      ]
+    },
+    {
+      "id": "flour-bin",
+      "kind": "thing",
+      "name": "Flour bin",
+      "description": "A small barrel with a wooden lid and flour spilt beside it",
+      "words": "keg bakery lid store box",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "flour-bin.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        2,
+        18.25,
+        32.5,
+        21.5
+      ],
+      "anchor": [
+        18.25,
+        39.75
+      ]
+    },
+    {
+      "id": "flour-sack",
+      "kind": "thing",
+      "name": "Flour sack",
+      "description": "A full sack tied at the neck",
+      "words": "bag grain farm heavy wheat",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "flour-sack.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.25,
+        12.75,
+        24.5,
+        16.25
+      ],
+      "anchor": [
+        15.5,
+        29
+      ]
+    },
+    {
+      "id": "bottle-crate",
+      "kind": "thing",
+      "name": "Crate of bottles",
+      "description": "A wooden crate with four corked bottles on it",
+      "words": "box drink glass cellar shop",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bottle-crate.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        7.5,
+        18.25,
+        48.5,
+        27
+      ],
+      "anchor": [
+        31.75,
+        45.25
+      ]
+    },
+    {
+      "id": "water-bucket",
+      "kind": "thing",
+      "name": "Water bucket",
+      "description": "A wooden bucket full of water",
+      "words": "pail well drink wash",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "water-bucket.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.75,
+        8.75,
+        16,
+        10.75
+      ],
+      "anchor": [
+        12.75,
+        19.5
+      ]
+    },
+    {
+      "id": "market-table",
+      "kind": "thing",
+      "name": "Market table",
+      "description": "A long plain wooden table",
+      "words": "desk shop stall wood bench",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "market-table.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        3.25,
+        21,
+        81,
+        35
+      ],
+      "anchor": [
+        43.75,
+        56
+      ]
+    },
+    {
+      "id": "milking-stool",
+      "kind": "thing",
+      "name": "Milking stool",
+      "description": "A small round stool with three legs",
+      "words": "seat chair wood sit farm",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "milking-stool.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "body": [
+        4.75,
+        14.25,
+        19,
+        11.75
+      ],
+      "anchor": [
+        14.25,
+        27.75
+      ]
+    },
+    {
+      "id": "bakers-loaf",
+      "kind": "thing",
+      "name": "Baker's loaf",
+      "description": "A golden loaf of bread with three cuts",
+      "words": "bread food eat bake pick",
+      "group": "Food",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bakers-loaf.png"
+          ]
+        }
+      ],
+      "anchor": [
+        18.25,
+        14.25
+      ]
+    },
+    {
+      "id": "bun",
+      "kind": "thing",
+      "name": "Fresh bun",
+      "description": "A round bun with a cross on it",
+      "words": "bread roll food eat bake cake",
+      "group": "Food",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "bun.png"
+          ]
+        }
+      ],
+      "anchor": [
+        11.5,
+        12.75
+      ]
+    },
+    {
+      "id": "chimney-smoke",
+      "kind": "thing",
+      "name": "Chimney smoke",
+      "description": "A soft plume of smoke that rises and fades",
+      "words": "cloud steam fire grey puff",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "chimney-smoke.png",
+            "count": 6
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        3.25,
+        56
+      ]
+    },
+    {
+      "id": "village-paths",
+      "kind": "tiles",
+      "name": "Village paths",
+      "description": "Worn earth paths in the grass, straight, bent, crossing and wide, with two kinds of grass",
+      "words": "road way street dirt track ground grass",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "village-paths.png",
+      "tiles": [
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open"
+      ],
+      "first": 17
+    },
+    {
+      "id": "village-river",
+      "kind": "tiles",
+      "name": "Village river",
+      "description": "Blue water with banks, corners, a stone wall, rocks, water lilies and wooden bridges to walk on",
+      "words": "water lake pond stream sea bank shore bridge",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "village-river.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open"
+      ]
+    }
+  ]
+}

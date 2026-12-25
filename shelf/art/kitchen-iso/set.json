@@ -1,0 +1,1084 @@
+{
+ "set": "kitchen-iso",
+ "title": "Kitchen isometric",
+ "about": "Cooks, cookers, crates, and food with legs and a bad temper",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "chef",
+   "kind": "thing",
+   "name": "Chef",
+   "description": "A chef with a tall white hat, a moustache and a wooden spoon",
+   "words": "cook kitchen restaurant hero person player",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "chef.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 10,
+     "facings": {
+      "sheet": "chef-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "chef-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "chef-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "chef-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    43,
+    71
+   ],
+   "ground": 10.5,
+   "solidHeight": 57
+  },
+  {
+   "id": "baker",
+   "kind": "thing",
+   "name": "Baker",
+   "description": "A young baker with a red headscarf, an apron and a rolling pin",
+   "words": "cook kitchen bread cake hero person player",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "baker.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "facings": {
+      "sheet": "baker-walk.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "baker-attack.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "baker-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "repeats": "once",
+     "frames": [
+      "baker-down.png"
+     ]
+    }
+   ],
+   "traits": [
+    "topDownMover",
+    "cameraTarget"
+   ],
+   "anchor": [
+    37,
+    60
+   ],
+   "ground": 8.5,
+   "solidHeight": 45
+  },
+  {
+   "id": "nasty-tomato",
+   "kind": "thing",
+   "name": "Angry tomato",
+   "description": "A tomato with legs and a bad temper",
+   "words": "enemy monster baddie food vegetable red",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "nasty-tomato.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "nasty-tomato-walk.png",
+      "columns": 8,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "nasty-tomato-attack.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "nasty-tomato-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "nasty-tomato-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 44
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    34
+   ],
+   "ground": 9,
+   "solidHeight": 24
+  },
+  {
+   "id": "nasty-broccoli",
+   "kind": "thing",
+   "name": "Angry broccoli",
+   "description": "A broccoli with legs and fists",
+   "words": "enemy monster baddie food vegetable green",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "nasty-broccoli.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "facings": {
+      "sheet": "nasty-broccoli-walk.png",
+      "columns": 6,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "nasty-broccoli-attack.png",
+      "columns": 3,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "nasty-broccoli-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "nasty-broccoli-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 44
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    43
+   ],
+   "ground": 9,
+   "solidHeight": 35
+  },
+  {
+   "id": "nasty-egg",
+   "kind": "thing",
+   "name": "Angry egg",
+   "description": "A cracked egg that runs about",
+   "words": "enemy monster baddie food breakfast",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "facings": {
+      "sheet": "nasty-egg.png",
+      "columns": 2,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "facings": {
+      "sheet": "nasty-egg-walk.png",
+      "columns": 8,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "nasty-egg-attack.png",
+      "columns": 4,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Hurt",
+     "facings": {
+      "sheet": "nasty-egg-hurt.png",
+      "columns": 1,
+      "rows": 5,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       {
+        "mirrorOf": 7
+       },
+       {
+        "mirrorOf": 6
+       },
+       2,
+       3,
+       4
+      ]
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "nasty-egg-down.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "chaser",
+     "settings": {
+      "speed": 44
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    35
+   ],
+   "ground": 9,
+   "solidHeight": 28
+  },
+  {
+   "id": "stove",
+   "kind": "thing",
+   "name": "Cooker",
+   "description": "A cooker with a pot and a pan",
+   "words": "kitchen oven stove cook hot",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stove.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    47,
+    48
+   ],
+   "ground": [
+    -20,
+    -21,
+    36,
+    37
+   ],
+   "solidHeight": 36,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "fridge",
+   "kind": "thing",
+   "name": "Fridge",
+   "description": "A tall fridge with notes on it",
+   "words": "kitchen cold freezer",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fridge.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    48,
+    87
+   ],
+   "ground": [
+    -21.25,
+    -24.25,
+    42.75,
+    42.75
+   ],
+   "solidHeight": 62,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "sink",
+   "kind": "thing",
+   "name": "Kitchen sink",
+   "description": "A kitchen sink with a tap",
+   "words": "kitchen water wash tap",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sink.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    46,
+    48
+   ],
+   "ground": [
+    -19,
+    -19.25,
+    37.75,
+    38.75
+   ],
+   "solidHeight": 40,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "counter",
+   "kind": "thing",
+   "name": "Kitchen counter",
+   "description": "A kitchen counter with drawers",
+   "words": "kitchen worktop cupboard",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "counter.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    46,
+    47
+   ],
+   "ground": [
+    -19,
+    -19.25,
+    37.75,
+    38.75
+   ],
+   "solidHeight": 22,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "kitchen-table",
+   "kind": "thing",
+   "name": "Kitchen table",
+   "description": "A kitchen table laid with food",
+   "words": "kitchen dinner furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "kitchen-table.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    47,
+    47
+   ],
+   "ground": [
+    -22,
+    -14.25,
+    43.75,
+    28.75
+   ],
+   "solidHeight": 34,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "stool",
+   "kind": "thing",
+   "name": "Kitchen stool",
+   "description": "A round stool",
+   "words": "kitchen seat sit furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stool.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    21,
+    28
+   ],
+   "ground": [
+    -9.5,
+    -9.5,
+    19.25,
+    19.25
+   ],
+   "solidHeight": 17,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "crate-carrots",
+   "kind": "thing",
+   "name": "Crate of carrots",
+   "description": "A wooden crate full of carrots",
+   "words": "box market vegetables shop",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crate-carrots.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    40,
+    37
+   ],
+   "ground": [
+    -16.5,
+    -16.5,
+    32.75,
+    32.75
+   ],
+   "solidHeight": 18,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "crate-tomatoes",
+   "kind": "thing",
+   "name": "Crate of tomatoes",
+   "description": "A wooden crate full of tomatoes",
+   "words": "box market vegetables shop",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crate-tomatoes.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    41,
+    38
+   ],
+   "ground": [
+    -16.75,
+    -16.75,
+    33.5,
+    33.5
+   ],
+   "solidHeight": 18,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "crate-buns",
+   "kind": "thing",
+   "name": "Crate of buns",
+   "description": "A wooden crate full of buns",
+   "words": "box bakery bread shop",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crate-buns.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    47,
+    43
+   ],
+   "ground": [
+    -19.25,
+    -19.25,
+    38.5,
+    38.5
+   ],
+   "solidHeight": 18,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "cooking-pot",
+   "kind": "thing",
+   "name": "Cooking pot",
+   "description": "A pot of stew",
+   "words": "kitchen cook stew soup hot",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cooking-pot.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    22
+   ],
+   "body": "none",
+   "solidHeight": 12,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "frying-pan",
+   "kind": "thing",
+   "name": "Frying pan",
+   "description": "A black frying pan",
+   "words": "kitchen cook fry",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "frying-pan.png"
+     ]
+    }
+   ],
+   "anchor": [
+    27,
+    24
+   ],
+   "body": "none",
+   "solidHeight": 8,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "ketchup",
+   "kind": "thing",
+   "name": "Tomato sauce",
+   "description": "A red bottle of tomato sauce",
+   "words": "ketchup kitchen bottle",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ketchup.png"
+     ]
+    }
+   ],
+   "anchor": [
+    8,
+    23
+   ],
+   "body": "none",
+   "solidHeight": 20,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "mustard",
+   "kind": "thing",
+   "name": "Mustard",
+   "description": "A yellow bottle of mustard",
+   "words": "kitchen bottle sauce",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mustard.png"
+     ]
+    }
+   ],
+   "anchor": [
+    8,
+    23
+   ],
+   "body": "none",
+   "solidHeight": 20,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  },
+  {
+   "id": "cutting-board",
+   "kind": "thing",
+   "name": "Chopping board",
+   "description": "A wooden board to cut on",
+   "words": "kitchen wood cutting",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cutting-board.png"
+     ]
+    }
+   ],
+   "anchor": [
+    25,
+    15
+   ],
+   "body": "none",
+   "solidHeight": 3,
+   "from": [
+    "kaykit-restaurant-bits"
+   ]
+  }
+ ]
+}

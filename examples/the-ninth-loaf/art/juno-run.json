@@ -1,0 +1,308 @@
+{
+  "id": "juno-run",
+  "thing": "Juno",
+  "look": {
+    "name": "run",
+    "madeFor": "flat",
+    "fps": 16,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 21,
+      "y": 32
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 8
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 168,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 336,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 504,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 672,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 840,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1008,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1176,
+            "y": 0,
+            "w": 168,
+            "h": 156
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 168,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 336,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 504,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 672,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 840,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1008,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1176,
+            "y": 156,
+            "w": 168,
+            "h": 156
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 168,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 336,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 504,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 672,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 840,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1008,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1176,
+            "y": 312,
+            "w": 168,
+            "h": 156
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 168,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 336,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 504,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 672,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 840,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1008,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          },
+          {
+            "x": 1176,
+            "y": 468,
+            "w": 168,
+            "h": 156
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "juno-run.webp",
+    "bytes": 145330,
+    "sha256": "5a57f72fd1b167d252f9527ccf12ebe85c9afafd5447626a668aa5eab325d659",
+    "width": 1344,
+    "height": 624,
+    "drawnAs": {
+      "file": "juno-run.png",
+      "sha256": "e921fd40b2f7de87c3e892dfe14e05dcfbe7e773f6b51e3f420afad3d60e7def"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Juno",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "5a3d2b7ee6cea2ee41289f1ac8c85c86c4f889edff85d4d611788bd13163f509"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c1c86d710a44f212f4af034a5f9156199e918eb6897405d3c9b130d6f1d0120d"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "35f17818e45b33c54f10636c4d74a703687c499915ebc667c12f2521f3e52051"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "4eb3bbf65dffd47a33727dace9e3f7cbb30e022631e891dc44a860b442cf97c6"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "ca7cac959363334e526df0b8c338407eaa12ddffe767b9d7d272f6fd16a9d5f3"
+      },
+      {
+        "file": "tools/render/models/loaf-cellar.mjs",
+        "sha256": "79056bd52a7a5d68862dc031c7b661801370506d0c20263fa969423bdc1f046d"
+      },
+      {
+        "file": "tools/render/models/loaf-murk.mjs",
+        "sha256": "d6e37db45952293889ae845e87e67bf70618d5340ae9628087efc22daa56ca3d"
+      },
+      {
+        "file": "tools/render/models/loaf-things.mjs",
+        "sha256": "d5cebae0bed379d11a97b0ea92ffeecb579d996631c9f57c71d0467c6a38c152"
+      },
+      {
+        "file": "tools/render/models/loaf-title.mjs",
+        "sha256": "831697345fd3f34b47453805268c806fe8e3364cafb198a100ac5465d1e8d6f3"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "3fd8d745b1475f2428d0f68ce8845e436eb6ac70c9172e0944f60a6801d5c224"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

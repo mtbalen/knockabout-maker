@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 48,
+      "y": 28
+    },
+    "shape": {
+      "kind": "box",
+      "x": -30,
+      "y": -12,
+      "w": 60,
+      "h": 26
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 384,
+            "h": 224
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "sunny-spot.png",
+    "sha256": "defb73d3b7d39c5bcb396f77e9d93c6092e7352b25b73b5c54e5a1c43c86403a",
+    "width": 384,
+    "height": 224
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 38,
+      "y": 101
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 304,
+            "h": 416
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "tree.png",
+    "sha256": "f84b7f20e6471be6b23bc168ac0d272b1447d18434b4fca9540f147d762f8275",
+    "width": 304,
+    "height": 416
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

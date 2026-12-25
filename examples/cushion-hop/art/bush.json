@@ -1,0 +1,37 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 28,
+      "y": 28
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 120
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "bush.png",
+    "sha256": "ca0d8dccada686fbbdfd62471c0bbbb5e4b639e4ba4d638b5889484fcb80a345",
+    "width": 224,
+    "height": 120
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

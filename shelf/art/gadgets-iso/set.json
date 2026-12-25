@@ -1,0 +1,801 @@
+{
+ "set": "gadgets-iso",
+ "title": "Ladders, levers and platforms isometric",
+ "about": "Ladders, levers, buttons, platforms, belts, fans, traps and doors for games of running and jumping",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "ladder",
+   "kind": "thing",
+   "name": "Ladder",
+   "description": "A wooden ladder, two squares high",
+   "words": "climb up down steps rungs wood",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ladder.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    73
+   ],
+   "ground": [
+    -12.75,
+    -1.75,
+    25.5,
+    4
+   ],
+   "solidHeight": 64
+  },
+  {
+   "id": "climbing-rope",
+   "kind": "thing",
+   "name": "Rope",
+   "description": "A thick rope with a knot that hangs down",
+   "words": "climb swing hang rope knot",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "climbing-rope.png"
+     ]
+    }
+   ],
+   "anchor": [
+    8,
+    78
+   ],
+   "ground": [
+    -3.75,
+    -3.75,
+    7.5,
+    7.5
+   ],
+   "solidHeight": 74
+  },
+  {
+   "id": "lever",
+   "kind": "thing",
+   "name": "Lever",
+   "description": "A lever with a red knob that goes over",
+   "words": "switch pull handle on off turn",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "lever.png"
+     ]
+    },
+    {
+     "name": "On",
+     "frames": [
+      "lever-on.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    38
+   ],
+   "ground": [
+    -8,
+    -5.5,
+    16,
+    11.25
+   ],
+   "solidHeight": 27
+  },
+  {
+   "id": "floor-button",
+   "kind": "thing",
+   "name": "Floor button",
+   "description": "A red button on the ground to step on",
+   "words": "button switch press step plate",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "floor-button.png"
+     ]
+    },
+    {
+     "name": "Pressed",
+     "frames": [
+      "floor-button-pressed.png"
+     ]
+    }
+   ],
+   "anchor": [
+    27,
+    20
+   ],
+   "ground": [
+    -17,
+    -17,
+    34,
+    34
+   ],
+   "solidHeight": 10
+  },
+  {
+   "id": "wall-switch",
+   "kind": "thing",
+   "name": "Switch",
+   "description": "A switch on a plate with a lamp",
+   "words": "switch light on off electric button wall",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wall-switch.png"
+     ]
+    },
+    {
+     "name": "On",
+     "frames": [
+      "wall-switch-on.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    41
+   ],
+   "ground": [
+    -6.75,
+    -6.75,
+    12.25,
+    12.25
+   ],
+   "solidHeight": 27
+  },
+  {
+   "id": "air-fan",
+   "kind": "thing",
+   "name": "Fan",
+   "description": "A big fan that turns in a frame",
+   "words": "fan wind air blow propeller turn",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 14,
+     "frames": {
+      "strip": "air-fan.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    51
+   ],
+   "ground": [
+    -13.5,
+    -6.25,
+    27,
+    12.5
+   ],
+   "solidHeight": 45
+  },
+  {
+   "id": "conveyor",
+   "kind": "thing",
+   "name": "Conveyor belt",
+   "description": "A black belt that runs to the right",
+   "words": "belt factory moving machine carry",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "conveyor.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    63,
+    49
+   ],
+   "ground": [
+    -48,
+    -13,
+    96,
+    28
+   ],
+   "solidHeight": 20
+  },
+  {
+   "id": "jump-pad",
+   "kind": "thing",
+   "name": "Jump pad",
+   "description": "A red plate on a spring that throws you up",
+   "words": "spring bounce trampoline jump high boing",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "jump-pad.png"
+     ]
+    },
+    {
+     "name": "Jump",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "jump-pad-jump.png",
+      "count": 3
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    54
+   ],
+   "ground": [
+    -13.5,
+    -8,
+    27,
+    16.25
+   ],
+   "solidHeight": 23
+  },
+  {
+   "id": "wood-platform",
+   "kind": "thing",
+   "name": "Wooden platform",
+   "description": "Planks on two beams, three squares wide",
+   "words": "plank floor ledge jump wood bridge",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wood-platform.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    63,
+    47
+   ],
+   "ground": [
+    -47.75,
+    -13.5,
+    95.5,
+    27.25
+   ],
+   "solidHeight": 11
+  },
+  {
+   "id": "stone-platform",
+   "kind": "thing",
+   "name": "Stone platform",
+   "description": "A floating slab of stone with grass",
+   "words": "ledge floating jump grass island rock",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "stone-platform.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    62,
+    52
+   ],
+   "ground": [
+    -42.75,
+    -12,
+    84,
+    24.25
+   ],
+   "solidHeight": 19
+  },
+  {
+   "id": "cloud-platform",
+   "kind": "thing",
+   "name": "Cloud platform",
+   "description": "A white cloud to stand on",
+   "words": "cloud sky jump ledge soft floating",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cloud-platform.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    41,
+    33
+   ],
+   "ground": [
+    -35,
+    -13,
+    69,
+    26
+   ],
+   "solidHeight": 19
+  },
+  {
+   "id": "cracked-platform",
+   "kind": "thing",
+   "name": "Cracked platform",
+   "description": "A slab with cracks that breaks",
+   "words": "crumbling falling break trap ledge jump stone",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cracked-platform.png"
+     ]
+    },
+    {
+     "name": "Break",
+     "fps": 10,
+     "repeats": "once",
+     "frames": {
+      "strip": "cracked-platform-break.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    57,
+    60
+   ],
+   "ground": [
+    -40,
+    -13,
+    80,
+    26
+   ],
+   "solidHeight": 14
+  },
+  {
+   "id": "rope-bridge",
+   "kind": "thing",
+   "name": "Rope bridge",
+   "description": "Planks on ropes that sag in the middle",
+   "words": "bridge rope hanging planks jungle cross",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rope-bridge.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    82,
+    86
+   ],
+   "ground": [
+    -65.75,
+    -14.75,
+    131.5,
+    29.5
+   ],
+   "solidHeight": 44
+  },
+  {
+   "id": "saw-blade",
+   "kind": "thing",
+   "name": "Saw blade",
+   "description": "A round saw that spins",
+   "words": "saw blade spin sharp danger trap wheel",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 16,
+     "frames": {
+      "strip": "saw-blade.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    45
+   ],
+   "ground": 12.5,
+   "solidHeight": 33
+  },
+  {
+   "id": "crusher",
+   "kind": "thing",
+   "name": "Crusher",
+   "description": "A heavy block with spikes underneath, on a chain",
+   "words": "crush smash fall heavy trap spikes stone press",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crusher.png"
+     ]
+    }
+   ],
+   "anchor": [
+    40,
+    71
+   ],
+   "ground": [
+    -18.25,
+    -7.25,
+    36.5,
+    14.5
+   ],
+   "solidHeight": 66
+  },
+  {
+   "id": "snap-trap",
+   "kind": "thing",
+   "name": "Snap trap",
+   "description": "An iron trap with teeth, open or shut",
+   "words": "trap bear danger bite teeth snap iron",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snap-trap.png"
+     ]
+    },
+    {
+     "name": "Shut",
+     "frames": [
+      "snap-trap-shut.png"
+     ]
+    }
+   ],
+   "anchor": [
+    29,
+    27
+   ],
+   "ground": [
+    -19,
+    -15.25,
+    37.75,
+    30.25
+   ],
+   "solidHeight": 13
+  },
+  {
+   "id": "dynamite",
+   "kind": "thing",
+   "name": "Dynamite",
+   "description": "Three red sticks with a burning fuse",
+   "words": "bomb explode boom tnt blow up fuse danger",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "dynamite.png",
+      "count": 3
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    33
+   ],
+   "ground": [
+    -7.75,
+    -3.25,
+    15.25,
+    11.25
+   ],
+   "solidHeight": 34
+  },
+  {
+   "id": "metal-pipe",
+   "kind": "thing",
+   "name": "Pipe",
+   "description": "A bent copper pipe with a wheel to turn",
+   "words": "pipe tube water steam factory plumbing valve",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "metal-pipe.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    40,
+    56
+   ],
+   "ground": [
+    -33,
+    -9,
+    66,
+    18
+   ],
+   "solidHeight": 47
+  },
+  {
+   "id": "magic-portal",
+   "kind": "thing",
+   "name": "Portal",
+   "description": "A stone ring with light that turns",
+   "words": "portal gate teleport magic door goal warp exit",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "magic-portal.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    65
+   ],
+   "ground": [
+    -14,
+    -5.5,
+    28,
+    11.25
+   ],
+   "solidHeight": 58
+  },
+  {
+   "id": "checkpoint",
+   "kind": "thing",
+   "name": "Checkpoint",
+   "description": "A post with a small flag that goes up when you reach it",
+   "words": "flag save point checkpoint reach middle",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "checkpoint.png"
+     ]
+    },
+    {
+     "name": "On",
+     "frames": [
+      "checkpoint-on.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    64
+   ],
+   "ground": [
+    -4.25,
+    -4.25,
+    8.25,
+    8.25
+   ],
+   "solidHeight": 44
+  },
+  {
+   "id": "locked-door",
+   "kind": "thing",
+   "name": "Locked door",
+   "description": "A wooden door with a big lock, shut or open",
+   "words": "door lock key closed open exit",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "locked-door.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "locked-door-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    70,
+    79
+   ],
+   "ground": [
+    -26.75,
+    -7.25,
+    53.5,
+    14.5
+   ],
+   "solidHeight": 71
+  },
+  {
+   "id": "iron-bars",
+   "kind": "thing",
+   "name": "Iron bars",
+   "description": "Bars of iron that can go up",
+   "words": "bars prison gate cage grid door",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "iron-bars.png"
+     ]
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "iron-bars-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    37,
+    87
+   ],
+   "ground": [
+    -26,
+    -2,
+    51.75,
+    4
+   ],
+   "solidHeight": 68
+  },
+  {
+   "id": "catapult",
+   "kind": "thing",
+   "name": "Catapult",
+   "description": "A wooden catapult with a stone in its spoon",
+   "words": "catapult throw stone siege castle shoot machine",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "catapult.png"
+     ]
+    },
+    {
+     "name": "Shoot",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "catapult-shoot.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    60,
+    79
+   ],
+   "ground": [
+    -28.75,
+    -18,
+    57.5,
+    36
+   ],
+   "solidHeight": 46
+  },
+  {
+   "id": "speed-boots",
+   "kind": "thing",
+   "name": "Boots",
+   "description": "Red boots with small wings",
+   "words": "shoes boots fast run jump wings speed",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "speed-boots.png"
+     ]
+    }
+   ],
+   "anchor": [
+    26,
+    32
+   ],
+   "ground": 11.5,
+   "solidHeight": 16
+  },
+  {
+   "id": "globe",
+   "kind": "thing",
+   "name": "Globe",
+   "description": "The Earth on a small stand",
+   "words": "earth world planet map globe school",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "globe.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    30
+   ],
+   "ground": 9.5,
+   "solidHeight": 26
+  },
+  {
+   "id": "smoke-pipe",
+   "kind": "thing",
+   "name": "Factory pipes",
+   "description": "Three pipes of different heights",
+   "words": "pipes factory chimney industry steam",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "smoke-pipe.png"
+     ]
+    }
+   ],
+   "anchor": [
+    27,
+    81
+   ],
+   "body": "none",
+   "solidHeight": 73
+  }
+ ]
+}

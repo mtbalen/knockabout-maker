@@ -1,0 +1,71 @@
+{
+  "id": "orla-portrait-composed",
+  "thing": "Orla",
+  "look": {
+    "name": "portrait composed",
+    "madeFor": "flat",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 0,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "orla-portrait.webp",
+    "bytes": 15470,
+    "sha256": "f44d29714224dd2e463d2f18dde129c89fe33ffbd5d209185db8b239a5578d18",
+    "width": 256,
+    "height": 256,
+    "drawnAs": {
+      "file": "orla-portrait-composed.png",
+      "sha256": "c7df5b49f66343a327871629149a24e64c8297179dbc0c902ebcc802b1d147b4"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Orla",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

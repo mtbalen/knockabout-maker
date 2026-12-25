@@ -1,0 +1,1181 @@
+{
+ "set": "food-top",
+ "title": "Food from above",
+ "about": "Fruit, vegetables, meals, sweets and drinks",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "top",
+ "density": 4,
+ "items": [
+  {
+   "id": "apple",
+   "kind": "thing",
+   "name": "Juicy apple",
+   "description": "A shiny red apple with a leaf",
+   "words": "fruit food eat red healthy",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "apple.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    19
+   ],
+   "body": [
+    2,
+    2.75,
+    20,
+    20.5
+   ]
+  },
+  {
+   "id": "banana",
+   "kind": "thing",
+   "name": "Banana",
+   "description": "A yellow banana",
+   "words": "fruit food eat yellow monkey",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "banana.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    20
+   ],
+   "body": [
+    2.75,
+    2.75,
+    25.5,
+    19.25
+   ]
+  },
+  {
+   "id": "orange",
+   "kind": "thing",
+   "name": "Orange",
+   "description": "A round orange with a leaf",
+   "words": "fruit food eat juice tangerine",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "orange.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    17
+   ],
+   "body": [
+    2.5,
+    2,
+    19,
+    18.75
+   ]
+  },
+  {
+   "id": "strawberry",
+   "kind": "thing",
+   "name": "Strawberry",
+   "description": "A red strawberry with seeds",
+   "words": "fruit food eat berry red",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "strawberry.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    20
+   ],
+   "body": [
+    2.25,
+    2.5,
+    17.5,
+    19.5
+   ]
+  },
+  {
+   "id": "cherry",
+   "kind": "thing",
+   "name": "Cherries",
+   "description": "Two red cherries on one stalk",
+   "words": "fruit food eat cherry berry red",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cherry.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    22
+   ],
+   "body": [
+    2,
+    2,
+    21.5,
+    24.25
+   ]
+  },
+  {
+   "id": "grapes",
+   "kind": "thing",
+   "name": "Grapes",
+   "description": "A bunch of purple grapes",
+   "words": "fruit food eat bunch purple wine",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "grapes.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    24
+   ],
+   "body": [
+    2.25,
+    2.25,
+    19.5,
+    27.75
+   ]
+  },
+  {
+   "id": "lemon",
+   "kind": "thing",
+   "name": "Lemon",
+   "description": "A yellow lemon",
+   "words": "fruit food eat sour yellow",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "lemon.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    16
+   ],
+   "body": [
+    2.25,
+    2,
+    21.25,
+    17
+   ]
+  },
+  {
+   "id": "pineapple",
+   "kind": "thing",
+   "name": "Pineapple",
+   "description": "A pineapple with a tuft of leaves",
+   "words": "fruit food eat tropical",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pineapple.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    23
+   ],
+   "body": [
+    2.75,
+    2.75,
+    16.5,
+    24.25
+   ]
+  },
+  {
+   "id": "watermelon",
+   "kind": "thing",
+   "name": "Slice of melon",
+   "description": "A red slice of water melon with black seeds",
+   "words": "fruit food eat watermelon summer green red",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "watermelon.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    13
+   ],
+   "body": [
+    2.25,
+    2.5,
+    29.5,
+    16.25
+   ]
+  },
+  {
+   "id": "pear",
+   "kind": "thing",
+   "name": "Pear",
+   "description": "A green pear",
+   "words": "fruit food eat green",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pear.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    19
+   ],
+   "body": [
+    2.5,
+    2.75,
+    17,
+    20.5
+   ]
+  },
+  {
+   "id": "carrot",
+   "kind": "thing",
+   "name": "Carrot",
+   "description": "An orange carrot with green leaves",
+   "words": "vegetable food eat farm rabbit",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "carrot.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    24
+   ],
+   "body": [
+    2,
+    2.25,
+    22,
+    25
+   ]
+  },
+  {
+   "id": "tomato",
+   "kind": "thing",
+   "name": "Tomato",
+   "description": "A round red tomato",
+   "words": "vegetable food eat red salad fruit",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tomato.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    16
+   ],
+   "body": [
+    2.75,
+    2,
+    20.5,
+    19
+   ]
+  },
+  {
+   "id": "potato",
+   "kind": "thing",
+   "name": "Potato",
+   "description": "A brown potato",
+   "words": "vegetable food eat brown spud",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "potato.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    13
+   ],
+   "body": [
+    2,
+    2,
+    22.75,
+    13.5
+   ]
+  },
+  {
+   "id": "pumpkin",
+   "kind": "thing",
+   "name": "Pumpkin",
+   "description": "A big orange pumpkin",
+   "words": "vegetable food eat halloween orange",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pumpkin.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    19
+   ],
+   "body": [
+    2.25,
+    2.5,
+    23.5,
+    22.75
+   ]
+  },
+  {
+   "id": "corn",
+   "kind": "thing",
+   "name": "Corn",
+   "description": "Corn on the cob in its leaves",
+   "words": "vegetable food eat maize sweetcorn yellow farm",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "corn.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    22
+   ],
+   "body": [
+    2.75,
+    2.75,
+    14,
+    23.25
+   ]
+  },
+  {
+   "id": "broccoli",
+   "kind": "thing",
+   "name": "Broccoli",
+   "description": "A green tree of broccoli",
+   "words": "vegetable food eat green healthy",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "broccoli.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    19
+   ],
+   "body": [
+    2.25,
+    2.25,
+    23.5,
+    19.75
+   ]
+  },
+  {
+   "id": "bread",
+   "kind": "thing",
+   "name": "Loaf of bread",
+   "description": "A loaf of brown bread",
+   "words": "food eat bakery toast baker",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bread.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    14
+   ],
+   "body": [
+    2.5,
+    2.25,
+    25,
+    14.5
+   ]
+  },
+  {
+   "id": "cheese",
+   "kind": "thing",
+   "name": "Cheese",
+   "description": "A yellow piece of cheese with holes",
+   "words": "food eat mouse yellow",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cheese.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    20
+   ],
+   "body": [
+    2.5,
+    2.75,
+    27.75,
+    25.25
+   ]
+  },
+  {
+   "id": "egg",
+   "kind": "thing",
+   "name": "Egg",
+   "description": "An egg with brown speckles",
+   "words": "food eat hen breakfast easter",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "egg.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    16
+   ],
+   "body": [
+    2.25,
+    2.5,
+    15.5,
+    17
+   ]
+  },
+  {
+   "id": "fried-egg",
+   "kind": "thing",
+   "name": "Fried egg",
+   "description": "A fried egg, sunny side up",
+   "words": "food eat breakfast",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fried-egg.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    12
+   ],
+   "body": [
+    2.75,
+    2.5,
+    24.5,
+    18.5
+   ]
+  },
+  {
+   "id": "burger",
+   "kind": "thing",
+   "name": "Hamburger",
+   "description": "A hamburger with cheese and salad",
+   "words": "food eat burger beef snack fast",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "burger.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    21
+   ],
+   "body": [
+    2,
+    2.75,
+    24,
+    26.5
+   ]
+  },
+  {
+   "id": "pizza",
+   "kind": "thing",
+   "name": "Slice of pizza",
+   "description": "A slice of pizza with salami",
+   "words": "food eat cheese italian snack fast",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pizza.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    23
+   ],
+   "body": [
+    2,
+    2.5,
+    20,
+    27.5
+   ]
+  },
+  {
+   "id": "chips",
+   "kind": "thing",
+   "name": "Chips",
+   "description": "Golden chips in a red bag",
+   "words": "food eat fries potato snack fast",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "chips.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    24
+   ],
+   "body": [
+    2.5,
+    2,
+    22.25,
+    28.5
+   ]
+  },
+  {
+   "id": "sausage",
+   "kind": "thing",
+   "name": "Sausage",
+   "description": "A brown sausage",
+   "words": "food eat meat barbecue hotdog",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sausage.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    13
+   ],
+   "body": [
+    2.25,
+    2.5,
+    27.5,
+    12.5
+   ]
+  },
+  {
+   "id": "hotdog",
+   "kind": "thing",
+   "name": "Hot dog",
+   "description": "A sausage in a bun with mustard",
+   "words": "food eat sausage bun snack fast",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hotdog.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    12
+   ],
+   "body": [
+    2.25,
+    2.25,
+    27.5,
+    12
+   ]
+  },
+  {
+   "id": "sandwich",
+   "kind": "thing",
+   "name": "Sandwich",
+   "description": "A sandwich with cheese, ham and salad",
+   "words": "food eat bread lunch picnic",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sandwich.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    17
+   ],
+   "body": [
+    2.25,
+    2.25,
+    25.5,
+    21.25
+   ]
+  },
+  {
+   "id": "drumstick",
+   "kind": "thing",
+   "name": "Chicken leg",
+   "description": "A roast chicken leg",
+   "words": "food eat meat drumstick turkey",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "drumstick.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    20
+   ],
+   "body": [
+    2.5,
+    2.5,
+    21,
+    22.75
+   ]
+  },
+  {
+   "id": "steak",
+   "kind": "thing",
+   "name": "Steak",
+   "description": "A piece of meat with a bone",
+   "words": "food eat meat beef",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "steak.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    15
+   ],
+   "body": [
+    2.25,
+    2.25,
+    26.5,
+    19
+   ]
+  },
+  {
+   "id": "soup",
+   "kind": "thing",
+   "name": "Bowl of soup",
+   "description": "A bowl of hot tomato soup",
+   "words": "food eat stew hot dinner",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "soup.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    19
+   ],
+   "body": [
+    2,
+    2.5,
+    26,
+    22.25
+   ]
+  },
+  {
+   "id": "rice",
+   "kind": "thing",
+   "name": "Bowl of rice",
+   "description": "A bowl of rice with chopsticks",
+   "words": "food eat noodles asian dinner",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rice.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    19
+   ],
+   "body": [
+    2,
+    2.25,
+    28.25,
+    21.5
+   ]
+  },
+  {
+   "id": "fish-dinner",
+   "kind": "thing",
+   "name": "Fish on a plate",
+   "description": "A cooked fish on a plate with lemon",
+   "words": "food eat dinner sea",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fish-dinner.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    15
+   ],
+   "body": [
+    2.5,
+    2.25,
+    29,
+    22.75
+   ]
+  },
+  {
+   "id": "biscuit",
+   "kind": "thing",
+   "name": "Biscuit",
+   "description": "A round biscuit with chocolate drops",
+   "words": "food eat cookie sweet snack",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "biscuit.png"
+     ]
+    }
+   ],
+   "anchor": [
+    12,
+    19
+   ],
+   "body": [
+    2,
+    2,
+    20,
+    20.5
+   ]
+  },
+  {
+   "id": "doughnut",
+   "kind": "thing",
+   "name": "Doughnut",
+   "description": "A doughnut with pink icing and sprinkles",
+   "words": "food eat donut sweet ring cake",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "doughnut.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    20
+   ],
+   "body": [
+    2,
+    2.5,
+    22,
+    21.75
+   ]
+  },
+  {
+   "id": "lollipop",
+   "kind": "thing",
+   "name": "Lollipop",
+   "description": "A round striped lollipop on a stick",
+   "words": "food eat sweet candy sugar",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "lollipop.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    26
+   ],
+   "body": [
+    2.5,
+    2.75,
+    17,
+    28.5
+   ]
+  },
+  {
+   "id": "sweet",
+   "kind": "thing",
+   "name": "Wrapped sweet",
+   "description": "A sweet in shiny paper",
+   "words": "food eat candy sugar toffee",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sweet.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    17
+   ],
+   "body": [
+    2,
+    2.25,
+    28,
+    19.25
+   ]
+  },
+  {
+   "id": "chocolate",
+   "kind": "thing",
+   "name": "Bar of chocolate",
+   "description": "A chocolate bar in red paper",
+   "words": "food eat sweet candy brown",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "chocolate.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    24
+   ],
+   "body": [
+    2.75,
+    2.25,
+    21.5,
+    28
+   ]
+  },
+  {
+   "id": "ice-cream",
+   "kind": "thing",
+   "name": "Ice cream",
+   "description": "Two scoops of ice cream in a cone",
+   "words": "food eat sweet summer cold icecream",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ice-cream.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    25
+   ],
+   "body": [
+    2,
+    2,
+    14,
+    24.25
+   ]
+  },
+  {
+   "id": "ice-lolly",
+   "kind": "thing",
+   "name": "Ice lolly",
+   "description": "A red and yellow ice lolly on a stick",
+   "words": "food eat sweet summer cold popsicle",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ice-lolly.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    24
+   ],
+   "body": [
+    2.5,
+    2.75,
+    17,
+    25.5
+   ]
+  },
+  {
+   "id": "cake",
+   "kind": "thing",
+   "name": "Birthday cake",
+   "description": "A birthday cake with candles",
+   "words": "food eat party sweet cream birthday",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cake.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    21
+   ],
+   "body": [
+    2.5,
+    2.5,
+    31,
+    29.25
+   ]
+  },
+  {
+   "id": "cupcake",
+   "kind": "thing",
+   "name": "Cupcake",
+   "description": "A small cake with pink cream and a cherry",
+   "words": "food eat sweet muffin cake",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cupcake.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    17
+   ],
+   "body": [
+    2.5,
+    2.25,
+    17,
+    19.5
+   ]
+  },
+  {
+   "id": "milk",
+   "kind": "thing",
+   "name": "Bottle of milk",
+   "description": "A bottle of milk",
+   "words": "drink food white cow",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "milk.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    19
+   ],
+   "body": [
+    2.25,
+    2.25,
+    13.5,
+    21.75
+   ]
+  },
+  {
+   "id": "juice",
+   "kind": "thing",
+   "name": "Orange juice",
+   "description": "A glass of orange juice with a straw",
+   "words": "drink food fruit glass",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "juice.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    18
+   ],
+   "body": [
+    2.5,
+    2,
+    19,
+    20.25
+   ]
+  },
+  {
+   "id": "cola",
+   "kind": "thing",
+   "name": "Fizzy drink",
+   "description": "A paper cup of fizzy drink with a straw",
+   "words": "drink cola lemonade soda food cup",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cola.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    20
+   ],
+   "body": [
+    2.75,
+    2.5,
+    16.5,
+    22
+   ]
+  },
+  {
+   "id": "tea",
+   "kind": "thing",
+   "name": "Cup of tea",
+   "description": "A cup of tea on a saucer",
+   "words": "drink coffee hot cup mug food",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tea.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    16
+   ],
+   "body": [
+    2,
+    2.5,
+    24,
+    20.75
+   ]
+  },
+  {
+   "id": "water-bottle",
+   "kind": "thing",
+   "name": "Bottle of water",
+   "description": "A blue bottle of water",
+   "words": "drink food thirsty",
+   "group": "Food",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "water-bottle.png"
+     ]
+    }
+   ],
+   "anchor": [
+    8,
+    19
+   ],
+   "body": [
+    2,
+    2.25,
+    12,
+    21.25
+   ]
+  }
+ ]
+}

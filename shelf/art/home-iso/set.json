@@ -1,0 +1,1380 @@
+{
+ "set": "home-iso",
+ "title": "Home and workshop isometric",
+ "about": "Furniture, machines and tools for every room",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "table-lamp",
+   "kind": "thing",
+   "name": "Table lamp",
+   "description": "A small lamp",
+   "words": "light bright bedroom",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "table-lamp.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    15,
+    31
+   ],
+   "ground": [
+    -5.25,
+    -5.25,
+    10.25,
+    10.25
+   ],
+   "solidHeight": 25
+  },
+  {
+   "id": "bed",
+   "kind": "thing",
+   "name": "Bed",
+   "description": "A bed with a blanket and a pillow",
+   "words": "sleep bedroom furniture night",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bed.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    58,
+    55
+   ],
+   "ground": [
+    -17.25,
+    -32.25,
+    34.5,
+    64.5
+   ],
+   "solidHeight": 25,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "double-bed",
+   "kind": "thing",
+   "name": "Double bed",
+   "description": "A wide bed for two",
+   "words": "sleep bedroom furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "double-bed.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    64,
+    54
+   ],
+   "ground": [
+    -27.5,
+    -26.75,
+    55,
+    53.25
+   ],
+   "solidHeight": 21,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "sofa",
+   "kind": "thing",
+   "name": "Sofa",
+   "description": "A soft sofa with cushions",
+   "words": "couch settee living room sit furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sofa.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    53,
+    52
+   ],
+   "ground": [
+    -30,
+    -16,
+    60.25,
+    32
+   ],
+   "solidHeight": 29,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "armchair",
+   "kind": "thing",
+   "name": "Armchair",
+   "description": "A soft armchair",
+   "words": "seat living room sit furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "armchair.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    38,
+    43
+   ],
+   "ground": [
+    -17.25,
+    -15.25,
+    34.5,
+    30.5
+   ],
+   "solidHeight": 27,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "wooden-chair",
+   "kind": "thing",
+   "name": "Chair",
+   "description": "A chair",
+   "words": "seat sit furniture kitchen",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wooden-chair.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    45
+   ],
+   "ground": [
+    -8.5,
+    -7.25,
+    17,
+    17
+   ],
+   "solidHeight": 33,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "low-table",
+   "kind": "thing",
+   "name": "Coffee table",
+   "description": "A low table",
+   "words": "living room furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "low-table.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    36,
+    28
+   ],
+   "ground": [
+    -15,
+    -10.25,
+    30,
+    20.5
+   ],
+   "solidHeight": 9,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "square-table",
+   "kind": "thing",
+   "name": "Square table",
+   "description": "A square table",
+   "words": "dinner furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "square-table.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    50,
+    50
+   ],
+   "ground": [
+    -19.5,
+    -19.5,
+    39.25,
+    39.25
+   ],
+   "solidHeight": 24,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "cupboard",
+   "kind": "thing",
+   "name": "Cupboard",
+   "description": "A cupboard with books on it",
+   "words": "cabinet drawers wardrobe furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cupboard.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    44,
+    58
+   ],
+   "ground": [
+    -21.75,
+    -9.25,
+    42.5,
+    20
+   ],
+   "solidHeight": 50,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "book-shelf",
+   "kind": "thing",
+   "name": "Shelf with books",
+   "description": "A shelf with books and small things",
+   "words": "bookcase library furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "book-shelf.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    37,
+    36
+   ],
+   "ground": [
+    -24,
+    -6,
+    48.25,
+    12
+   ],
+   "solidHeight": 23,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "house-cactus",
+   "kind": "thing",
+   "name": "Pot plant",
+   "description": "A cactus in a pot",
+   "words": "cactus flower pot green",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "house-cactus.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    28,
+    39
+   ],
+   "ground": [
+    -11.5,
+    -10.75,
+    22.75,
+    21.75
+   ],
+   "solidHeight": 34,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "floor-lamp",
+   "kind": "thing",
+   "name": "Standing lamp",
+   "description": "A tall lamp",
+   "words": "light bright living room furniture",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "floor-lamp.png"
+     ]
+    }
+   ],
+   "anchor": [
+    23,
+    65
+   ],
+   "body": "none",
+   "solidHeight": 58,
+   "from": [
+    "kaykit-furniture-bits"
+   ]
+  },
+  {
+   "id": "rug",
+   "kind": "thing",
+   "name": "Rug",
+   "description": "A striped rug for the floor",
+   "words": "carpet mat floor",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rug.png"
+     ]
+    }
+   ],
+   "anchor": [
+    61,
+    33
+   ],
+   "body": "none",
+   "solidHeight": 1
+  },
+  {
+   "id": "picture",
+   "kind": "thing",
+   "name": "Picture",
+   "description": "A picture of hills in a golden frame",
+   "words": "painting art wall frame",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "picture.png"
+     ]
+    }
+   ],
+   "anchor": [
+    31,
+    40
+   ],
+   "body": "none",
+   "solidHeight": 28
+  },
+  {
+   "id": "mirror",
+   "kind": "thing",
+   "name": "Mirror",
+   "description": "An oval mirror with a golden frame",
+   "words": "glass wall reflection magic",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mirror.png"
+     ]
+    }
+   ],
+   "anchor": [
+    21,
+    46
+   ],
+   "body": "none",
+   "solidHeight": 34
+  },
+  {
+   "id": "house-window",
+   "kind": "thing",
+   "name": "Window",
+   "description": "A window with red curtains",
+   "words": "house glass curtain wall",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "house-window.png"
+     ]
+    }
+   ],
+   "anchor": [
+    33,
+    52
+   ],
+   "body": "none",
+   "solidHeight": 39
+  },
+  {
+   "id": "television",
+   "kind": "thing",
+   "name": "Television",
+   "description": "A television on a stand, with a film",
+   "words": "tv screen telly living room watch",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "television.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    29,
+    53
+   ],
+   "ground": [
+    -17.25,
+    -6,
+    34.5,
+    12
+   ],
+   "solidHeight": 39
+  },
+  {
+   "id": "computer",
+   "kind": "thing",
+   "name": "Computer",
+   "description": "A computer with a screen, keyboard and mouse",
+   "words": "pc laptop screen desk internet",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "computer.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    28,
+    38
+   ],
+   "ground": [
+    -13,
+    -8.5,
+    25.75,
+    17.25
+   ],
+   "solidHeight": 26
+  },
+  {
+   "id": "washing-machine",
+   "kind": "thing",
+   "name": "Washing machine",
+   "description": "A washing machine with a round window",
+   "words": "laundry clothes bathroom wash",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "washing-machine.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    30,
+    50
+   ],
+   "ground": [
+    -13,
+    -11.5,
+    25.75,
+    25
+   ],
+   "solidHeight": 34
+  },
+  {
+   "id": "piano",
+   "kind": "thing",
+   "name": "Piano",
+   "description": "A brown piano",
+   "words": "music keys play instrument",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "piano.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    39,
+    58
+   ],
+   "ground": [
+    -21.5,
+    -10,
+    43,
+    19.25
+   ],
+   "solidHeight": 38
+  },
+  {
+   "id": "clock",
+   "kind": "thing",
+   "name": "Tall clock",
+   "description": "A tall wooden clock with a pendulum",
+   "words": "time grandfather clock hour watch",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "clock.png",
+      "count": 8
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    17,
+    66
+   ],
+   "ground": [
+    -7.25,
+    -5.25,
+    14.5,
+    10.25
+   ],
+   "solidHeight": 61
+  },
+  {
+   "id": "bathtub",
+   "kind": "thing",
+   "name": "Bath",
+   "description": "A bath full of foam",
+   "words": "bathtub bathroom wash water bubbles",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bathtub.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    35,
+    37
+   ],
+   "ground": [
+    -20.75,
+    -10.25,
+    41.25,
+    20.75
+   ],
+   "solidHeight": 29
+  },
+  {
+   "id": "toilet",
+   "kind": "thing",
+   "name": "Toilet",
+   "description": "A white toilet with the lid up",
+   "words": "bathroom loo wc",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toilet.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    16,
+    46
+   ],
+   "ground": [
+    -5.25,
+    -5.25,
+    10.25,
+    10.25
+   ],
+   "solidHeight": 35
+  },
+  {
+   "id": "hammer",
+   "kind": "thing",
+   "name": "Hammer",
+   "description": "A hammer with a wooden handle",
+   "words": "tool build nail workshop",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hammer.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    29
+   ],
+   "ground": 8,
+   "solidHeight": 22
+  },
+  {
+   "id": "saw",
+   "kind": "thing",
+   "name": "Saw",
+   "description": "A saw with sharp teeth",
+   "words": "tool cut wood workshop",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "saw.png"
+     ]
+    }
+   ],
+   "anchor": [
+    25,
+    23
+   ],
+   "ground": 9,
+   "solidHeight": 17
+  },
+  {
+   "id": "spanner",
+   "kind": "thing",
+   "name": "Spanner",
+   "description": "A steel spanner",
+   "words": "wrench tool repair workshop nut",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "spanner.png"
+     ]
+    }
+   ],
+   "anchor": [
+    20,
+    32
+   ],
+   "ground": 8,
+   "solidHeight": 23
+  },
+  {
+   "id": "scissors",
+   "kind": "thing",
+   "name": "Scissors",
+   "description": "Scissors with red handles",
+   "words": "cut paper tool craft",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "scissors.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    31
+   ],
+   "ground": 8,
+   "solidHeight": 21
+  },
+  {
+   "id": "spade",
+   "kind": "thing",
+   "name": "Spade",
+   "description": "A spade for digging",
+   "words": "shovel dig garden tool sand",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "spade.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    35
+   ],
+   "ground": 8,
+   "solidHeight": 26
+  },
+  {
+   "id": "broom",
+   "kind": "thing",
+   "name": "Broom",
+   "description": "A broom to sweep, or to fly on",
+   "words": "brush sweep clean witch",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "broom.png"
+     ]
+    }
+   ],
+   "anchor": [
+    24,
+    42
+   ],
+   "ground": 8,
+   "solidHeight": 33
+  },
+  {
+   "id": "paintbrush",
+   "kind": "thing",
+   "name": "Paintbrush",
+   "description": "A brush with blue paint",
+   "words": "paint art colour draw",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "paintbrush.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    29
+   ],
+   "ground": 8,
+   "solidHeight": 21
+  },
+  {
+   "id": "pencil",
+   "kind": "thing",
+   "name": "Pencil",
+   "description": "A yellow pencil",
+   "words": "write draw school pen crayon",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pencil.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    29
+   ],
+   "ground": 8,
+   "solidHeight": 21
+  },
+  {
+   "id": "paint-pot",
+   "kind": "thing",
+   "name": "Pot of paint",
+   "description": "An open pot of red paint",
+   "words": "bucket tin colour art",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "paint-pot.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    23
+   ],
+   "ground": 8,
+   "solidHeight": 14
+  },
+  {
+   "id": "bucket",
+   "kind": "thing",
+   "name": "Bucket",
+   "description": "A blue bucket",
+   "words": "pail water garden beach clean",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "bucket.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    28
+   ],
+   "ground": 8,
+   "solidHeight": 20
+  },
+  {
+   "id": "magnet",
+   "kind": "thing",
+   "name": "Magnet",
+   "description": "A red magnet",
+   "words": "attract pull metal science",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "magnet.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    28
+   ],
+   "ground": 10,
+   "solidHeight": 22
+  },
+  {
+   "id": "battery",
+   "kind": "thing",
+   "name": "Battery",
+   "description": "A full green battery",
+   "words": "power energy electric charge",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "battery.png"
+     ]
+    }
+   ],
+   "anchor": [
+    11,
+    25
+   ],
+   "ground": 8,
+   "solidHeight": 20
+  },
+  {
+   "id": "light-bulb",
+   "kind": "thing",
+   "name": "Light bulb",
+   "description": "A shining light bulb",
+   "words": "idea lamp electric light bright",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "light-bulb.png"
+     ]
+    }
+   ],
+   "anchor": [
+    15,
+    28
+   ],
+   "ground": 8,
+   "solidHeight": 23
+  },
+  {
+   "id": "torch-lamp",
+   "kind": "thing",
+   "name": "Pocket torch",
+   "description": "A red torch",
+   "words": "flashlight light dark camping",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "torch-lamp.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    26
+   ],
+   "ground": 9.5,
+   "solidHeight": 19
+  },
+  {
+   "id": "telephone",
+   "kind": "thing",
+   "name": "Smartphone",
+   "description": "A mobile phone with a bright screen",
+   "words": "phone smartphone call telephone",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "telephone.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    30
+   ],
+   "ground": 8,
+   "solidHeight": 22
+  },
+  {
+   "id": "radio",
+   "kind": "thing",
+   "name": "Radio",
+   "description": "An old red radio",
+   "words": "music listen sound news",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "radio.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    25
+   ],
+   "ground": 12,
+   "solidHeight": 26
+  },
+  {
+   "id": "camera",
+   "kind": "thing",
+   "name": "Camera",
+   "description": "A camera",
+   "words": "photo picture film",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "camera.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    22
+   ],
+   "ground": 10,
+   "solidHeight": 15
+  },
+  {
+   "id": "telescope",
+   "kind": "thing",
+   "name": "Telescope",
+   "description": "A brass telescope on three legs",
+   "words": "stars look space sea pirate",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "telescope.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    27
+   ],
+   "ground": 8.5,
+   "solidHeight": 26
+  },
+  {
+   "id": "umbrella",
+   "kind": "thing",
+   "name": "Umbrella",
+   "description": "An open umbrella with red and white stripes",
+   "words": "rain parasol weather",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "umbrella.png"
+     ]
+    }
+   ],
+   "anchor": [
+    24,
+    34
+   ],
+   "ground": 8,
+   "solidHeight": 30
+  },
+  {
+   "id": "suitcase",
+   "kind": "thing",
+   "name": "Suitcase",
+   "description": "A brown suitcase with stickers",
+   "words": "bag travel luggage holiday",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "suitcase.png"
+     ]
+    }
+   ],
+   "anchor": [
+    18,
+    26
+   ],
+   "ground": 12,
+   "solidHeight": 22
+  },
+  {
+   "id": "backpack",
+   "kind": "thing",
+   "name": "Rucksack",
+   "description": "A green rucksack",
+   "words": "bag backpack school travel",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "backpack.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    27
+   ],
+   "ground": 8,
+   "solidHeight": 23
+  },
+  {
+   "id": "spectacles",
+   "kind": "thing",
+   "name": "Glasses",
+   "description": "A pair of round glasses",
+   "words": "spectacles see eyes read",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "spectacles.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    16
+   ],
+   "ground": 12.5,
+   "solidHeight": 11
+  },
+  {
+   "id": "vase",
+   "kind": "thing",
+   "name": "Vase with flowers",
+   "description": "A blue vase with flowers",
+   "words": "flowers pot decoration",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "vase.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    39
+   ],
+   "ground": 8,
+   "solidHeight": 34
+  },
+  {
+   "id": "anchor",
+   "kind": "thing",
+   "name": "Iron anchor",
+   "description": "A heavy iron anchor",
+   "words": "ship sea boat pirate harbour",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "anchor.png"
+     ]
+    }
+   ],
+   "anchor": [
+    22,
+    36
+   ],
+   "ground": 10.75,
+   "solidHeight": 26
+  },
+  {
+   "id": "chain",
+   "kind": "thing",
+   "name": "Chain",
+   "description": "A piece of iron chain",
+   "words": "metal link iron prison",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "chain.png"
+     ]
+    }
+   ],
+   "anchor": [
+    20,
+    21
+   ],
+   "ground": 8,
+   "solidHeight": 14
+  },
+  {
+   "id": "gear",
+   "kind": "thing",
+   "name": "Cog wheel",
+   "description": "A turning cog wheel",
+   "words": "gear machine wheel clockwork",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "gear.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    21,
+    31
+   ],
+   "ground": 10.5,
+   "solidHeight": 24
+  },
+  {
+   "id": "spring",
+   "kind": "thing",
+   "name": "Metal spring",
+   "description": "A steel spring",
+   "words": "bounce coil machine jump",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "spring.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    36
+   ],
+   "ground": 8,
+   "solidHeight": 20
+  },
+  {
+   "id": "tool-box",
+   "kind": "thing",
+   "name": "Toolbox",
+   "description": "A red box full of tools",
+   "words": "tools repair workshop",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tool-box.png"
+     ]
+    }
+   ],
+   "anchor": [
+    20,
+    24
+   ],
+   "ground": 12,
+   "solidHeight": 18
+  },
+  {
+   "id": "alarm-clock",
+   "kind": "thing",
+   "name": "Alarm clock",
+   "description": "A small alarm clock with two bells",
+   "words": "time morning wake ring hour",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "alarm-clock.png"
+     ]
+    }
+   ],
+   "anchor": [
+    16,
+    26
+   ],
+   "ground": 8.25,
+   "solidHeight": 20
+  },
+  {
+   "id": "soap",
+   "kind": "thing",
+   "name": "Soap",
+   "description": "A bar of pink soap with bubbles",
+   "words": "wash clean bathroom bubbles",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "soap.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    18
+   ],
+   "ground": 8,
+   "solidHeight": 16
+  },
+  {
+   "id": "toilet-roll",
+   "kind": "thing",
+   "name": "Toilet roll",
+   "description": "A roll of paper",
+   "words": "paper bathroom loo",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "toilet-roll.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    21
+   ],
+   "ground": 8,
+   "solidHeight": 13
+  }
+ ]
+}

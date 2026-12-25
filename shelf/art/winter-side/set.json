@@ -1,0 +1,808 @@
+{
+ "set": "winter-side",
+ "title": "Snow and winter side-on",
+ "about": "Children in the snow, a yeti, ice, a snow house and a ski hut",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "snow-kid",
+   "kind": "thing",
+   "name": "Child in the snow",
+   "description": "A child in a thick red coat with a bobble hat",
+   "words": "child kid winter hero player person coat hat scarf cold",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "snow-kid.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "snow-kid-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "snow-kid-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snow-kid-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "snow-kid-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snow-kid-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    25,
+    55.75
+   ],
+   "body": [
+    14,
+    9,
+    22,
+    46.75
+   ]
+  },
+  {
+   "id": "snowball-kid",
+   "kind": "thing",
+   "name": "Snowball thrower",
+   "description": "A child in a blue coat with a snowball",
+   "words": "child kid winter hero player person throw snowball fight coat",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "snowball-kid.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "snowball-kid-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowball-kid-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowball-kid-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "snowball-kid-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "snowball-kid-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    25,
+    55.75
+   ],
+   "body": [
+    14,
+    9,
+    22,
+    46.75
+   ]
+  },
+  {
+   "id": "yeti",
+   "kind": "thing",
+   "name": "Yeti",
+   "description": "A big white snow monster with horns",
+   "words": "winter snow monster enemy giant",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "yeti.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 12,
+     "frames": {
+      "strip": "yeti-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "yeti-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "yeti-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "yeti-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    35,
+    70.25
+   ],
+   "body": [
+    18,
+    6.75,
+    33.75,
+    63.5
+   ]
+  },
+  {
+   "id": "ice-blob",
+   "kind": "thing",
+   "name": "Ice blob",
+   "description": "A blob of ice with sharp edges that hops",
+   "words": "winter ice enemy monster cold jump",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "ice-blob.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 11,
+     "frames": {
+      "strip": "ice-blob-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "ice-blob-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "ice-blob-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 34
+     }
+    }
+   ],
+   "anchor": [
+    28,
+    35.75
+   ],
+   "body": [
+    16,
+    13.75,
+    24,
+    22
+   ]
+  },
+  {
+   "id": "snowflake",
+   "kind": "thing",
+   "name": "Snowflake",
+   "description": "A big blue snowflake",
+   "words": "snow winter ice star cold",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snowflake.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    22.25
+   ],
+   "body": [
+    2.5,
+    2,
+    23,
+    20.25
+   ]
+  },
+  {
+   "id": "snowball",
+   "kind": "thing",
+   "name": "Snowball",
+   "description": "A round snowball",
+   "words": "throw winter ball fight",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snowball.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    17.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    15,
+    15
+   ]
+  },
+  {
+   "id": "mitten",
+   "kind": "thing",
+   "name": "Mitten",
+   "description": "A red mitten with a white star",
+   "words": "glove winter warm clothes",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mitten.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    21.75
+   ],
+   "body": [
+    2.5,
+    2.5,
+    16.5,
+    19.25
+   ]
+  },
+  {
+   "id": "hot-chocolate",
+   "kind": "thing",
+   "name": "Hot chocolate",
+   "description": "A mug of hot chocolate with steam",
+   "words": "cocoa cup drink warm winter",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "hot-chocolate.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    9,
+    24.5
+   ],
+   "body": [
+    2,
+    2.75,
+    19,
+    21.75
+   ]
+  },
+  {
+   "id": "ice-crystal",
+   "kind": "thing",
+   "name": "Ice crystal",
+   "description": "A sharp blue crystal of ice",
+   "words": "gem winter jewel cold",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ice-crystal.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    25
+   ],
+   "body": [
+    2.5,
+    2.75,
+    23.25,
+    22.25
+   ]
+  },
+  {
+   "id": "ice-block",
+   "kind": "thing",
+   "name": "Ice block",
+   "description": "A clear block of ice",
+   "words": "winter snow ice cube cold slippery",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ice-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    40
+   ],
+   "body": [
+    2.5,
+    2.5,
+    33,
+    37.5
+   ]
+  },
+  {
+   "id": "snow-block",
+   "kind": "thing",
+   "name": "Snow block",
+   "description": "A block of packed snow",
+   "words": "winter snow wall cube",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snow-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    39.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    33,
+    37
+   ]
+  },
+  {
+   "id": "snow-heap",
+   "kind": "thing",
+   "name": "Heap of snow",
+   "description": "A soft heap of snow",
+   "words": "winter snow mound pile",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snow-heap.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    27,
+    23.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    52.25,
+    21
+   ]
+  },
+  {
+   "id": "snowy-rock",
+   "kind": "thing",
+   "name": "Snowy rock",
+   "description": "A rock with snow on it",
+   "words": "winter snow stone ice",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snowy-rock.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    25
+   ],
+   "body": [
+    2,
+    2.75,
+    44.5,
+    22.25
+   ]
+  },
+  {
+   "id": "icicles",
+   "kind": "thing",
+   "name": "Icicles",
+   "description": "Sharp icicles that hang from above",
+   "words": "winter ice danger spikes roof hang",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "icicles.png"
+     ]
+    }
+   ],
+   "anchor": [
+    26,
+    35
+   ],
+   "body": [
+    7.25,
+    8.75,
+    37.5,
+    26.25
+   ]
+  },
+  {
+   "id": "frozen-pool",
+   "kind": "thing",
+   "name": "Frozen pool",
+   "description": "A round pool with ice on it",
+   "words": "winter ice skate lake slippery",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "frozen-pool.png"
+     ]
+    }
+   ],
+   "anchor": [
+    43,
+    16
+   ],
+   "body": [
+    6.5,
+    4,
+    73,
+    12
+   ]
+  },
+  {
+   "id": "snowy-fir",
+   "kind": "thing",
+   "name": "Snowy fir tree",
+   "description": "A fir tree with snow on its branches",
+   "words": "winter tree pine forest",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snowy-fir.png"
+     ]
+    }
+   ],
+   "anchor": [
+    35,
+    109
+   ],
+   "body": "none"
+  },
+  {
+   "id": "christmas-tree",
+   "kind": "thing",
+   "name": "Christmas tree",
+   "description": "A fir tree with coloured balls and a star",
+   "words": "winter xmas presents lights party",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 2,
+     "frames": {
+      "strip": "christmas-tree.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    35,
+    120
+   ],
+   "body": "none"
+  },
+  {
+   "id": "igloo",
+   "kind": "thing",
+   "name": "Igloo",
+   "description": "A round house of snow",
+   "words": "winter snow house ice home",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "igloo.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    57,
+    69.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    109,
+    67
+   ]
+  },
+  {
+   "id": "ski-hut",
+   "kind": "thing",
+   "name": "Ski hut",
+   "description": "A wooden hut with snow on its roof",
+   "words": "winter snow house cabin mountain home",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ski-hut.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    71,
+    128.5
+   ],
+   "body": [
+    2.25,
+    2.75,
+    137.5,
+    125.75
+   ]
+  },
+  {
+   "id": "sledge",
+   "kind": "thing",
+   "name": "Sledge",
+   "description": "A wooden sledge with a red cord",
+   "words": "winter snow sled slide sleigh",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "sledge.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    27,
+    19.75
+   ],
+   "body": [
+    2.5,
+    2.25,
+    60.75,
+    17.5
+   ]
+  },
+  {
+   "id": "gingerbread-house",
+   "kind": "thing",
+   "name": "Gingerbread house",
+   "description": "A small house of gingerbread, icing and sweets",
+   "words": "cake sweets christmas candy fairy tale witch",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "gingerbread-house.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    56,
+    105.5
+   ],
+   "body": [
+    2,
+    2.25,
+    108,
+    103.25
+   ]
+  },
+  {
+   "id": "snowy-signpost",
+   "kind": "thing",
+   "name": "Snowy signpost",
+   "description": "A wooden arrow with snow on it",
+   "words": "winter direction way sign",
+   "group": "Furniture",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "snowy-signpost.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    45.5
+   ],
+   "body": [
+    11,
+    19.5,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "ski-gate",
+   "kind": "thing",
+   "name": "Ski gate",
+   "description": "Two poles with a cloth between them, for a ski race",
+   "words": "winter slalom race goal finish sport",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "ski-gate.png"
+     ]
+    }
+   ],
+   "anchor": [
+    24,
+    52.75
+   ],
+   "body": [
+    2.25,
+    2,
+    43.5,
+    50.75
+   ]
+  }
+ ]
+}

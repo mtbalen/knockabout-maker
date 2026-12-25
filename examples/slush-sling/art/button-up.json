@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 70,
+      "y": 18
+    },
+    "shape": {
+      "kind": "box",
+      "x": -70,
+      "y": -18,
+      "w": 140,
+      "h": 36
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 560,
+            "h": 144
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "button-up.png",
+    "sha256": "67e63f6e0878a05019bff09dc6bee9b0a3a6c71b29880899541397fbd59ffcb2",
+    "width": 560,
+    "height": 144
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

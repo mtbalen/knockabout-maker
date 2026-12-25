@@ -1,0 +1,30 @@
+{
+  "file": "yard.mp3",
+  "name": "Theme 1",
+  "from": "top-down-shooter/music/theme-1.ogg",
+  "fromSha256": "ef6cdd7ff422bae82c19f6b63512a29ea7de1781a7e237886259582ebe671999",
+  "sha256": "aedce57545716920c1f613a628c2ba1bfe9a3ff43b83632c3d62933519dffbc6",
+  "bytes": 623614,
+  "loopStart": 0.25,
+  "loopEnd": 38.65,
+  "seconds": 38.9,
+  "change": "Made an MP3, wrapped so that it goes round smoothly. Mixed: [0]volume=0.6",
+  "source": {
+    "schema": 1,
+    "id": "superpowers",
+    "title": "Superpowers Asset Packs (2D, sound, music)",
+    "author": "Pixel-boy (Sparklin Labs)",
+    "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "licence": "CC0-1.0",
+    "evidence": {
+      "file": "LICENSE.txt",
+      "quote": "CC0 1.0 Universal",
+      "found_in_archive": true
+    },
+    "retrieved": "2026-12-24",
+    "method": "GitHub API tarball",
+    "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+    "archive_sha256": "3b2e8168dc031f8f1052773b84ae03af7320fd3766557784f76fe3ed773a335c",
+    "archive_bytes": 85950119
+  }
+}

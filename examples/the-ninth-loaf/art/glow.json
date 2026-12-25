@@ -1,0 +1,41 @@
+{
+  "id": "glow",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 2,
+    "anchor": {
+      "x": 42,
+      "y": 42
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 32
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 168,
+            "h": 168
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "glow.png",
+    "sha256": "b6ec1b78b354a99563a7cd7fdff63135e9089fdf4312b1ae8de5636a3539da5c",
+    "width": 168,
+    "height": 168
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

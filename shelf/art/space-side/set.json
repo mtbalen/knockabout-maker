@@ -1,0 +1,1872 @@
+{
+ "set": "space-side",
+ "title": "Space side-on",
+ "about": "Astronauts, aliens, robots, rockets and a base on a far planet",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "side",
+ "density": 4,
+ "items": [
+  {
+   "id": "astronaut",
+   "kind": "thing",
+   "name": "Astronaut",
+   "description": "An astronaut in a white suit with a ray",
+   "words": "hero spaceman spacewoman person player moon rocket",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "astronaut.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "astronaut-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "astronaut-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "astronaut-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "astronaut-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "astronaut-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    25,
+    61.75
+   ],
+   "body": [
+    14.25,
+    9.5,
+    21.5,
+    52.25
+   ]
+  },
+  {
+   "id": "space-pilot",
+   "kind": "thing",
+   "name": "Space pilot",
+   "description": "A pilot in a blue suit with a yellow helmet",
+   "words": "hero spaceman spacewoman person player captain",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "space-pilot.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "space-pilot-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-pilot-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Jump",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-pilot-jump.png",
+      "count": 3
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "space-pilot-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-pilot-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "platformWalker",
+    "cameraTarget"
+   ],
+   "anchor": [
+    24,
+    59.75
+   ],
+   "body": [
+    14.5,
+    9.75,
+    19.25,
+    50
+   ]
+  },
+  {
+   "id": "scientist",
+   "kind": "thing",
+   "name": "Scientist",
+   "description": "A scientist with grey hair, glasses and a white coat",
+   "words": "professor doctor person friend lab clever",
+   "group": "People",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "scientist.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 16,
+     "frames": {
+      "strip": "scientist-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "scientist-wave.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    16,
+    53.75
+   ],
+   "body": [
+    6,
+    5.75,
+    20,
+    48
+   ]
+  },
+  {
+   "id": "alien",
+   "kind": "thing",
+   "name": "Little alien",
+   "description": "A small green alien in a silver suit",
+   "words": "green martian space friend creature ufo",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "alien.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "alien-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Wave",
+     "fps": 8,
+     "frames": {
+      "strip": "alien-wave.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "alien-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "alien-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 46
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    46.5
+   ],
+   "body": [
+    17,
+    4.75,
+    14,
+    41.75
+   ]
+  },
+  {
+   "id": "alien-guard",
+   "kind": "thing",
+   "name": "Alien guard",
+   "description": "A big violet alien with horns and a ray",
+   "words": "monster enemy baddie space soldier strong",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "alien-guard.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "alien-guard-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "alien-guard-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "alien-guard-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "alien-guard-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    62
+   ],
+   "body": [
+    16.75,
+    5.5,
+    30.75,
+    56.5
+   ]
+  },
+  {
+   "id": "robot",
+   "kind": "thing",
+   "name": "Robot",
+   "description": "A friendly yellow robot",
+   "words": "machine friend helper android metal",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "robot.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "robot-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "robot-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "robot-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    43.5
+   ],
+   "body": [
+    17.5,
+    6,
+    17,
+    37.5
+   ]
+  },
+  {
+   "id": "robot-guard",
+   "kind": "thing",
+   "name": "Guard robot",
+   "description": "An angry red robot with claws",
+   "words": "machine enemy baddie android metal bad",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "robot-guard.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 18,
+     "frames": {
+      "strip": "robot-guard-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "robot-guard-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "robot-guard-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "robot-guard-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 60
+     }
+    }
+   ],
+   "anchor": [
+    26,
+    44.5
+   ],
+   "body": [
+    17,
+    6,
+    18.25,
+    38.5
+   ]
+  },
+  {
+   "id": "robot-boss",
+   "kind": "thing",
+   "name": "Giant robot",
+   "description": "A giant grey robot with rockets on its shoulders, for the end of a game",
+   "words": "machine enemy boss big monster mech metal",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "robot-boss.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 8,
+     "frames": {
+      "strip": "robot-boss-walk.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "robot-boss-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "robot-boss-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "robot-boss-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 50
+     }
+    }
+   ],
+   "anchor": [
+    50,
+    76.5
+   ],
+   "body": [
+    30.25,
+    7.75,
+    39.5,
+    68.75
+   ]
+  },
+  {
+   "id": "space-squid",
+   "kind": "thing",
+   "name": "Space jelly",
+   "description": "A pink alien with tentacles that floats",
+   "words": "jellyfish squid octopus monster enemy alien fly",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "space-squid.png",
+      "count": 6
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "space-squid-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-squid-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    17,
+    37.75
+   ],
+   "body": [
+    7,
+    1.75,
+    20,
+    36
+   ]
+  },
+  {
+   "id": "space-crab",
+   "kind": "thing",
+   "name": "Moon crab",
+   "description": "An orange crab with eyes on stalks",
+   "words": "monster enemy alien animal claws pinch",
+   "group": "Creatures",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "space-crab.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Walk",
+     "fps": 17,
+     "frames": {
+      "strip": "space-crab-walk.png",
+      "count": 8
+     }
+    },
+    {
+     "name": "Attack",
+     "fps": 12,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-crab-attack.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Hurt",
+     "fps": 8,
+     "frames": {
+      "strip": "space-crab-hurt.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Down",
+     "fps": 8,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-crab-down.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "platformWalker",
+     "settings": {
+      "controlledBy": "patrol",
+      "topSpeed": 40
+     }
+    }
+   ],
+   "anchor": [
+    24,
+    34.5
+   ],
+   "body": [
+    11,
+    14.5,
+    26,
+    20
+   ]
+  },
+  {
+   "id": "saucer",
+   "kind": "thing",
+   "name": "Alien in a saucer",
+   "description": "A flying saucer with a small alien on top",
+   "words": "ufo alien ship enemy spaceship fly",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "saucer.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 70,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    41,
+    22.75
+   ]
+  },
+  {
+   "id": "spaceship",
+   "kind": "thing",
+   "name": "Spaceship",
+   "description": "A small white spaceship with orange wings",
+   "words": "hero rocket fly ship player shoot fighter",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "spaceship.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover"
+    },
+    "cameraTarget"
+   ],
+   "anchor": [
+    41,
+    23.25
+   ],
+   "body": [
+    22,
+    5.25,
+    38,
+    18
+   ]
+  },
+  {
+   "id": "enemy-ship",
+   "kind": "thing",
+   "name": "Enemy ship",
+   "description": "A violet spaceship with wings bent forward",
+   "words": "baddie alien rocket fly ship shoot fighter",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "enemy-ship.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    23.5
+   ],
+   "body": [
+    22,
+    5.5,
+    38,
+    18
+   ]
+  },
+  {
+   "id": "star",
+   "kind": "thing",
+   "name": "Star",
+   "description": "A golden star, turning",
+   "words": "points gold collect shiny prize",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 9,
+     "frames": {
+      "strip": "star.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    14,
+    25.5
+   ],
+   "body": [
+    2,
+    2.5,
+    24,
+    23
+   ]
+  },
+  {
+   "id": "crystal",
+   "kind": "thing",
+   "name": "Space crystal",
+   "description": "A cluster of glowing blue crystals",
+   "words": "gem jewel stone blue treasure collect",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crystal.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    25.5
+   ],
+   "body": [
+    2.5,
+    2,
+    21.5,
+    23.5
+   ]
+  },
+  {
+   "id": "battery",
+   "kind": "thing",
+   "name": "Power cell",
+   "description": "A battery that is full of power",
+   "words": "energy power charge electric cell",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "battery.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    22.5
+   ],
+   "body": [
+    2,
+    2,
+    14,
+    20.5
+   ]
+  },
+  {
+   "id": "oxygen",
+   "kind": "thing",
+   "name": "Air tank",
+   "description": "A blue tank full of air",
+   "words": "oxygen breathe bottle life",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "oxygen.png"
+     ]
+    }
+   ],
+   "anchor": [
+    9,
+    25.5
+   ],
+   "body": [
+    2.5,
+    2.25,
+    13,
+    23.25
+   ]
+  },
+  {
+   "id": "fuel",
+   "kind": "thing",
+   "name": "Fuel can",
+   "description": "A red can of rocket fuel",
+   "words": "petrol gas energy power jerry can",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fuel.png"
+     ]
+    }
+   ],
+   "anchor": [
+    10,
+    25
+   ],
+   "body": [
+    2,
+    2.5,
+    16,
+    22.5
+   ]
+  },
+  {
+   "id": "gear",
+   "kind": "thing",
+   "name": "Cog",
+   "description": "A golden cog",
+   "words": "gear wheel machine part metal repair",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "gear.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    14,
+    26
+   ],
+   "body": [
+    2.25,
+    2.25,
+    23.5,
+    23.75
+   ]
+  },
+  {
+   "id": "key-card",
+   "kind": "thing",
+   "name": "Key card",
+   "description": "A blue card that opens doors",
+   "words": "pass open door unlock chip",
+   "group": "Pick-ups",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "key-card.png"
+     ]
+    }
+   ],
+   "anchor": [
+    13,
+    17.25
+   ],
+   "body": [
+    2,
+    2.25,
+    19.75,
+    15
+   ]
+  },
+  {
+   "id": "plasma",
+   "kind": "thing",
+   "name": "Fire bolt",
+   "description": "An orange ball of energy, flying",
+   "words": "shoot shot bullet energy enemy zap",
+   "group": "Shots and effects",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "plasma.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    11,
+    18.25
+   ],
+   "body": "round"
+  },
+  {
+   "id": "missile",
+   "kind": "thing",
+   "name": "Missile",
+   "description": "A small red and white rocket, flying",
+   "words": "shoot shot bomb rocket",
+   "group": "Shots and effects",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 12,
+     "frames": {
+      "strip": "missile.png",
+      "count": 2
+     }
+    }
+   ],
+   "traits": [
+    "projectile"
+   ],
+   "anchor": [
+    28,
+    16.25
+   ],
+   "body": [
+    10.75,
+    6.25,
+    24.5,
+    10
+   ]
+  },
+  {
+   "id": "cargo",
+   "kind": "thing",
+   "name": "Cargo box",
+   "description": "A red and white box of supplies",
+   "words": "crate block container push",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cargo.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    17,
+    35.5
+   ],
+   "body": [
+    2,
+    2.25,
+    30,
+    33.25
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "cargo-stack",
+   "kind": "thing",
+   "name": "Stack of cargo",
+   "description": "Boxes tied together",
+   "words": "crates blocks container pile",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cargo-stack.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    24,
+    50.75
+   ],
+   "body": [
+    2.5,
+    2,
+    43,
+    48.75
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "containers",
+   "kind": "thing",
+   "name": "Tanks",
+   "description": "Four big blue tanks",
+   "words": "container fuel barrel store",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "containers.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    33,
+    36
+   ],
+   "body": [
+    2.5,
+    2.25,
+    61,
+    33.75
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "metal-block",
+   "kind": "thing",
+   "name": "Metal block",
+   "description": "A square block of steel with bolts",
+   "words": "wall cube floor platform spaceship",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "metal-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    19,
+    40
+   ],
+   "body": [
+    2.5,
+    2.5,
+    33,
+    37.5
+   ]
+  },
+  {
+   "id": "hazard-block",
+   "kind": "thing",
+   "name": "Barrier",
+   "description": "A low barrier with yellow and black stripes",
+   "words": "wall fence stop warning",
+   "group": "Ground and blocks",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hazard-block.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    24.25
+   ],
+   "body": [
+    2.5,
+    2.25,
+    41,
+    22
+   ]
+  },
+  {
+   "id": "space-door",
+   "kind": "thing",
+   "name": "Sliding door",
+   "description": "A steel door that slides open",
+   "words": "open close enter gate spaceship way in",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "space-door.png"
+     ]
+    },
+    {
+     "name": "Opens",
+     "fps": 10,
+     "repeats": "once",
+     "frames": {
+      "strip": "space-door-opens.png",
+      "count": 4
+     }
+    },
+    {
+     "name": "Open",
+     "letsThrough": true,
+     "frames": [
+      "space-door-open.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    26,
+    67
+   ],
+   "body": [
+    2.5,
+    2,
+    47,
+    65
+   ]
+  },
+  {
+   "id": "laser-gate",
+   "kind": "thing",
+   "name": "Laser fence",
+   "description": "Two posts with rays of light between them, on or off",
+   "words": "danger trap beam electric fence hurt",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "laser-gate.png",
+      "count": 2
+     }
+    },
+    {
+     "name": "Off",
+     "letsThrough": true,
+     "frames": [
+      "laser-gate-off.png"
+     ]
+    }
+   ],
+   "anchor": [
+    29,
+    41.25
+   ],
+   "body": [
+    2.5,
+    2,
+    53,
+    39.25
+   ]
+  },
+  {
+   "id": "mine",
+   "kind": "thing",
+   "name": "Space mine",
+   "description": "A round bomb with spikes and a red light",
+   "words": "danger bomb trap explode spikes",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 3,
+     "frames": {
+      "strip": "mine.png",
+      "count": 2
+     }
+    }
+   ],
+   "anchor": [
+    15,
+    28
+   ],
+   "body": "round"
+  },
+  {
+   "id": "steam-vent",
+   "kind": "thing",
+   "name": "Steam vent",
+   "description": "A crack in the ground with hot steam",
+   "words": "danger hot volcano smoke crater",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "steam-vent.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    47
+   ],
+   "body": [
+    8.75,
+    21,
+    18.5,
+    26
+   ]
+  },
+  {
+   "id": "moon-rock",
+   "kind": "thing",
+   "name": "Moon rock",
+   "description": "A grey rock with craters",
+   "words": "stone boulder asteroid",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "moon-rock.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    29.5
+   ],
+   "body": [
+    2.5,
+    2,
+    34.75,
+    27.5
+   ]
+  },
+  {
+   "id": "red-rocks",
+   "kind": "thing",
+   "name": "Red rocks",
+   "description": "Orange-red rocks from a far planet",
+   "words": "stone boulder mars mountain",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "red-rocks.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    32,
+    27.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    59,
+    25
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "asteroid",
+   "kind": "thing",
+   "name": "Orange asteroid",
+   "description": "A rock that tumbles through space",
+   "words": "meteor stone rock danger fall",
+   "group": "Dangers",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "asteroid.png",
+      "count": 8
+     }
+    }
+   ],
+   "anchor": [
+    18,
+    31.75
+   ],
+   "body": "round"
+  },
+  {
+   "id": "base",
+   "kind": "thing",
+   "name": "Space base",
+   "description": "A white base with yellow windows",
+   "words": "house building station moon home",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "base.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    65,
+    81.75
+   ],
+   "body": [
+    2,
+    2,
+    126,
+    79.75
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "base-hangar",
+   "kind": "thing",
+   "name": "Garage",
+   "description": "A white building with a ramp",
+   "words": "base building station hangar moon",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "base-hangar.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    63,
+    85.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    121,
+    83
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "tunnel",
+   "kind": "thing",
+   "name": "Tunnel",
+   "description": "A white tube between two buildings",
+   "words": "base corridor station tube",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tunnel.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    53,
+    37.75
+   ],
+   "body": [
+    2.5,
+    2.75,
+    101,
+    35
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "lander",
+   "kind": "thing",
+   "name": "Moon lander",
+   "description": "A white landing craft with a golden dome",
+   "words": "spaceship rocket ship moon goal",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "lander.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    35,
+    60.25
+   ],
+   "body": [
+    2,
+    2,
+    66,
+    58.25
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "rover",
+   "kind": "thing",
+   "name": "Moon car",
+   "description": "A white car with big wheels",
+   "words": "rover truck drive vehicle moon",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rover.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    30,
+    41.5
+   ],
+   "body": [
+    2.5,
+    2.25,
+    55,
+    39.25
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "solar-panel",
+   "kind": "thing",
+   "name": "Solar panel",
+   "description": "A blue panel that makes power from the sun",
+   "words": "electric energy sun power",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "solar-panel.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    23,
+    21.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    41,
+    19
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "wind-turbine",
+   "kind": "thing",
+   "name": "Wind machine",
+   "description": "A small machine that makes power from wind",
+   "words": "turbine energy power electric",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "wind-turbine.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    47.5
+   ],
+   "body": [
+    2.25,
+    2.75,
+    35.5,
+    44.75
+   ],
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "landing-light",
+   "kind": "thing",
+   "name": "Landing light",
+   "description": "A post with four lamps",
+   "words": "lamp light",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "landing-light.png"
+     ]
+    }
+   ],
+   "anchor": [
+    14,
+    39.5
+   ],
+   "body": "none",
+   "from": [
+    "kaykit-space-base-bits"
+   ]
+  },
+  {
+   "id": "dish",
+   "kind": "thing",
+   "name": "Radio dish",
+   "description": "A big white dish that listens to the stars",
+   "words": "antenna radar satellite signal",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "dish.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    15,
+    54.5
+   ],
+   "body": [
+    2.5,
+    2.5,
+    36,
+    52
+   ]
+  },
+  {
+   "id": "computer",
+   "kind": "thing",
+   "name": "Computer desk",
+   "description": "A desk with a screen, buttons and lights",
+   "words": "console control machine screen buttons",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "computer.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    22,
+    44.5
+   ],
+   "body": [
+    2,
+    2,
+    40,
+    42.5
+   ]
+  },
+  {
+   "id": "crystals-big",
+   "kind": "thing",
+   "name": "Giant crystals",
+   "description": "Violet crystals taller than you",
+   "words": "gem cave stone purple rock glow",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "crystals-big.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    28,
+    61.75
+   ],
+   "body": [
+    2.5,
+    2,
+    47.5,
+    59.75
+   ]
+  },
+  {
+   "id": "alien-plant",
+   "kind": "thing",
+   "name": "Alien plant",
+   "description": "A strange plant with a glowing bulb",
+   "words": "flower tree space weird jungle",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "alien-plant.png"
+     ]
+    }
+   ],
+   "anchor": [
+    19,
+    54.25
+   ],
+   "body": "none"
+  },
+  {
+   "id": "mushroom-tree",
+   "kind": "thing",
+   "name": "Mushroom tree",
+   "description": "A tall pink mushroom from a far planet",
+   "words": "alien plant tree toadstool space",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mushroom-tree.png"
+     ]
+    }
+   ],
+   "anchor": [
+    27,
+    66
+   ],
+   "body": "none"
+  },
+  {
+   "id": "teleporter",
+   "kind": "thing",
+   "name": "Teleporter",
+   "description": "A round plate with rings of light",
+   "words": "goal beam portal travel exit finish magic",
+   "group": "Machines",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 10,
+     "frames": {
+      "strip": "teleporter.png",
+      "count": 6
+     }
+    }
+   ],
+   "anchor": [
+    23,
+    54
+   ],
+   "body": "none"
+  },
+  {
+   "id": "rocket",
+   "kind": "thing",
+   "name": "Rocket",
+   "description": "A tall white and red rocket, waiting or lifting off",
+   "words": "goal spaceship fly moon launch finish ship",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rocket.png"
+     ]
+    },
+    {
+     "name": "Fly",
+     "fps": 12,
+     "frames": {
+      "strip": "rocket-fly.png",
+      "count": 4
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    28,
+    102
+   ],
+   "body": [
+    2.75,
+    2,
+    50.5,
+    100
+   ]
+  },
+  {
+   "id": "space-flag",
+   "kind": "thing",
+   "name": "Moon flag",
+   "description": "An orange flag with a star",
+   "words": "goal finish end win level",
+   "group": "Buttons and signs",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 7,
+     "frames": {
+      "strip": "space-flag.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    9,
+    63.5
+   ],
+   "body": [
+    2.5,
+    2.75,
+    33,
+    60.75
+   ]
+  }
+ ]
+}

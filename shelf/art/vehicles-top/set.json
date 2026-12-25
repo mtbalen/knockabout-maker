@@ -1,0 +1,1843 @@
+{
+ "set": "vehicles-top",
+ "title": "Vehicles from above",
+ "about": "Cars, trucks, diggers, trains, boats and aircraft",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "top",
+ "density": 4,
+ "items": [
+  {
+   "id": "car-red",
+   "kind": "thing",
+   "name": "Red car",
+   "description": "A small red car",
+   "words": "vehicle car auto automobile drive road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "car-red.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "car-red-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 220
+     }
+    }
+   ],
+   "anchor": [
+    38,
+    44
+   ],
+   "body": [
+    20.75,
+    30.75,
+    34.5,
+    25.25
+   ],
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "car-blue",
+   "kind": "thing",
+   "name": "Blue car",
+   "description": "A blue car",
+   "words": "vehicle car auto automobile drive road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "car-blue.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "car-blue-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 120,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    43
+   ],
+   "body": [
+    25.5,
+    30.25,
+    33,
+    24.25
+   ],
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "car-green",
+   "kind": "thing",
+   "name": "Green car",
+   "description": "A long green car",
+   "words": "vehicle car auto automobile estate road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "car-green.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "car-green-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 100,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    43,
+    47
+   ],
+   "body": [
+    26.25,
+    34,
+    33.5,
+    24.75
+   ],
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "taxi",
+   "kind": "thing",
+   "name": "Taxi",
+   "description": "A yellow taxi",
+   "words": "vehicle cab car road city",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "taxi.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "taxi-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 130,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    43
+   ],
+   "body": [
+    25.5,
+    30.25,
+    33,
+    24.25
+   ],
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "police-car",
+   "kind": "thing",
+   "name": "Police car",
+   "description": "A black and white police car",
+   "words": "vehicle car cop chase road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "police-car.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "police-car-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 240
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    43
+   ],
+   "body": [
+    25.5,
+    30.25,
+    33,
+    24.25
+   ],
+   "from": [
+    "kaykit-city-builder-bits"
+   ]
+  },
+  {
+   "id": "racing-car",
+   "kind": "thing",
+   "name": "Racing car",
+   "description": "A low racing car with big wheels",
+   "words": "vehicle car race fast speed track",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "racing-car.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "racing-car-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 320
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    44
+   ],
+   "body": [
+    24,
+    31,
+    34,
+    25
+   ]
+  },
+  {
+   "id": "pick-up",
+   "kind": "thing",
+   "name": "Pick-up truck",
+   "description": "An orange pick-up truck",
+   "words": "vehicle truck car farm load",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "pick-up.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "pick-up-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 200
+     }
+    }
+   ],
+   "anchor": [
+    44,
+    53
+   ],
+   "body": [
+    23.25,
+    37,
+    41.5,
+    30.5
+   ],
+   "from": [
+    "kenney-starter-kit-racing"
+   ]
+  },
+  {
+   "id": "motorbike",
+   "kind": "thing",
+   "name": "Motorbike",
+   "description": "A green motorbike",
+   "words": "vehicle motorcycle bike fast road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "motorbike.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "motorbike-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 260
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    35
+   ],
+   "body": [
+    19,
+    25.75,
+    24,
+    17.5
+   ],
+   "from": [
+    "kenney-starter-kit-racing"
+   ]
+  },
+  {
+   "id": "van",
+   "kind": "thing",
+   "name": "Van",
+   "description": "A blue van with a white stripe",
+   "words": "vehicle delivery car parcel transport road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "van.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "van-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 210
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    51
+   ],
+   "body": [
+    27.25,
+    39.75,
+    29.5,
+    21.75
+   ]
+  },
+  {
+   "id": "ambulance",
+   "kind": "thing",
+   "name": "Ambulance",
+   "description": "A white ambulance with a siren",
+   "words": "vehicle hospital doctor rescue emergency",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "ambulance.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "ambulance-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 230
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    54
+   ],
+   "body": [
+    27.25,
+    42.75,
+    29.5,
+    21.75
+   ]
+  },
+  {
+   "id": "fire-engine",
+   "kind": "thing",
+   "name": "Fire engine",
+   "description": "A red fire engine with a ladder",
+   "words": "vehicle fire truck brigade rescue emergency",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "fire-engine.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "fire-engine-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 210
+     }
+    }
+   ],
+   "anchor": [
+    52,
+    60
+   ],
+   "body": [
+    36.25,
+    48,
+    31.25,
+    23
+   ]
+  },
+  {
+   "id": "bus",
+   "kind": "thing",
+   "name": "Bus",
+   "description": "A yellow bus",
+   "words": "vehicle school city passengers road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "bus.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "bus-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 100,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    50,
+    64
+   ],
+   "body": [
+    34.25,
+    52,
+    31.25,
+    23
+   ]
+  },
+  {
+   "id": "lorry",
+   "kind": "thing",
+   "name": "Lorry",
+   "description": "A big lorry with a blue container",
+   "words": "vehicle truck load transport freight road",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "lorry.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "lorry-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 90,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    57,
+    75
+   ],
+   "body": [
+    41.25,
+    63,
+    31.25,
+    23
+   ]
+  },
+  {
+   "id": "tractor",
+   "kind": "thing",
+   "name": "Tractor",
+   "description": "A green tractor with big back wheels",
+   "words": "vehicle farm farmer field plough",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "tractor.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "tractor-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 120
+     }
+    }
+   ],
+   "anchor": [
+    32,
+    52
+   ],
+   "body": [
+    13.5,
+    37.75,
+    36.75,
+    27
+   ]
+  },
+  {
+   "id": "digger",
+   "kind": "thing",
+   "name": "Digger",
+   "description": "A yellow digger with a long arm",
+   "words": "vehicle excavator building site dig construction",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "digger.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "digger-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Digs",
+     "fps": 6,
+     "facings": {
+      "sheet": "digger-digs.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 80
+     }
+    }
+   ],
+   "anchor": [
+    29,
+    65
+   ],
+   "body": [
+    10,
+    50.25,
+    38.25,
+    28
+   ]
+  },
+  {
+   "id": "tank",
+   "kind": "thing",
+   "name": "Toy tank",
+   "description": "A round green toy tank",
+   "words": "vehicle army battle shoot turret enemy",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "tank.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "tank-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Shoots",
+     "fps": 12,
+     "repeats": "once",
+     "facings": {
+      "sheet": "tank-shoots.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 110
+     }
+    }
+   ],
+   "anchor": [
+    33,
+    53
+   ],
+   "body": [
+    12.25,
+    37,
+    41.5,
+    30.5
+   ]
+  },
+  {
+   "id": "go-kart",
+   "kind": "thing",
+   "name": "Go-kart",
+   "description": "A blue go-kart with a driver",
+   "words": "vehicle race car fun driver track",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "go-kart.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "go-kart-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 260
+     }
+    }
+   ],
+   "anchor": [
+    25,
+    37
+   ],
+   "body": [
+    11.75,
+    26.75,
+    26.75,
+    19.5
+   ]
+  },
+  {
+   "id": "engine",
+   "kind": "thing",
+   "name": "Steam engine",
+   "description": "A black and red steam engine",
+   "words": "vehicle train railway locomotive rails puff",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "engine.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "engine-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 110,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    40,
+    62
+   ],
+   "body": [
+    25.75,
+    51,
+    28.5,
+    21
+   ]
+  },
+  {
+   "id": "carriage",
+   "kind": "thing",
+   "name": "Railway carriage",
+   "description": "A red and cream railway carriage",
+   "words": "vehicle train wagon railway passengers",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "carriage.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "carriage-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 110,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    46,
+    62
+   ],
+   "body": [
+    32.75,
+    51.75,
+    26.75,
+    19.5
+   ]
+  },
+  {
+   "id": "goods-wagon",
+   "kind": "thing",
+   "name": "Coal wagon",
+   "description": "An open wagon full of coal",
+   "words": "vehicle train railway goods coal mine",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "goods-wagon.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 10,
+     "facings": {
+      "sheet": "goods-wagon-drives.png",
+      "columns": 2,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 110,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    42
+   ],
+   "body": [
+    19.5,
+    33.25,
+    23,
+    17
+   ]
+  },
+  {
+   "id": "sailing-boat",
+   "kind": "thing",
+   "name": "Sailing boat",
+   "description": "A sailing boat with a white sail",
+   "words": "vehicle boat ship sail sea wind",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "sailing-boat.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "sailing-boat-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 120
+     }
+    }
+   ],
+   "anchor": [
+    35,
+    56
+   ],
+   "body": [
+    24.75,
+    48,
+    20.75,
+    15.25
+   ]
+  },
+  {
+   "id": "rowing-boat",
+   "kind": "thing",
+   "name": "Rowing boat",
+   "description": "A small wooden rowing boat with oars",
+   "words": "vehicle boat oars paddle river lake",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "rowing-boat.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "rowing-boat-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 90
+     }
+    }
+   ],
+   "anchor": [
+    39,
+    36
+   ],
+   "body": [
+    14.75,
+    17.25,
+    48.5,
+    35.75
+   ]
+  },
+  {
+   "id": "raft",
+   "kind": "thing",
+   "name": "Raft",
+   "description": "A raft of logs with a small sail",
+   "words": "vehicle boat logs wood island sea",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "raft.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "raft-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 70
+     }
+    }
+   ],
+   "anchor": [
+    31,
+    42
+   ],
+   "body": [
+    9.5,
+    25.25,
+    43.25,
+    31.75
+   ]
+  },
+  {
+   "id": "motor-boat",
+   "kind": "thing",
+   "name": "Motor boat",
+   "description": "A fast red and white motor boat",
+   "words": "vehicle speedboat ship sea fast",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "motor-boat.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "motor-boat-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 230
+     }
+    }
+   ],
+   "anchor": [
+    41,
+    43
+   ],
+   "body": [
+    29.75,
+    34.25,
+    22.5,
+    16.5
+   ]
+  },
+  {
+   "id": "steamer",
+   "kind": "thing",
+   "name": "Steamer",
+   "description": "A big ship with a red funnel",
+   "words": "vehicle ship boat cruise ferry captain sea",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "steamer.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "steamer-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 50,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    57,
+    59
+   ],
+   "body": [
+    44,
+    49,
+    26.25,
+    19.25
+   ]
+  },
+  {
+   "id": "submarine",
+   "kind": "thing",
+   "name": "Submarine",
+   "description": "A yellow submarine with round windows",
+   "words": "vehicle underwater sea dive boat",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "submarine.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    },
+    {
+     "name": "Drives",
+     "fps": 6,
+     "facings": {
+      "sheet": "submarine-drives.png",
+      "columns": 4,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 110
+     }
+    }
+   ],
+   "anchor": [
+    45,
+    51
+   ],
+   "body": [
+    32,
+    41,
+    25.75,
+    19
+   ]
+  },
+  {
+   "id": "aeroplane",
+   "kind": "thing",
+   "name": "Aeroplane",
+   "description": "A small red aeroplane with a propeller",
+   "words": "vehicle plane airplane fly sky pilot",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 16,
+     "facings": {
+      "sheet": "aeroplane.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 260
+     }
+    }
+   ],
+   "anchor": [
+    44,
+    53
+   ],
+   "body": [
+    12.25,
+    28.5,
+    63.5,
+    46.75
+   ]
+  },
+  {
+   "id": "airliner",
+   "kind": "thing",
+   "name": "Airliner",
+   "description": "A big white passenger aeroplane",
+   "words": "vehicle plane airplane fly sky holiday airport",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "facings": {
+      "sheet": "airliner.png",
+      "columns": 1,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 140,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    59,
+    82
+   ],
+   "body": [
+    14.25,
+    47.5,
+    89.75,
+    66
+   ]
+  },
+  {
+   "id": "helicopter",
+   "kind": "thing",
+   "name": "Helicopter",
+   "description": "A blue helicopter",
+   "words": "vehicle chopper fly sky rescue pilot",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 16,
+     "facings": {
+      "sheet": "helicopter.png",
+      "columns": 3,
+      "rows": 3,
+      "order": [
+       0,
+       1,
+       {
+        "mirrorOf": 0
+       },
+       2
+      ]
+     }
+    }
+   ],
+   "traits": [
+    {
+     "type": "topDownMover",
+     "settings": {
+      "topSpeed": 170
+     }
+    }
+   ],
+   "anchor": [
+    52,
+    65
+   ],
+   "body": [
+    39,
+    55,
+    26.25,
+    19.25
+   ]
+  },
+  {
+   "id": "hot-air-balloon",
+   "kind": "thing",
+   "name": "Hot-air balloon",
+   "description": "A striped balloon with a basket",
+   "words": "vehicle fly sky float travel",
+   "group": "Vehicles",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hot-air-balloon.png"
+     ]
+    }
+   ],
+   "traits": [
+    {
+     "type": "bouncer",
+     "settings": {
+      "speed": 40,
+      "startAngle": 0,
+      "avoidFlatAngles": false
+     }
+    }
+   ],
+   "anchor": [
+    30,
+    76
+   ],
+   "body": [
+    25.75,
+    72.75,
+    8.5,
+    6.5
+   ]
+  }
+ ]
+}

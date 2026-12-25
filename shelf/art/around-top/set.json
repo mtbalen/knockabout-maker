@@ -1,0 +1,108 @@
+{
+  "set": "around-top",
+  "title": "All around from above",
+  "about": "What one sees beyond the edge of the ground: sea, forest, desert, snow, space and a city at night",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "top",
+  "density": 2,
+  "items": [
+    {
+      "id": "sea",
+      "kind": "backdrop",
+      "name": "Sea all around",
+      "description": "Deep blue water with small waves, for around an island",
+      "words": "ocean water waves blue island ship",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#2f5f86",
+      "layers": [
+        {
+          "file": "sea.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "kind": "backdrop",
+      "name": "Forest all around",
+      "description": "The tops of dark trees, for around a clearing",
+      "words": "wood trees woods green jungle dark",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#23443f",
+      "layers": [
+        {
+          "file": "forest.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "desert",
+      "kind": "backdrop",
+      "name": "Desert all around",
+      "description": "Wide dunes with a few cactuses and rocks",
+      "words": "sand dunes hot dry cactus egypt west",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#b18c5d",
+      "layers": [
+        {
+          "file": "desert.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "kind": "backdrop",
+      "name": "Snow all around",
+      "description": "White hills with dark firs, far and quiet",
+      "words": "winter ice cold white christmas mountain",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#93adc2",
+      "layers": [
+        {
+          "file": "snow.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "kind": "backdrop",
+      "name": "Space all around",
+      "description": "Dark sky with stars, mist and small planets, for around a space station",
+      "words": "stars planets galaxy sky night universe",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#1b1d38",
+      "layers": [
+        {
+          "file": "space.png",
+          "follows": 0.2
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "kind": "backdrop",
+      "name": "City at night",
+      "description": "Dark roofs and lit windows of a big town",
+      "words": "town night houses lights street skyscraper",
+      "group": "Backdrops",
+      "size": [640, 360],
+      "colour": "#23264a",
+      "layers": [
+        {
+          "file": "city.png",
+          "follows": 0.5
+        }
+      ],
+      "from": ["kaykit-city-builder-bits"]
+    }
+  ]
+}

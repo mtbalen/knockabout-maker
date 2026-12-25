@@ -1,0 +1,19 @@
+{
+  "name": "@knockabout/exporter",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./parts": "./src/parts.ts",
+    "./words": "./src/words.ts",
+    "./build": "./build/index.ts"
+  },
+  "dependencies": {
+    "@knockabout/format": "0.0.0",
+    "@knockabout/model": "0.0.0",
+    "@knockabout/player": "0.0.0",
+    "@knockabout/runtime": "0.0.0"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 24,
+      "y": 50
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -38,
+      "w": 28,
+      "h": 38
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 200,
+            "h": 208
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pip-stand.png",
+    "sha256": "a28c4a699bb9431b8e049ee937246b2ff831619fc6341b8d8a66ce1f1def578c",
+    "width": 600,
+    "height": 208
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

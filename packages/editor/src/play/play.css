@@ -1,0 +1,82 @@
+/* As large as the Stage, whose place it takes: a heading of 44 px, and the rest is picture. */
+.play-pane {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: var(--floor);
+}
+.play-pane .play-phase {
+  min-width: 74px;
+}
+.play-pane .play-phase.running {
+  padding: 0 8px;
+  background: var(--live);
+  color: var(--on-live);
+}
+.play-pane .play-game {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+/* The rectangle that the Stage gives to the camera's frame with Fit: 12 px of floor round it, and in the middle. So
+   nothing moves or grows when Play starts. `--wide` is the picture's width over its height. */
+.play-pane .play-home {
+  position: absolute;
+  inset: 12px;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+.play-pane iframe,
+.play-pane .play-still {
+  grid-area: 1 / 1;
+  width: min(100cqw, 100cqh * var(--wide));
+  height: min(100cqh, 100cqw / var(--wide));
+  border: 0;
+}
+.play-pane .play-still {
+  z-index: 1;
+  pointer-events: none;
+}
+.play-still canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.play-pane iframe {
+  background: #000;
+}
+.play-pane iframe:focus {
+  outline: 3px solid var(--when);
+  outline-offset: 0;
+}
+.play-pane .play-says {
+  position: absolute;
+  inset: 0 0 auto;
+}
+/* What does not fit is left out, from the end. */
+.play-pane .play-figures {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  min-width: 0;
+  height: 1.4em;
+  margin: 0 0 0 6px;
+  overflow: hidden;
+  font-size: var(--size-text);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+/* In the floor below the picture, never over it. */
+.play-pane .play-under {
+  position: absolute;
+  inset: auto 12px 0;
+  height: 12px;
+  margin: 0;
+  font-size: var(--size-least);
+  line-height: 12px;
+  white-space: nowrap;
+}

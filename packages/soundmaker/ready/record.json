@@ -1,0 +1,137 @@
+{
+  "licence": "CC0-1.0",
+  "evidence": "Made for Knockabout by packages/soundmaker, from the recipes in src/ready-sounds.ts. No recording or outside preset was used.",
+  "heard": "Door and Splash are game sounds that the owner approved on 24 December 2026. Nobody has listened to the others yet: they were only measured.",
+  "items": [
+    {
+      "id": "pick-up",
+      "name": "Pick up",
+      "sha256": "c0a56b094046dc693a6084f2635747daf2a5d52f92d07fde5b2d62959007f027",
+      "bytes": 23370,
+      "seconds": 0.264,
+      "peakDbfs": -6.3,
+      "loudnessLufs": -16,
+      "centreHertz": 1065
+    },
+    {
+      "id": "jump",
+      "name": "Jump",
+      "sha256": "a77eacdf16d07795f40d71bdbe6c6fbedf3724438f46d49b519b63cce2848c1f",
+      "bytes": 19010,
+      "seconds": 0.215,
+      "peakDbfs": -3.5,
+      "loudnessLufs": -16,
+      "centreHertz": 394
+    },
+    {
+      "id": "land",
+      "name": "Land",
+      "sha256": "9e0ae4547604b3103ccce69fdd7e46861a07ff691519de2e87f36b5fa412be12",
+      "bytes": 9506,
+      "seconds": 0.107,
+      "peakDbfs": -3,
+      "loudnessLufs": -20.3,
+      "centreHertz": 185
+    },
+    {
+      "id": "hit",
+      "name": "Hit",
+      "sha256": "5a3ccf7967fb82b47344868a4db7900cef0bb463b8caf66f924b4aedb2212e6d",
+      "bytes": 12552,
+      "seconds": 0.142,
+      "peakDbfs": -3,
+      "loudnessLufs": -19.6,
+      "centreHertz": 261
+    },
+    {
+      "id": "zap",
+      "name": "Zap",
+      "sha256": "eff91eed92b11f2953c1b7f7a2ecc9fe0af1324589cfa70762a7d3bb0daf455a",
+      "bytes": 17026,
+      "seconds": 0.193,
+      "peakDbfs": -3,
+      "loudnessLufs": -16.2,
+      "centreHertz": 1898
+    },
+    {
+      "id": "door",
+      "name": "Door",
+      "sha256": "d2e5e2ccdda0c798c27aa8d98886a5bc9b416c50315672fa5aab7f9241295cac",
+      "bytes": 70658,
+      "seconds": 0.801,
+      "peakDbfs": -3,
+      "loudnessLufs": -17,
+      "centreHertz": 753
+    },
+    {
+      "id": "win",
+      "name": "Win",
+      "sha256": "49c4f60e5058941430307ecdb08b5eb5af5591f97a00a57345f568a515bf4277",
+      "bytes": 71156,
+      "seconds": 0.806,
+      "peakDbfs": -11,
+      "loudnessLufs": -16,
+      "centreHertz": 576
+    },
+    {
+      "id": "lose",
+      "name": "Lose",
+      "sha256": "96ca84060fb88ad03f06bd519f4c44325393cca3004a7eece87cfbf15c02bf56",
+      "bytes": 69698,
+      "seconds": 0.79,
+      "peakDbfs": -13.4,
+      "loudnessLufs": -16,
+      "centreHertz": 517
+    },
+    {
+      "id": "click",
+      "name": "Click",
+      "sha256": "dad93b07f30a048a54aaa0bf5fdcd9fcfe914ec18bb27d8d7b4018a0abf216ff",
+      "bytes": 3796,
+      "seconds": 0.043,
+      "peakDbfs": -3,
+      "loudnessLufs": -24.6,
+      "centreHertz": 1110
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "sha256": "726bf0f3690846a2a4d3ad64503b83472b0b788f57f0892f2754e7179e5688f4",
+      "bytes": 52558,
+      "seconds": 0.595,
+      "peakDbfs": -3,
+      "loudnessLufs": -16,
+      "centreHertz": 1836
+    },
+    {
+      "id": "whoosh",
+      "name": "Whoosh",
+      "sha256": "0016537f30490b6a7e8e6625b45a5b5f2091912d5f64d79a89f3578c8b6c3bd8",
+      "bytes": 30046,
+      "seconds": 0.34,
+      "peakDbfs": -3,
+      "loudnessLufs": -16,
+      "centreHertz": 1534
+    },
+    {
+      "id": "pop",
+      "name": "Pop",
+      "sha256": "5a808b91cc7f68f821a57b46a1b8b2db31ac36d04faa6bb794fae0fdc604458a",
+      "bytes": 6236,
+      "seconds": 0.07,
+      "peakDbfs": -3,
+      "loudnessLufs": -19.1,
+      "centreHertz": 676
+    },
+    {
+      "id": "boom",
+      "name": "Boom",
+      "sha256": "0e7552eecbc0ff1cbb7c04ad5b1e5a6220220e9d2b19d84b7677138a2b22364a",
+      "bytes": 69452,
+      "seconds": 0.787,
+      "peakDbfs": -3,
+      "loudnessLufs": -16,
+      "centreHertz": 1137
+    }
+  ]
+}

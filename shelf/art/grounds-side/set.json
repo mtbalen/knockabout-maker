@@ -1,0 +1,390 @@
+{
+  "set": "grounds-side",
+  "title": "Grounds and skies from the side",
+  "about": "Ground to walk on and a sky behind it, for many kinds of places",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "side",
+  "density": 4,
+  "items": [
+    {
+      "id": "grassy-ground",
+      "kind": "tiles",
+      "name": "Grassy ground",
+      "description": "Brown earth under thick green turf with a few flowers, and a sod to jump on",
+      "words": "grass meadow field farm village forest green platform floor earth dirt soil",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "grassy-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "castle-hall-walls",
+      "kind": "tiles",
+      "name": "Castle hall walls",
+      "description": "Large grey blocks under a floor of flagstones, with oak beams to jump on",
+      "words": "castle stone wall brick inside room floor dungeon knight tower platform",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "castle-hall-walls.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "desert-ground",
+      "kind": "tiles",
+      "name": "Desert ground",
+      "description": "Banded orange earth under pale sand, with slabs of rock to jump on",
+      "words": "sand dune dry hot west pyramid platform floor",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "desert-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "jungle-ground",
+      "kind": "tiles",
+      "name": "Jungle ground",
+      "description": "Dark earth under broad leaves and moss, with a fallen trunk to jump on",
+      "words": "forest rainforest leaves green tropical dinosaur platform floor",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "jungle-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "moon-ground",
+      "kind": "tiles",
+      "name": "Moon ground",
+      "description": "Grey rock with pits under pale dust, and shelves of rock to jump on",
+      "words": "space planet crater dust alien rocket astronaut platform floor",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "moon-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "sunny-meadows",
+      "kind": "backdrop",
+      "name": "Sunny meadows",
+      "description": "Soft green fields with hedges and round trees under a light blue sky",
+      "words": "grass field farm village sky hills summer countryside background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#b6dff1",
+      "layers": [
+        {
+          "file": "sunny-meadows-1.png",
+          "follows": 0
+        },
+        {
+          "file": "sunny-meadows-2.png",
+          "follows": 0.12
+        },
+        {
+          "file": "sunny-meadows-3.png",
+          "follows": 0.3
+        },
+        {
+          "file": "sunny-meadows-4.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "great-hall",
+      "kind": "backdrop",
+      "name": "Great hall",
+      "description": "Tall open arches with plain hangings, and a far keep in the evening light",
+      "words": "castle inside room knight king palace arches background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#c9b0cd",
+      "layers": [
+        {
+          "file": "great-hall-1.png",
+          "follows": 0
+        },
+        {
+          "file": "great-hall-2.png",
+          "follows": 0.1
+        },
+        {
+          "file": "great-hall-3.png",
+          "follows": 0.4
+        }
+      ]
+    },
+    {
+      "id": "far-keep",
+      "kind": "backdrop",
+      "name": "Far keep",
+      "description": "A round keep, a long house and a bridge on a hill in the evening light",
+      "words": "castle tower knight fairy tale evening hills background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#c9b0cd",
+      "layers": [
+        {
+          "file": "far-keep-1.png",
+          "follows": 0
+        },
+        {
+          "file": "far-keep-2.png",
+          "follows": 0.12
+        },
+        {
+          "file": "far-keep-3.png",
+          "follows": 0.4
+        }
+      ]
+    },
+    {
+      "id": "hot-desert",
+      "kind": "backdrop",
+      "name": "Hot desert",
+      "description": "Pale dunes and table mountains under a bright sky",
+      "words": "sand dunes dry sun west pyramid background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#d8e9e4",
+      "layers": [
+        {
+          "file": "hot-desert-1.png",
+          "follows": 0
+        },
+        {
+          "file": "hot-desert-2.png",
+          "follows": 0.12
+        },
+        {
+          "file": "hot-desert-3.png",
+          "follows": 0.3
+        },
+        {
+          "file": "hot-desert-4.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "misty-jungle",
+      "kind": "backdrop",
+      "name": "Misty jungle",
+      "description": "Tree tops in pale mist, lianas and large leaves",
+      "words": "forest rainforest green tropical dinosaur background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#cdead6",
+      "layers": [
+        {
+          "file": "misty-jungle-1.png",
+          "follows": 0
+        },
+        {
+          "file": "misty-jungle-2.png",
+          "follows": 0.12
+        },
+        {
+          "file": "misty-jungle-3.png",
+          "follows": 0.3
+        },
+        {
+          "file": "misty-jungle-4.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "moon-valley",
+      "kind": "backdrop",
+      "name": "Moon valley",
+      "description": "Grey hills and craters under stars and a planet with a ring",
+      "words": "space night stars planet alien rocket background",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#282b4f",
+      "layers": [
+        {
+          "file": "moon-valley-1.png",
+          "follows": 0
+        },
+        {
+          "file": "moon-valley-2.png",
+          "follows": 0.12
+        },
+        {
+          "file": "moon-valley-3.png",
+          "follows": 0.35
+        }
+      ]
+    }
+  ]
+}

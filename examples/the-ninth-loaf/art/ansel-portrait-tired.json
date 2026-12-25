@@ -1,0 +1,91 @@
+{
+  "id": "ansel-portrait-tired",
+  "thing": "Ansel",
+  "look": {
+    "name": "portrait tired",
+    "madeFor": "flat",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 0,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "ansel-portrait-tired.webp",
+    "bytes": 16616,
+    "sha256": "97edbbfaff1bb4b2ddb2b2da02c833069b955d77be4d0948b858e784aa028807",
+    "width": 256,
+    "height": 256,
+    "drawnAs": {
+      "file": "ansel-portrait-tired.png",
+      "sha256": "666d10db2eef4284ad958f1d8abe22d248153ca4bbe5858b30ddd9dba1992752"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Ansel",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7499af35b9da66ca8afdffefc6f7768c749331bbfac63aa395065075821edd22"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "e577b2e185a074cfe916c0f58a068275d5e993790105bf4c922c187269820098"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "20f5264ddc9f834c926b265fdcc9b4d48555c5bf04e145a1e99e8b914e462c08"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "208d0db3423e5e774fdfa76eb347f71098c4da08a2129bf10cae6c0d1ee8106f"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "5a4c5cbc8b7f15153d5a6e16122383b278acb82dc50ac3ab9aac3dfd566c9c00"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "482d14d21870686c1b8021d3f5037a37cf69f59d86a60af43b8567352f1b0311"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "2ed69510a45024d7e49dc0773546cb3620f43c53c0ef719f8befc51981af86e7"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

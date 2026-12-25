@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 24,
+      "y": 44
+    },
+    "shape": {
+      "kind": "box",
+      "x": -13,
+      "y": -13,
+      "w": 26,
+      "h": 26
+    },
+    "solidHeight": 30,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 192,
+            "h": 208
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "barrel.png",
+    "sha256": "417fb5ebee21c47581d09aafabae49568cbb31a886a756a2b1c7163fcc130dfc",
+    "width": 192,
+    "height": 208
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

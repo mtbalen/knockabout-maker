@@ -1,0 +1,247 @@
+{
+  "about": "starter: the sets whose files come with a first visit. first: what somebody sees first in each kind of scene, two rows of nine that go together. The build of the editor fails above 10 MB. themes: what belongs together: sets by the first part of their names, tracks by id, and as face the first of these names that there is",
+  "starter": [],
+  "leftOut": [],
+  "first": {
+    "side": [
+      "castle-side-knight",
+      "people-side-girl",
+      "stories-side-superhero",
+      "castle-side-wizard",
+      "stories-side-ninja",
+      "animals-side-cat",
+      "castle-side-goblin",
+      "castle-side-slime",
+      "castle-side-dragon",
+      "castle-side-coin",
+      "castle-side-gem-red",
+      "castle-side-key",
+      "grounds-side-grassy-ground",
+      "castle-side-chest",
+      "castle-side-stone-block",
+      "grounds-side-sunny-meadows",
+      "castle-side-spikes",
+      "castle-side-door"
+    ],
+    "top": [
+      "castle-top-knight",
+      "people-top-girl",
+      "stories-top-superhero",
+      "castle-top-wizard",
+      "stories-top-ninja",
+      "animals-top-cat",
+      "castle-top-goblin",
+      "castle-top-slime",
+      "castle-top-dragon",
+      "castle-top-coin",
+      "castle-top-gem-red",
+      "castle-top-key",
+      "village-village-paths",
+      "castle-top-chest",
+      "castle-top-stone-block",
+      "around-top-forest",
+      "castle-top-spikes",
+      "castle-top-door"
+    ],
+    "isometric": [
+      "castle-iso-knight",
+      "people-iso-girl",
+      "stories-iso-superhero",
+      "castle-iso-wizard",
+      "stories-iso-ninja",
+      "animals-iso-cat",
+      "castle-iso-goblin",
+      "castle-iso-slime",
+      "castle-iso-dragon",
+      "castle-iso-coin",
+      "castle-iso-gem-red",
+      "castle-iso-key",
+      "grounds-iso-grass",
+      "castle-iso-chest",
+      "castle-iso-stone-block",
+      "around-iso-forest",
+      "castle-iso-spikes",
+      "castle-iso-door"
+    ]
+  },
+  "themes": [
+    {
+      "id": "castle",
+      "name": "Knights",
+      "face": ["Dragon"],
+      "sets": ["castle"],
+      "also": [
+        "Castle hall walls",
+        "Great hall",
+        "Far keep",
+        "Crypt stones",
+        "Crypt rooms",
+        "Stone plate",
+        "Grass plate",
+        "Forest all around"
+      ],
+      "music": ["ride-out", "old-library", "under-the-mountain", "deep-cave", "hero-returns"]
+    },
+    {
+      "id": "stories",
+      "name": "Fairy tales",
+      "face": ["Fairy"],
+      "sets": ["stories"],
+      "also": [
+        "Far keep",
+        "Grassy ground",
+        "Sunny meadows",
+        "Village paths",
+        "Village river",
+        "Starry sky",
+        "Grass plate",
+        "Path in the grass",
+        "Water in the grass",
+        "Forest all around"
+      ],
+      "music": ["once-upon-a-time", "campfire-tales", "lantern-feast"]
+    },
+    {
+      "id": "space",
+      "name": "Space",
+      "face": ["Astronaut"],
+      "sets": ["space"],
+      "also": [
+        "Moon ground",
+        "Moon valley",
+        "Starry sky",
+        "Stars and planets",
+        "Stars",
+        "Space deck",
+        "Space all around"
+      ],
+      "music": ["shooting-stars", "lost-in-space", "iron-heart", "red-alert"]
+    },
+    {
+      "id": "spooky",
+      "name": "Spooky",
+      "face": ["Bedsheet ghost"],
+      "sets": ["spooky"],
+      "music": ["fog-and-lanterns", "empty-castle", "ghost-town", "something-near"]
+    },
+    {
+      "id": "pirates",
+      "name": "Pirates and sea",
+      "face": ["Pirate ship"],
+      "sets": ["pirates"],
+      "also": ["Sea all around"],
+      "music": ["busy-harbour", "paper-boats", "storm-king"]
+    },
+    {
+      "id": "dinos",
+      "name": "Dinosaurs",
+      "face": ["Tyrannosaurus"],
+      "sets": ["dinos"],
+      "also": [
+        "Jungle ground",
+        "Misty jungle",
+        "Grassy ground",
+        "Sunny meadows",
+        "Beach ground",
+        "Island paths",
+        "Grass plate",
+        "Sand plate",
+        "Forest all around",
+        "Desert all around"
+      ],
+      "music": ["dinosaur-disco", "drums-of-the-deep", "giant-wakes"]
+    },
+    {
+      "id": "farm",
+      "name": "Forest and farm",
+      "face": ["Farmer"],
+      "sets": ["forest", "animals"],
+      "also": [
+        "Grassy ground",
+        "Sunny meadows",
+        "Village paths",
+        "Village river",
+        "Grass plate",
+        "Path in the grass",
+        "Water in the grass",
+        "Forest all around"
+      ],
+      "music": ["hill-farm", "early-mist", "river-bank"]
+    },
+    {
+      "id": "village",
+      "name": "Village",
+      "face": ["Thatched cottage"],
+      "sets": ["village"],
+      "also": ["Grassy ground", "Sunny meadows", "Forest all around"],
+      "music": ["market-day", "tea-house", "little-street", "lantern-feast"]
+    },
+    {
+      "id": "city",
+      "name": "City",
+      "face": ["High-rise"],
+      "sets": ["city", "town"],
+      "also": ["Stone plate", "City at night"],
+      "music": ["neon-lights", "little-street", "over-the-roofs", "back-door"]
+    },
+    {
+      "id": "cars",
+      "name": "Cars and planes",
+      "face": ["Racing car"],
+      "sets": ["vehicles"],
+      "also": [
+        "Town by day",
+        "Town by night",
+        "Pavement",
+        "Town roads",
+        "Stone plate",
+        "City at night",
+        "Desert all around"
+      ],
+      "music": ["catch-me", "on-your-heels", "last-train", "open-road"]
+    },
+    {
+      "id": "winter",
+      "name": "Snow and ice",
+      "face": ["Yeti"],
+      "sets": ["winter", "snow"],
+      "also": ["Snow plate", "Snow all around"],
+      "music": ["frozen-lake", "whispering-ice", "early-mist"]
+    },
+    {
+      "id": "wild",
+      "name": "Desert and jungle",
+      "face": ["Tall cactus"],
+      "sets": ["land"],
+      "also": [
+        "Desert ground",
+        "Hot desert",
+        "Jungle ground",
+        "Misty jungle",
+        "Beach ground",
+        "Island paths",
+        "Island shore",
+        "Sand plate",
+        "Desert all around",
+        "Forest all around"
+      ],
+      "music": ["low-sun", "dusty-town", "jungle-jive", "big-sky"]
+    },
+    {
+      "id": "home",
+      "name": "Home and food",
+      "face": ["Armchair"],
+      "sets": ["home", "kitchen", "food"],
+      "also": ["Brick houses", "House rooms", "Town by day", "Wooden floor"],
+      "music": ["tea-house", "rubber-duck", "campfire-tales"]
+    },
+    {
+      "id": "toys",
+      "name": "Toys and sport",
+      "face": ["Football"],
+      "sets": ["toys", "classic"],
+      "also": ["Wooden floor", "Grass plate"],
+      "music": ["wobbly-hat", "gold-medal", "cheeky-monkey", "rubber-duck"]
+    }
+  ]
+}

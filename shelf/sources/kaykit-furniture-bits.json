@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-furniture-bits",
+  "title": "KayKit Furniture Bits",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_furniture_bits/Assets/LICENSE.txt",
+    "archiveSha256": "5566f0610f8bd170910c21b7af876b919b2c9c0ed3e67b8faaf41673dede686a",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

@@ -1,0 +1,131 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      chromium: { type: boolean, default: true }
+      firefox: { type: boolean, default: true }
+      webkit: { type: boolean, default: true }
+
+permissions:
+  contents: read
+
+# A newer push of the same branch makes the older run worthless.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Which jobs this run needs. The code is always checked. Browsers cost minutes, so they run for a push to main, by
+  # hand, and on a branch ci/* whose last commit's message names them: [browsers] for all three, or [firefox], or
+  # [firefox] [webkit]. A job that has passed for the very same commit is not run again, unless started by hand.
+  plan:
+    # A push has already checked a pull request from this repository.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-slim
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    outputs:
+      code: ${{ steps.plan.outputs.code }}
+      browsers: ${{ steps.plan.outputs.browsers }}
+    steps:
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          BRANCH: ${{ github.ref_name }}
+          MESSAGE: ${{ github.event.head_commit.message }}
+          BY_HAND: ${{ inputs.chromium && 'chromium' || '' }} ${{ inputs.firefox && 'firefox' || '' }} ${{ inputs.webkit && 'webkit' || '' }}
+        run: |
+          all="chromium firefox webkit"
+          wanted=""
+          passed=""
+          if [ "$EVENT" = workflow_dispatch ]; then
+            wanted="$BY_HAND"
+          else
+            if [ "$EVENT" = push ]; then
+              case "$BRANCH" in
+                main) wanted="$all" ;;
+                ci/*)
+                  for browser in $all; do
+                    case "$MESSAGE" in *"[$browser]"* | *"[browsers]"*) wanted="$wanted $browser" ;; esac
+                  done ;;
+              esac
+            fi
+            for run in $(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/check.yml/runs?head_sha=$GITHUB_SHA" --jq '.workflow_runs[].id'); do
+              passed="$passed
+          $(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/jobs?per_page=100" --jq '.jobs[] | select(.conclusion == "success") | .name')"
+            done
+          fi
+          code=true
+          if echo "$passed" | grep -qx "code"; then code=false; fi
+          list=""
+          for browser in $wanted; do
+            for half in editor rest; do
+              if ! echo "$passed" | grep -qx "$browser, $half"; then
+                list="$list{\"browser\":\"$browser\",\"half\":\"$half\"},"
+              fi
+            done
+          done
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "browsers=[${list%,}]" >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+
+  code:
+    needs: plan
+    if: needs.plan.outputs.code == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+        if: ${{ !cancelled() }}
+      - run: npm run build
+        if: ${{ !cancelled() }}
+
+  browsers:
+    needs: plan
+    if: needs.plan.outputs.browsers != '[]'
+    name: ${{ matrix.browser }}, ${{ matrix.half }}
+    strategy:
+      # One run tells everything.
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.browsers) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: scripts/install-browser.sh ${{ matrix.browser }}
+        timeout-minutes: 12
+      # Under scripts/screens.sh each Firefox has a screen of its own: on a shared one they starve each other of frames.
+      - run: ${{ matrix.browser == 'firefox' && 'scripts/screens.sh ' || '' }}node scripts/ci-browsers.ts ${{ matrix.browser }} ${{ matrix.half }}
+        env:
+          TEST_FIREFOX_WINDOW: 1
+          # The machine has two cores.
+          TEST_WORKERS: 2
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: ${{ !cancelled() && failure() }}
+        with:
+          name: traces-${{ matrix.browser }}-${{ matrix.half }}
+          path: test-results
+          retention-days: 4
+          if-no-files-found: ignore

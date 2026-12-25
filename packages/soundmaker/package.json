@@ -1,0 +1,26 @@
+{
+  "name": "@knockabout/soundmaker",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26.15.1 <27"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "check:types": "tsc -p tsconfig.json && tsc -p tsconfig.demo.json",
+    "test": "vitest run",
+    "sounds": "node scripts/make-game-sounds.ts",
+    "demo": "node scripts/build-demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "fast-check": "5.0.1",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "vitest": "5.1.2"
+  }
+}

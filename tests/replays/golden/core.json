@@ -1,0 +1,54 @@
+{
+  "flat room, exercised": {
+    "all": "2904a9b4c984d79e",
+    "hashes": [
+      "1111487c25cd1126",
+      "3ed57f07bb5a08b2",
+      "647ec860838c0594",
+      "6ee2bcee9f896176",
+      "863e99098aaf7f5c",
+      "f38e38cbe5100a59",
+      "566a39e25c9d253d",
+      "e3c9c1b924f11677",
+      "c40ed57459d8bd03",
+      "fd072aac3a4ea4c0",
+      "cafd3b4202bd14db",
+      "470ef6628808083b",
+      "9c9a07237bc18791",
+      "c503465c6506c5c7",
+      "7bea0288d65edb2d",
+      "ed59d03845461259",
+      "146c9f9192816948",
+      "002b1b0c2bb26ffe",
+      "0b8063b2e12648d8",
+      "64be4669a88283ba"
+    ],
+    "finalHash": "64be4669a88283ba"
+  },
+  "isometric yard, exercised": {
+    "all": "706977354f0abc21",
+    "hashes": [
+      "87dbd8df62cbf0f1",
+      "fc39c7fc0d778f1c",
+      "6795694f31a850b6",
+      "835c021dd5cd30af",
+      "7d4e5457269303e6",
+      "8f7c0484de7b4ad5",
+      "8d273b5856f47487",
+      "eb3dea5463c91676",
+      "f6682abb143f4023",
+      "3288b04a82adc71e",
+      "deb1438764ddd0f9",
+      "dfa86d6c312c52aa",
+      "39505c34cac1daf1",
+      "02092afc0537ef14",
+      "848b07fbe67f04c2",
+      "48e9297c279ff805",
+      "a8203f7c3014a660",
+      "369e5e5a84c6e274",
+      "6c7fce0ca6feafd9",
+      "13f3a67023cf36e1"
+    ],
+    "finalHash": "13f3a67023cf36e1"
+  }
+}

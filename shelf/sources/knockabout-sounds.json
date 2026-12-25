@@ -1,0 +1,21 @@
+{
+  "id": "knockabout-sounds",
+  "title": "Sounds made for Knockabout",
+  "author": {
+    "name": "Knockabout (made with AI)",
+    "url": ""
+  },
+  "sourceUrl": "",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "Our own sounds, made by AI agents, are given away under CC0 1.0 like the rest of the library.",
+    "pageCapture": "",
+    "archiveLicence": "docs/spec/00-brief.md, decision 7",
+    "archiveSha256": "",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "disclosed",
+  "status": "active"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "curtain",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 0.25,
+    "anchor": {
+      "x": 320,
+      "y": 180
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 160,
+            "h": 90
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "curtain.png",
+    "sha256": "64c764ae32ad18b5f26e7572f98e674f738585183c737fee865d38a54cc29210",
+    "width": 160,
+    "height": 90
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node", "vite/client"],
+    "rootDir": "..",
+    "outDir": "dist/types",
+    "tsBuildInfoFile": "dist/types/examples.tsbuildinfo"
+  },
+  "include": ["**/*.ts"],
+  "exclude": ["dist", "*/dist"],
+  "references": [
+    { "path": "../packages/model" },
+    { "path": "../packages/format" },
+    { "path": "../packages/runtime" },
+    { "path": "../packages/exporter" },
+    { "path": "../packages/exporter/build" }
+  ]
+}

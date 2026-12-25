@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 28,
+      "y": 86
+    },
+    "shape": {
+      "kind": "box",
+      "x": -9,
+      "y": -9,
+      "w": 18,
+      "h": 18
+    },
+    "solidHeight": 30,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 224,
+            "h": 368
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "moon-half.png",
+    "sha256": "1170835b243d345a126d9a5a6fa9024d4bdd52d814c65347e4681a83a1d049bd",
+    "width": 224,
+    "height": 368
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

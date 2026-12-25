@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 16,
+      "y": 23
+    },
+    "shape": {
+      "kind": "box",
+      "x": -8,
+      "y": -3,
+      "w": 16,
+      "h": 11
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 128,
+            "h": 136
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "planter.png",
+    "sha256": "30e187ea6c61244107a1d9c8dc7aad881bdb425b2e692958b0b58ad30683a479",
+    "width": 128,
+    "height": 136
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

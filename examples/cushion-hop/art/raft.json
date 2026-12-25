@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 45,
+      "y": 2
+    },
+    "shape": {
+      "kind": "box",
+      "x": -43,
+      "y": 0,
+      "w": 86,
+      "h": 13
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 360,
+            "h": 88
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "raft.png",
+    "sha256": "8f531c1e7b0762662ee9353e368f38fd2efff09bf0d18206b139243803e029f8",
+    "width": 360,
+    "height": 88
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

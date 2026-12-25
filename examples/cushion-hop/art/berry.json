@@ -1,0 +1,40 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 11,
+      "y": 13
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 10
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 88,
+            "h": 96
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "berry.png",
+    "sha256": "a4e869a3dcb8c7343ff2397302a447b8ac83e1262cd389e8778aa67cb702f064",
+    "width": 88,
+    "height": 96
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

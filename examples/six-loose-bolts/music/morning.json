@@ -1,0 +1,30 @@
+{
+  "file": "morning.mp3",
+  "name": "Theme 3",
+  "from": "top-down-shooter/music/theme-3.ogg",
+  "fromSha256": "f1278167f25a57cdec028171fe55caddc175945885adcf5072515f20127ee85c",
+  "sha256": "76801f58b5b278d05c9070f3673bc69e792845ee8741831bc73535fe262bccd6",
+  "bytes": 413380,
+  "loopStart": 0.25,
+  "loopEnd": 25.51315192743764,
+  "seconds": 25.76315192743764,
+  "change": "Made an MP3, wrapped so that it goes round smoothly. Mixed: [0]volume=0.6",
+  "source": {
+    "schema": 1,
+    "id": "superpowers",
+    "title": "Superpowers Asset Packs (2D, sound, music)",
+    "author": "Pixel-boy (Sparklin Labs)",
+    "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "licence": "CC0-1.0",
+    "evidence": {
+      "file": "LICENSE.txt",
+      "quote": "CC0 1.0 Universal",
+      "found_in_archive": true
+    },
+    "retrieved": "2026-12-24",
+    "method": "GitHub API tarball",
+    "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+    "archive_sha256": "3b2e8168dc031f8f1052773b84ae03af7320fd3766557784f76fe3ed773a335c",
+    "archive_bytes": 85950119
+  }
+}

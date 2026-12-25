@@ -1,0 +1,4490 @@
+[
+  {
+    "id": "shutter",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 1000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 351,
+            "ring": 0.1
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 15,
+            "gap": 0.0523,
+            "quicken": 0.985,
+            "fade": 1,
+            "climb": 0.15,
+            "uneven": 0.3
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.1,
+          "filter": {
+            "kind": "band",
+            "hertz": 1479,
+            "sweep": 7,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 198,
+            "ring": 0.5
+          },
+          "level": 0.95,
+          "at": 0.92,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "shutter",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 1001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 329,
+            "ring": 0.1
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 15,
+            "gap": 0.0575,
+            "quicken": 0.985,
+            "fade": 1,
+            "climb": 0.15,
+            "uneven": 0.3
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.1,
+          "filter": {
+            "kind": "band",
+            "hertz": 1230,
+            "sweep": 7,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 159,
+            "ring": 0.5
+          },
+          "level": 0.95,
+          "at": 0.92,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "shutter",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 1002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 334,
+            "ring": 0.1
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 16,
+            "gap": 0.0529,
+            "quicken": 0.985,
+            "fade": 1,
+            "climb": 0.15,
+            "uneven": 0.3
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.1,
+          "filter": {
+            "kind": "band",
+            "hertz": 1150,
+            "sweep": 7,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 175,
+            "ring": 0.5
+          },
+          "level": 0.95,
+          "at": 0.92,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "baler-grind",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 2000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "buzzy",
+            "hertz": 53.93,
+            "glide": 4,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.1,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "low",
+            "hertz": 1066,
+            "sweep": 6,
+            "focus": 1.5
+          },
+          "wobble": {
+            "perSecond": 16.48,
+            "pitch": 0.8,
+            "level": 0.7
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 262
+          },
+          "level": 0.55,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 1482,
+            "sweep": 0,
+            "focus": 1.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 226,
+            "ring": 0.12
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 8,
+            "gap": 0.12,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.3
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "baler-grind",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 2001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "buzzy",
+            "hertz": 63.51,
+            "glide": 4,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.1,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "low",
+            "hertz": 739,
+            "sweep": 6,
+            "focus": 1.5
+          },
+          "wobble": {
+            "perSecond": 17.19,
+            "pitch": 0.8,
+            "level": 0.7
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 363
+          },
+          "level": 0.55,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 1898,
+            "sweep": 0,
+            "focus": 1.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 277,
+            "ring": 0.12
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 8,
+            "gap": 0.12,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.3
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "baler-grind",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 2002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "buzzy",
+            "hertz": 56.93,
+            "glide": 4,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.1,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "low",
+            "hertz": 956,
+            "sweep": 6,
+            "focus": 1.5
+          },
+          "wobble": {
+            "perSecond": 16.02,
+            "pitch": 0.8,
+            "level": 0.7
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 366
+          },
+          "level": 0.55,
+          "at": 0,
+          "rise": 0.08,
+          "hold": 0.75,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 1894,
+            "sweep": 0,
+            "focus": 1.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 258,
+            "ring": 0.12
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 9,
+            "gap": 0.12,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.3
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "hiss",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 3000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.1851,
+          "fall": 0.8888,
+          "filter": {
+            "kind": "band",
+            "hertz": 4584,
+            "sweep": -6.79,
+            "focus": 0.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.2384,
+          "filter": {
+            "kind": "band",
+            "hertz": 2176,
+            "sweep": -10,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 693,
+            "ring": 0.05
+          },
+          "level": 0.35,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "hiss",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 3001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.1351,
+          "fall": 0.7955,
+          "filter": {
+            "kind": "band",
+            "hertz": 5940,
+            "sweep": -7.57,
+            "focus": 0.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.2229,
+          "filter": {
+            "kind": "band",
+            "hertz": 1703,
+            "sweep": -10,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 903,
+            "ring": 0.05
+          },
+          "level": 0.35,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "hiss",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 3002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.1799,
+          "fall": 0.6897,
+          "filter": {
+            "kind": "band",
+            "hertz": 4917,
+            "sweep": -10.45,
+            "focus": 0.6
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.1806,
+          "filter": {
+            "kind": "band",
+            "hertz": 1480,
+            "sweep": -10,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 843,
+            "ring": 0.05
+          },
+          "level": 0.35,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "charge",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "power-up",
+      "seed": 4000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 210,
+            "glide": 22.36,
+            "bend": -0.2,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0.4415,
+          "fall": 0.18,
+          "filter": null,
+          "wobble": {
+            "perSecond": 25.34,
+            "pitch": 0.5,
+            "level": 0.45
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "glass",
+            "hertz": 1344,
+            "ring": 0.5
+          },
+          "level": 0.45,
+          "at": 0.5349,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "charge",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "power-up",
+      "seed": 4001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 238,
+            "glide": 23.73,
+            "bend": -0.2,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0.46,
+          "fall": 0.18,
+          "filter": null,
+          "wobble": {
+            "perSecond": 21.36,
+            "pitch": 0.5,
+            "level": 0.45
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "glass",
+            "hertz": 1017,
+            "ring": 0.5
+          },
+          "level": 0.45,
+          "at": 0.5787,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "charge",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "power-up",
+      "seed": 4002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 223,
+            "glide": 21.26,
+            "bend": -0.2,
+            "steps": []
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0.442,
+          "fall": 0.18,
+          "filter": null,
+          "wobble": {
+            "perSecond": 23.47,
+            "pitch": 0.5,
+            "level": 0.45
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "glass",
+            "hertz": 1300,
+            "ring": 0.5
+          },
+          "level": 0.45,
+          "at": 0.5109,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "splash",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 5000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 185,
+            "glide": -8.84,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.3084,
+          "filter": {
+            "kind": "band",
+            "hertz": 1088,
+            "sweep": 7.32,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 893,
+            "glide": 8.74,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.4,
+          "at": 0.1634,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 8,
+            "gap": 0.042,
+            "quicken": 1.09,
+            "fade": 0.9,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 201
+          },
+          "level": 0.25,
+          "at": 0.1144,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 3492,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "splash",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 5001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 226,
+            "glide": -10.12,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.3668,
+          "filter": {
+            "kind": "band",
+            "hertz": 1208,
+            "sweep": 12.07,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 905,
+            "glide": 7.62,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.4,
+          "at": 0.1319,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 8,
+            "gap": 0.042,
+            "quicken": 1.09,
+            "fade": 0.9,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 129
+          },
+          "level": 0.25,
+          "at": 0.0924,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 2733,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "splash",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 5002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 248,
+            "glide": -10.07,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.3144,
+          "filter": {
+            "kind": "band",
+            "hertz": 1379,
+            "sweep": 10.72,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 687,
+            "glide": 7.25,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.4,
+          "at": 0.1322,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 7,
+            "gap": 0.042,
+            "quicken": 1.09,
+            "fade": 0.9,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 195
+          },
+          "level": 0.25,
+          "at": 0.0925,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 2785,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "groan",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "power-down",
+      "seed": 6000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "aw",
+            "toVowel": "oo",
+            "hertz": 140,
+            "glide": -7.65,
+            "people": 7
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.1601,
+          "hold": 0.4927,
+          "fall": 0.75,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "oh",
+            "toVowel": "oo",
+            "hertz": 221,
+            "glide": -4.95,
+            "people": 7
+          },
+          "level": 0.5,
+          "at": 0.0486,
+          "rise": 0.18,
+          "hold": 0.5091,
+          "fall": 0.7,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.12,
+          "at": 0,
+          "rise": 0.25,
+          "hold": 0.5,
+          "fall": 0.8,
+          "filter": {
+            "kind": "band",
+            "hertz": 700,
+            "sweep": -6,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "groan",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "power-down",
+      "seed": 6001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "aw",
+            "toVowel": "oo",
+            "hertz": 142,
+            "glide": -6.38,
+            "people": 6
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.1424,
+          "hold": 0.5833,
+          "fall": 0.75,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "oh",
+            "toVowel": "oo",
+            "hertz": 257,
+            "glide": -4.17,
+            "people": 7
+          },
+          "level": 0.5,
+          "at": 0.0635,
+          "rise": 0.18,
+          "hold": 0.4283,
+          "fall": 0.7,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.12,
+          "at": 0,
+          "rise": 0.25,
+          "hold": 0.5,
+          "fall": 0.8,
+          "filter": {
+            "kind": "band",
+            "hertz": 700,
+            "sweep": -6,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "groan",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "power-down",
+      "seed": 6002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "aw",
+            "toVowel": "oo",
+            "hertz": 137,
+            "glide": -5.7,
+            "people": 6
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.1855,
+          "hold": 0.6485,
+          "fall": 0.75,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "voice",
+            "vowel": "oh",
+            "toVowel": "oo",
+            "hertz": 227,
+            "glide": -5.91,
+            "people": 7
+          },
+          "level": 0.5,
+          "at": 0.066,
+          "rise": 0.18,
+          "hold": 0.4448,
+          "fall": 0.7,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.12,
+          "at": 0,
+          "rise": 0.25,
+          "hold": 0.5,
+          "fall": 0.8,
+          "filter": {
+            "kind": "band",
+            "hertz": 700,
+            "sweep": -6,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "rain",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "rain",
+      "seed": 7000,
+      "loop": 8,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 2231,
+            "sweep": 0,
+            "focus": 0.5
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "low",
+            "hertz": 411,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 339
+          },
+          "level": 0.5008,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 2345,
+            "sweep": 0,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 1020,
+            "glide": 5,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.0913,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 18,
+            "gap": 0.23,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 1
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "rain",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "rain",
+      "seed": 7001,
+      "loop": 8,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 2107,
+            "sweep": 0,
+            "focus": 0.5
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "low",
+            "hertz": 509,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 336
+          },
+          "level": 0.3505,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 2091,
+            "sweep": 0,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 809,
+            "glide": 5,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.1341,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 18,
+            "gap": 0.23,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 1
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "rain",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "rain",
+      "seed": 7002,
+      "loop": 8,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 2280,
+            "sweep": 0,
+            "focus": 0.5
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "low",
+            "hertz": 542,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 422
+          },
+          "level": 0.4244,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 1,
+          "filter": {
+            "kind": "band",
+            "hertz": 3360,
+            "sweep": 0,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 812,
+            "glide": 5,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.1216,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 18,
+            "gap": 0.23,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 1
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-short",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 8000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2398,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.1977,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 33.49,
+            "pitch": 0.7805,
+            "level": 0.501
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2529,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.1977,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 33.49,
+            "pitch": 0.7805,
+            "level": 0.501
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.1977,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 2878,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-short",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 8001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2544,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.1908,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 38.78,
+            "pitch": 0.7004,
+            "level": 0.5414
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2734,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.1908,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 38.78,
+            "pitch": 0.7004,
+            "level": 0.5414
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.1908,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 3052,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-short",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 8002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2500,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.2303,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 36.28,
+            "pitch": 0.4875,
+            "level": 0.544
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2641,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.2303,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 36.28,
+            "pitch": 0.4875,
+            "level": 0.544
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.2303,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 3000,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-long",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 9000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2704,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.9237,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 32.37,
+            "pitch": 0.5111,
+            "level": 0.4735
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2938,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.9237,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 32.37,
+            "pitch": 0.5111,
+            "level": 0.4735
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.9237,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 3245,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-long",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 9001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2604,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.9446,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 35.14,
+            "pitch": 0.6547,
+            "level": 0.5093
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2737,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.9446,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 35.14,
+            "pitch": 0.6547,
+            "level": 0.5093
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.9446,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 3124,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "whistle-long",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "whistle",
+      "seed": 9002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2640,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.8525,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": {
+            "perSecond": 34.38,
+            "pitch": 0.6869,
+            "level": 0.4904
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 2849,
+            "glide": 0,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.5,
+          "at": 0,
+          "rise": 0.018,
+          "hold": 0.8525,
+          "fall": 0.06,
+          "filter": null,
+          "wobble": {
+            "perSecond": 34.38,
+            "pitch": 0.6869,
+            "level": 0.4904
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.16,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0.8525,
+          "fall": 0.07,
+          "filter": {
+            "kind": "band",
+            "hertz": 3167,
+            "sweep": 0,
+            "focus": 1.5
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "door",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "door",
+      "seed": 10000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 471,
+            "ring": 0.05
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": {
+            "kind": "band",
+            "hertz": 1050,
+            "sweep": 0.6883,
+            "focus": 3
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 34,
+            "gap": 0.0157,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0.1383,
+            "uneven": 0.25
+          }
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 99.36,
+            "ring": 0.35
+          },
+          "level": 0.95,
+          "at": 0.6016,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0.6016,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.06,
+          "filter": {
+            "kind": "low",
+            "hertz": 1063,
+            "sweep": -12,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 1024,
+            "ring": 0.08
+          },
+          "level": 0.28,
+          "at": 0.6516,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 2,
+            "gap": 0.079,
+            "quicken": 1,
+            "fade": 0.7,
+            "climb": -3,
+            "uneven": 0
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "door",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "door",
+      "seed": 10001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 437,
+            "ring": 0.05
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": {
+            "kind": "band",
+            "hertz": 1356,
+            "sweep": -3.49,
+            "focus": 3
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 30,
+            "gap": 0.0163,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0.1795,
+            "uneven": 0.25
+          }
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 93.96,
+            "ring": 0.35
+          },
+          "level": 0.95,
+          "at": 0.5618,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0.5618,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.06,
+          "filter": {
+            "kind": "low",
+            "hertz": 1319,
+            "sweep": -12,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 1140,
+            "ring": 0.08
+          },
+          "level": 0.28,
+          "at": 0.6118,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 2,
+            "gap": 0.058,
+            "quicken": 1,
+            "fade": 0.7,
+            "climb": -3,
+            "uneven": 0
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "door",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "door",
+      "seed": 10002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 484,
+            "ring": 0.05
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": {
+            "kind": "band",
+            "hertz": 1033,
+            "sweep": 1.44,
+            "focus": 3
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 31,
+            "gap": 0.0168,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0.0865,
+            "uneven": 0.25
+          }
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 82.17,
+            "ring": 0.35
+          },
+          "level": 0.95,
+          "at": 0.6043,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.45,
+          "at": 0.6043,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.06,
+          "filter": {
+            "kind": "low",
+            "hertz": 1139,
+            "sweep": -12,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 910,
+            "ring": 0.08
+          },
+          "level": 0.28,
+          "at": 0.6543,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.07,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 2,
+            "gap": 0.0629,
+            "quicken": 1,
+            "fade": 0.7,
+            "climb": -3,
+            "uneven": 0
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "clunk",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "hit",
+      "seed": 11000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 174,
+            "ring": 0.4
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.35,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 551,
+            "ring": 0.35
+          },
+          "level": 0.4,
+          "at": 0.012,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.02,
+          "filter": {
+            "kind": "band",
+            "hertz": 1800,
+            "sweep": 0,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "clunk",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "hit",
+      "seed": 11001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 159,
+            "ring": 0.4
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.35,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 534,
+            "ring": 0.35
+          },
+          "level": 0.4,
+          "at": 0.012,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.02,
+          "filter": {
+            "kind": "band",
+            "hertz": 1800,
+            "sweep": 0,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "clunk",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "hit",
+      "seed": 11002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "box",
+            "hertz": 187,
+            "ring": 0.4
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.35,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 624,
+            "ring": 0.35
+          },
+          "level": 0.4,
+          "at": 0.012,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.3,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.02,
+          "filter": {
+            "kind": "band",
+            "hertz": 1800,
+            "sweep": 0,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "scrape",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 12000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1370
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.2795,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 2010,
+            "sweep": 1.05,
+            "focus": 2.5
+          },
+          "wobble": {
+            "perSecond": 24.88,
+            "pitch": 1.5,
+            "level": 0.4
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 999,
+            "ring": 0.05
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 8,
+            "gap": 0.03,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.6
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "scrape",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 12001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1362
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.2063,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 2228,
+            "sweep": -7,
+            "focus": 2.5
+          },
+          "wobble": {
+            "perSecond": 26.04,
+            "pitch": 1.5,
+            "level": 0.4
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 775,
+            "ring": 0.05
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 9,
+            "gap": 0.03,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.6
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "scrape",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 12002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1023
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.2131,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 1560,
+            "sweep": -2.28,
+            "focus": 2.5
+          },
+          "wobble": {
+            "perSecond": 29.74,
+            "pitch": 1.5,
+            "level": 0.4
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "struck",
+            "material": "metal",
+            "hertz": 745,
+            "ring": 0.05
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 11,
+            "gap": 0.03,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.6
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "gate-grind",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 13000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 196,
+            "ring": 0.09
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.08,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 9,
+            "gap": 0.1005,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 232
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.15,
+          "hold": 0.8,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 649,
+            "sweep": 3,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.2,
+          "hold": 0.75,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 246,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "gate-grind",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 13001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 228,
+            "ring": 0.09
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.08,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 12,
+            "gap": 0.1103,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 206
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.15,
+          "hold": 0.8,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 523,
+            "sweep": 3,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.2,
+          "hold": 0.75,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 260,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "gate-grind",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "machine",
+      "seed": 13002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "struck",
+            "material": "wood",
+            "hertz": 227,
+            "ring": 0.09
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.08,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 9,
+            "gap": 0.1153,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 218
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.15,
+          "hold": 0.8,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 739,
+            "sweep": 3,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0,
+          "rise": 0.2,
+          "hold": 0.75,
+          "fall": 0.3,
+          "filter": {
+            "kind": "low",
+            "hertz": 264,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "bun-munch",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 14000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1496
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.02,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": {
+            "kind": "band",
+            "hertz": 1612,
+            "sweep": -10,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2074,
+            "quicken": 1,
+            "fade": 0.65,
+            "climb": -2,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": {
+            "kind": "low",
+            "hertz": 640,
+            "sweep": -6,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2074,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 308,
+            "glide": 9,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.3,
+          "at": 0.13,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2074,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "bun-munch",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 14001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1127
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.02,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": {
+            "kind": "band",
+            "hertz": 1886,
+            "sweep": -10,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2459,
+            "quicken": 1,
+            "fade": 0.65,
+            "climb": -2,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": {
+            "kind": "low",
+            "hertz": 445,
+            "sweep": -6,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2459,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 350,
+            "glide": 9,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.3,
+          "at": 0.13,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2459,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "bun-munch",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 14002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1318
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.02,
+          "hold": 0,
+          "fall": 0.09,
+          "filter": {
+            "kind": "band",
+            "hertz": 1990,
+            "sweep": -10,
+            "focus": 0.9
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2516,
+            "quicken": 1,
+            "fade": 0.65,
+            "climb": -2,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.1,
+          "filter": {
+            "kind": "low",
+            "hertz": 449,
+            "sweep": -6,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2516,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.1
+          }
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 371,
+            "glide": 9,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.3,
+          "at": 0.13,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.2516,
+            "quicken": 1,
+            "fade": 1,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "moth-munch",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 15000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1655
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.035,
+          "filter": {
+            "kind": "band",
+            "hertz": 2057,
+            "sweep": -5,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 6,
+            "gap": 0.0816,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": {
+            "kind": "band",
+            "hertz": 967,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 6,
+            "gap": 0.0816,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "moth-munch",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 15001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1319
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.035,
+          "filter": {
+            "kind": "band",
+            "hertz": 1906,
+            "sweep": -5,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 6,
+            "gap": 0.0865,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": {
+            "kind": "band",
+            "hertz": 993,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 6,
+            "gap": 0.0865,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "moth-munch",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "footstep",
+      "seed": 15002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 1334
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.012,
+          "hold": 0,
+          "fall": 0.035,
+          "filter": {
+            "kind": "band",
+            "hertz": 2370,
+            "sweep": -5,
+            "focus": 1.2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 5,
+            "gap": 0.0886,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.4,
+          "at": 0,
+          "rise": 0.01,
+          "hold": 0,
+          "fall": 0.03,
+          "filter": {
+            "kind": "band",
+            "hertz": 825,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 5,
+            "gap": 0.0886,
+            "quicken": 1,
+            "fade": 0.95,
+            "climb": 0,
+            "uneven": 0.2
+          }
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wool-rustle",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "whoosh",
+      "seed": 16000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.06,
+          "hold": 0,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 1654,
+            "sweep": -3.63,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.1271,
+            "quicken": 1,
+            "fade": 0.8,
+            "climb": 0,
+            "uneven": 0.7
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 253
+          },
+          "level": 0.25,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.15,
+          "fall": 0.2,
+          "filter": {
+            "kind": "high",
+            "hertz": 2500,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wool-rustle",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "whoosh",
+      "seed": 16001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.06,
+          "hold": 0,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 1684,
+            "sweep": -0.18,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.1002,
+            "quicken": 1,
+            "fade": 0.8,
+            "climb": 0,
+            "uneven": 0.7
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 231
+          },
+          "level": 0.25,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.15,
+          "fall": 0.2,
+          "filter": {
+            "kind": "high",
+            "hertz": 2500,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wool-rustle",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "whoosh",
+      "seed": 16002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.8,
+          "at": 0,
+          "rise": 0.06,
+          "hold": 0,
+          "fall": 0.12,
+          "filter": {
+            "kind": "band",
+            "hertz": 1682,
+            "sweep": -1.61,
+            "focus": 0.8
+          },
+          "wobble": null,
+          "repeat": {
+            "count": 3,
+            "gap": 0.111,
+            "quicken": 1,
+            "fade": 0.8,
+            "climb": 0,
+            "uneven": 0.7
+          }
+        },
+        {
+          "source": {
+            "kind": "crackle",
+            "perSecond": 249
+          },
+          "level": 0.25,
+          "at": 0,
+          "rise": 0.05,
+          "hold": 0.15,
+          "fall": 0.2,
+          "filter": {
+            "kind": "high",
+            "hertz": 2500,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "squelch",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 17000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 146,
+            "glide": 12.58,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.11,
+          "filter": {
+            "kind": "low",
+            "hertz": 1200,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": {
+            "perSecond": 29.75,
+            "pitch": 4,
+            "level": 0.6
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.025,
+          "hold": 0,
+          "fall": 0.13,
+          "filter": {
+            "kind": "band",
+            "hertz": 700,
+            "sweep": 20.99,
+            "focus": 4
+          },
+          "wobble": {
+            "perSecond": 29.58,
+            "pitch": 3,
+            "level": 0.6
+          },
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "squelch",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 17001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 203,
+            "glide": 11.59,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.11,
+          "filter": {
+            "kind": "low",
+            "hertz": 1200,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": {
+            "perSecond": 30.33,
+            "pitch": 4,
+            "level": 0.6
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.025,
+          "hold": 0,
+          "fall": 0.13,
+          "filter": {
+            "kind": "band",
+            "hertz": 686,
+            "sweep": 20.03,
+            "focus": 4
+          },
+          "wobble": {
+            "perSecond": 26.5,
+            "pitch": 3,
+            "level": 0.6
+          },
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "squelch",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 17002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "soft",
+            "hertz": 169,
+            "glide": 10.67,
+            "bend": -0.4,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.03,
+          "hold": 0,
+          "fall": 0.11,
+          "filter": {
+            "kind": "low",
+            "hertz": 1200,
+            "sweep": 0,
+            "focus": 2
+          },
+          "wobble": {
+            "perSecond": 30.94,
+            "pitch": 4,
+            "level": 0.6
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.7,
+          "at": 0,
+          "rise": 0.025,
+          "hold": 0,
+          "fall": 0.13,
+          "filter": {
+            "kind": "band",
+            "hertz": 706,
+            "sweep": 17.82,
+            "focus": 4
+          },
+          "wobble": {
+            "perSecond": 25.28,
+            "pitch": 3,
+            "level": 0.6
+          },
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wring",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 18000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.18,
+          "hold": 0.2,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 897,
+            "sweep": 16,
+            "focus": 3
+          },
+          "wobble": {
+            "perSecond": 21.01,
+            "pitch": 2.5,
+            "level": 0.5
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 653,
+            "glide": 8,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0.3,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.05,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 11,
+            "gap": 0.045,
+            "quicken": 1.05,
+            "fade": 0.94,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0.28,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": {
+            "kind": "high",
+            "hertz": 2600,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wring",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 18001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.18,
+          "hold": 0.2,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 857,
+            "sweep": 16,
+            "focus": 3
+          },
+          "wobble": {
+            "perSecond": 18.7,
+            "pitch": 2.5,
+            "level": 0.5
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 510,
+            "glide": 8,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0.3,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.05,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 11,
+            "gap": 0.045,
+            "quicken": 1.05,
+            "fade": 0.94,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0.28,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": {
+            "kind": "high",
+            "hertz": 2600,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "wring",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 18002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.6,
+          "at": 0,
+          "rise": 0.18,
+          "hold": 0.2,
+          "fall": 0.25,
+          "filter": {
+            "kind": "band",
+            "hertz": 673,
+            "sweep": 16,
+            "focus": 3
+          },
+          "wobble": {
+            "perSecond": 14.8,
+            "pitch": 2.5,
+            "level": 0.5
+          },
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 548,
+            "glide": 8,
+            "bend": -0.3,
+            "steps": []
+          },
+          "level": 0.6,
+          "at": 0.3,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.05,
+          "filter": null,
+          "wobble": null,
+          "repeat": {
+            "count": 13,
+            "gap": 0.045,
+            "quicken": 1.05,
+            "fade": 0.94,
+            "climb": 0,
+            "uneven": 1
+          }
+        },
+        {
+          "source": {
+            "kind": "air"
+          },
+          "level": 0.3,
+          "at": 0.28,
+          "rise": 0.05,
+          "hold": 0,
+          "fall": 0.4,
+          "filter": {
+            "kind": "high",
+            "hertz": 2600,
+            "sweep": 0,
+            "focus": 0.7
+          },
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "drip",
+    "take": 1,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 19000,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 895,
+            "glide": 14.4,
+            "bend": -0.6,
+            "steps": []
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0.004,
+          "hold": 0,
+          "fall": 0.0734,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 1197,
+            "glide": 6,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.25,
+          "at": 0.0914,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "drip",
+    "take": 2,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 19001,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 745,
+            "glide": 11.48,
+            "bend": -0.6,
+            "steps": []
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0.004,
+          "hold": 0,
+          "fall": 0.0998,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 1577,
+            "glide": 6,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.25,
+          "at": 0.0717,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  },
+  {
+    "id": "drip",
+    "take": 3,
+    "recipe": {
+      "version": 1,
+      "family": "splash",
+      "seed": 19002,
+      "loop": null,
+      "layers": [
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 831,
+            "glide": 11.33,
+            "bend": -0.6,
+            "steps": []
+          },
+          "level": 0.9,
+          "at": 0,
+          "rise": 0.004,
+          "hold": 0,
+          "fall": 0.0896,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        },
+        {
+          "source": {
+            "kind": "tone",
+            "shape": "round",
+            "hertz": 1147,
+            "glide": 6,
+            "bend": 0,
+            "steps": []
+          },
+          "level": 0.25,
+          "at": 0.0936,
+          "rise": 0,
+          "hold": 0,
+          "fall": 0.04,
+          "filter": null,
+          "wobble": null,
+          "repeat": null
+        }
+      ],
+      "tweaks": {
+        "pitch": 0,
+        "length": 1,
+        "brightness": 0,
+        "roughness": 0,
+        "wobble": 0,
+        "echo": 0
+      }
+    }
+  }
+]

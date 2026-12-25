@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-adventures",
+  "title": "KayKit Character Pack Adventures",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_character_pack_adventures/LICENSE.txt",
+    "archiveSha256": "78ea7e3fd41e2f653dc7cd7d54cf40b4775c95a5de103d0fa7a179317dee74e4",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

@@ -1,0 +1,389 @@
+{
+  "about": "Music of the Shelf. Nobody has listened to it: moods and names come from measurements and from a model that puts words to sound. The owner's yes and no come from shelf/listen.",
+  "music": [
+    {
+      "id": "campfire-tales",
+      "mood": "calm",
+      "name": "Campfire tales",
+      "about": "Steady and warm",
+      "words": "night quiet camp story mystery",
+      "file": "superpowers:prehistoric-platformer/music/theme-4.ogg"
+    },
+    {
+      "id": "early-mist",
+      "mood": "calm",
+      "name": "Early mist",
+      "about": "Slow and bright",
+      "words": "morning quiet soft garden",
+      "file": "superpowers:ninja-adventure/musics/theme-7.ogg"
+    },
+    {
+      "id": "river-bank",
+      "mood": "calm",
+      "name": "River bank",
+      "about": "Steady and bright",
+      "words": "water walk quiet nature",
+      "file": "superpowers:ninja-adventure/musics/theme-18.ogg"
+    },
+    {
+      "id": "paper-boats",
+      "mood": "calm",
+      "name": "Paper boats",
+      "about": "Steady and warm",
+      "words": "water quiet soft puzzle",
+      "file": "superpowers:ninja-adventure/musics/theme-5.ogg"
+    },
+    {
+      "id": "frozen-lake",
+      "mood": "calm",
+      "name": "Frozen lake",
+      "about": "Slow and warm",
+      "words": "ice snow winter sad quiet",
+      "file": "superpowers:prehistoric-platformer/music/theme-5.ogg"
+    },
+    {
+      "id": "old-library",
+      "mood": "calm",
+      "name": "Old library",
+      "about": "Slow and bright",
+      "words": "quiet books castle mystery soft",
+      "file": "superpowers:medieval-fantasy/music/theme-2.ogg"
+    },
+    {
+      "id": "market-day",
+      "mood": "village",
+      "name": "Market day",
+      "about": "Steady and bright",
+      "words": "town shop people bright",
+      "file": "superpowers:ninja-adventure/musics/theme-13.ogg"
+    },
+    {
+      "id": "little-street",
+      "mood": "village",
+      "name": "Little street",
+      "about": "Slow and bright",
+      "words": "town home people walk",
+      "file": "superpowers:ninja-adventure/musics/theme-1.ogg"
+    },
+    {
+      "id": "lantern-feast",
+      "mood": "village",
+      "name": "Lantern feast",
+      "about": "Steady and bright",
+      "words": "town party happy dance",
+      "file": "superpowers:ninja-adventure/musics/theme-8.ogg"
+    },
+    {
+      "id": "hill-farm",
+      "mood": "village",
+      "name": "Hill farm",
+      "about": "Lively and bright",
+      "words": "farm town fields walk",
+      "file": "superpowers:ninja-adventure/musics/theme-4.ogg"
+    },
+    {
+      "id": "tea-house",
+      "mood": "village",
+      "name": "Tea house",
+      "about": "Lively and warm",
+      "words": "town shop garden walk",
+      "file": "superpowers:ninja-adventure/musics/theme-3.ogg"
+    },
+    {
+      "id": "busy-harbour",
+      "mood": "village",
+      "name": "Busy harbour",
+      "about": "Steady and warm",
+      "words": "town boats people market",
+      "file": "superpowers:space-shooter/music/1.ogg"
+    },
+    {
+      "id": "dusty-town",
+      "mood": "village",
+      "name": "Dusty town",
+      "about": "Steady and bright",
+      "words": "western cowboy desert horse",
+      "file": "superpowers:western-fps-2d/musics/theme-1.ogg"
+    },
+    {
+      "id": "something-near",
+      "mood": "tense",
+      "name": "Something near",
+      "about": "Steady and dark",
+      "words": "sneak careful danger dungeon",
+      "file": "superpowers:medieval-fantasy/music/theme-4.ogg"
+    },
+    {
+      "id": "low-sun",
+      "mood": "tense",
+      "name": "Low sun",
+      "about": "Slow and dark",
+      "words": "western desert danger wait",
+      "file": "superpowers:western-fps-2d/musics/theme-6.ogg"
+    },
+    {
+      "id": "deep-cave",
+      "mood": "tense",
+      "name": "Deep cave",
+      "about": "Steady and dark",
+      "words": "dark sneak danger mystery",
+      "file": "superpowers:prehistoric-platformer/music/theme-7.ogg"
+    },
+    {
+      "id": "back-door",
+      "mood": "tense",
+      "name": "Back door",
+      "about": "Steady and dark",
+      "words": "sneak spy night city",
+      "file": "superpowers:top-down-shooter/music/theme-3.ogg"
+    },
+    {
+      "id": "quiet-steps",
+      "mood": "tense",
+      "name": "Quiet steps",
+      "about": "Steady and warm",
+      "words": "sneak ninja spy careful",
+      "file": "superpowers:ninja-adventure/musics/theme-2.ogg"
+    },
+    {
+      "id": "catch-me",
+      "mood": "chase",
+      "name": "Catch me",
+      "about": "Lively and bright",
+      "words": "run fast race hurry",
+      "file": "superpowers:rpg-battle-system/music/theme-7.ogg"
+    },
+    {
+      "id": "over-the-roofs",
+      "mood": "chase",
+      "name": "Over the roofs",
+      "about": "Steady and warm",
+      "words": "run fast jump hurry",
+      "file": "superpowers:rpg-battle-system/music/theme-12.ogg"
+    },
+    {
+      "id": "ride-out",
+      "mood": "chase",
+      "name": "Ride out",
+      "about": "Lively and warm",
+      "words": "horse knight run fast",
+      "file": "superpowers:medieval-fantasy/music/theme-3.ogg"
+    },
+    {
+      "id": "on-your-heels",
+      "mood": "chase",
+      "name": "On your heels",
+      "about": "Steady and warm",
+      "words": "run fast hurry fight",
+      "file": "superpowers:rpg-battle-system/music/theme-9.ogg"
+    },
+    {
+      "id": "last-train",
+      "mood": "chase",
+      "name": "Last train",
+      "about": "Steady and bright",
+      "words": "run fast hurry escape",
+      "file": "superpowers:rpg-battle-system/music/theme-1.ogg"
+    },
+    {
+      "id": "shooting-stars",
+      "mood": "chase",
+      "name": "Shooting stars",
+      "about": "Lively and warm",
+      "words": "space fast race fly",
+      "file": "superpowers:rpg-battle-system/music/theme-6.ogg"
+    },
+    {
+      "id": "drums-of-the-deep",
+      "mood": "boss",
+      "name": "Drums of the deep",
+      "about": "Lively and dark",
+      "words": "fight big monster jungle",
+      "file": "superpowers:western-fps-2d/musics/theme-4.ogg"
+    },
+    {
+      "id": "giant-wakes",
+      "mood": "boss",
+      "name": "The giant wakes",
+      "about": "Lively and dark",
+      "words": "fight big monster danger",
+      "file": "superpowers:rpg-battle-system/music/theme-5.ogg"
+    },
+    {
+      "id": "iron-heart",
+      "mood": "boss",
+      "name": "Iron heart",
+      "about": "Lively and dark",
+      "words": "fight robot machine big",
+      "file": "superpowers:rpg-battle-system/music/theme-14.ogg"
+    },
+    {
+      "id": "red-alert",
+      "mood": "boss",
+      "name": "Red alert",
+      "about": "Lively and warm",
+      "words": "fight danger fast alarm",
+      "file": "superpowers:top-down-shooter/music/theme-4.ogg"
+    },
+    {
+      "id": "under-the-mountain",
+      "mood": "boss",
+      "name": "Under the mountain",
+      "about": "Steady and dark",
+      "words": "fight dark big dragon",
+      "file": "superpowers:rpg-battle-system/music/theme-13.ogg"
+    },
+    {
+      "id": "storm-king",
+      "mood": "boss",
+      "name": "Storm king",
+      "about": "Lively and dark",
+      "words": "fight fast big end",
+      "file": "superpowers:rpg-battle-system/music/theme-10.ogg"
+    },
+    {
+      "id": "showdown",
+      "mood": "boss",
+      "name": "Showdown",
+      "about": "Slow and warm",
+      "words": "fight western duel",
+      "file": "superpowers:western-fps-2d/musics/theme-7.ogg"
+    },
+    {
+      "id": "empty-castle",
+      "mood": "spooky",
+      "name": "Empty castle",
+      "about": "Slow and dark",
+      "words": "ghost night dark halloween",
+      "file": "superpowers:medieval-fantasy/music/theme-6.ogg"
+    },
+    {
+      "id": "fog-and-lanterns",
+      "mood": "spooky",
+      "name": "Fog and lanterns",
+      "about": "Steady and warm",
+      "words": "ghost night dark halloween",
+      "file": "superpowers:ninja-adventure/musics/theme-15.ogg"
+    },
+    {
+      "id": "whispering-ice",
+      "mood": "spooky",
+      "name": "Whispering ice",
+      "about": "Steady and warm",
+      "words": "ghost cold winter dark",
+      "file": "superpowers:ninja-adventure/musics/theme-14.ogg"
+    },
+    {
+      "id": "lost-in-space",
+      "mood": "spooky",
+      "name": "Lost in space",
+      "about": "Steady and dark",
+      "words": "space dark alone alien",
+      "file": "superpowers:space-shooter/music/4.ogg"
+    },
+    {
+      "id": "ghost-town",
+      "mood": "spooky",
+      "name": "Ghost town",
+      "about": "Slow and bright",
+      "words": "ghost western empty wind",
+      "file": "superpowers:western-fps-2d/musics/theme-2.ogg"
+    },
+    {
+      "id": "rubber-duck",
+      "mood": "silly",
+      "name": "Rubber duck",
+      "about": "Lively and bright",
+      "words": "funny happy bounce kids",
+      "file": "superpowers:rpg-battle-system/music/theme-2.ogg"
+    },
+    {
+      "id": "wobbly-hat",
+      "mood": "silly",
+      "name": "Wobbly hat",
+      "about": "Lively and warm",
+      "words": "funny happy circus kids",
+      "file": "superpowers:rpg-battle-system/music/theme-4.ogg"
+    },
+    {
+      "id": "dinosaur-disco",
+      "mood": "silly",
+      "name": "Dinosaur disco",
+      "about": "Lively and dark",
+      "words": "funny dance party jungle",
+      "file": "superpowers:prehistoric-platformer/music/theme-2.ogg"
+    },
+    {
+      "id": "cheeky-monkey",
+      "mood": "silly",
+      "name": "Cheeky monkey",
+      "about": "Steady and dark",
+      "words": "funny trick thief kids",
+      "file": "superpowers:rpg-battle-system/music/theme-15.ogg"
+    },
+    {
+      "id": "jungle-jive",
+      "mood": "silly",
+      "name": "Jungle jive",
+      "about": "Steady and warm",
+      "words": "funny dance jungle animals",
+      "file": "superpowers:prehistoric-platformer/music/theme-1.ogg"
+    },
+    {
+      "id": "home-again",
+      "mood": "victory",
+      "name": "Home again",
+      "about": "Lively and bright",
+      "words": "win happy party end",
+      "file": "superpowers:rpg-battle-system/music/theme-8.ogg"
+    },
+    {
+      "id": "gold-medal",
+      "mood": "victory",
+      "name": "Gold medal",
+      "about": "Steady and warm",
+      "words": "win happy sport end",
+      "file": "superpowers:ninja-adventure/musics/theme-9.ogg"
+    },
+    {
+      "id": "hero-returns",
+      "mood": "victory",
+      "name": "The hero returns",
+      "about": "Steady and warm",
+      "words": "win happy space end",
+      "file": "superpowers:space-shooter/music/3.ogg"
+    },
+    {
+      "id": "open-road",
+      "mood": "title",
+      "name": "Open road",
+      "about": "Steady and warm",
+      "words": "menu start begin adventure",
+      "file": "superpowers:western-fps-2d/musics/theme-8.ogg"
+    },
+    {
+      "id": "big-sky",
+      "mood": "title",
+      "name": "Big sky",
+      "about": "Steady and warm",
+      "words": "menu start begin western adventure",
+      "file": "superpowers:western-fps-2d/musics/theme-3.ogg"
+    },
+    {
+      "id": "once-upon-a-time",
+      "mood": "title",
+      "name": "Once upon a time",
+      "about": "Steady and warm",
+      "words": "menu start begin story castle",
+      "file": "superpowers:medieval-fantasy/music/theme-5.ogg"
+    },
+    {
+      "id": "neon-lights",
+      "mood": "title",
+      "name": "Neon lights",
+      "about": "Steady and dark",
+      "words": "menu start begin city night",
+      "file": "superpowers:top-down-shooter/music/theme-2.ogg"
+    }
+  ]
+}

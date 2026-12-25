@@ -1,0 +1,132 @@
+{
+  "id": "murk-drift",
+  "thing": "Murk",
+  "look": {
+    "name": "drift",
+    "madeFor": "flat",
+    "fps": 6,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 11,
+      "y": 34
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 8
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          },
+          {
+            "x": 88,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          },
+          {
+            "x": 176,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          },
+          {
+            "x": 264,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          },
+          {
+            "x": 352,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          },
+          {
+            "x": 440,
+            "y": 0,
+            "w": 88,
+            "h": 136
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "murk-drift.webp",
+    "bytes": 10848,
+    "sha256": "c62f112fc074959d467b95998353b45a8e697fd9cec1c790e83dc88052206268",
+    "width": 528,
+    "height": 136,
+    "drawnAs": {
+      "file": "murk-drift.png",
+      "sha256": "6be060f1a85d6dbcfeb47d50d9193237986d01928bac036e8bb4b669e3844230"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Murk",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "1a4c20eef470c7ca154ce529c96d28f7d0b5ee2d3d98328b4bea6fae4c0c2936"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "4eb3bbf65dffd47a33727dace9e3f7cbb30e022631e891dc44a860b442cf97c6"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "56a00dc87e7677ce226108fbd0b20a6184599d16b2a0ed6e9ace4e95571c57e6"
+      },
+      {
+        "file": "tools/render/models/loaf-cellar.mjs",
+        "sha256": "deb5584aa094a30eae133f3a52d5ec7586fe0c0d5850029a7aa61898ca76e486"
+      },
+      {
+        "file": "tools/render/models/loaf-murk.mjs",
+        "sha256": "d6e37db45952293889ae845e87e67bf70618d5340ae9628087efc22daa56ca3d"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "none"
+  }
+}

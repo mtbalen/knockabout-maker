@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>Keep Them Honest: one drive</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="../../shared/page/style.css" />
+  </head>
+  <body>
+    <main>
+      <div id="stage">
+        <canvas id="game" tabindex="0" aria-label="Keep Them Honest: one drive, a game"></canvas>
+        <button id="cover" type="button">Loading</button>
+      </div>
+      <section id="keys" hidden>
+        <p><kbd>Space</kbd> starts the play</p>
+        <p>To throw: press a number, or <kbd>Enter</kbd> for the next and <kbd>Space</kbd> to throw</p>
+        <p><kbd>↑</kbd> <kbd>↓</kbd> <kbd>←</kbd> <kbd>→</kbd> or <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to run</p>
+        <p><kbd>Space</kbd> just before a tackle: stiff-arm</p>
+        <p>Defending: the arrows steer the player with the gold ring, <kbd>Enter</kbd> changes to the one nearest the ball, and <kbd>Space</kbd> dives, reaches for a pass, or fights off a block</p>
+        <p>Kicking: <kbd>Space</kbd> when the marker is over the gold</p>
+        <p>After the whistle, <kbd>Space</kbd> goes straight on</p>
+        <p>Touch: left thumb runs; Throw and Next are on the right</p>
+        <p><kbd>P</kbd> or <kbd>Esc</kbd> to pause</p>
+      </section>
+      <nav>
+        <button id="help" type="button" aria-expanded="false" aria-controls="keys" aria-label="Keys">?</button>
+        <button id="sound" type="button" aria-label="Sound"></button>
+        <button id="pause" type="button" aria-label="Pause">II</button>
+      </nav>
+    </main>
+    <script type="module" src="../../shared/page/main.ts"></script>
+  </body>
+</html>

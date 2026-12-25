@@ -1,0 +1,113 @@
+.so-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.so-list {
+  max-height: 18.25rem;
+  overflow-y: auto;
+}
+.so-room {
+  height: 18.25rem;
+}
+.so-title {
+  padding: 0 1px 4px;
+  color: var(--quiet);
+  font-size: var(--size-least);
+}
+[role="group"] + [role="group"] > .so-title {
+  padding-top: 10px;
+}
+.so-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr));
+  gap: 5px;
+}
+.so-option {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-height: var(--row);
+  padding: 3px 9px;
+  border: var(--stroke) solid var(--hair);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+.so-option .icon {
+  flex: none;
+}
+.so-option:hover {
+  background: var(--selected);
+}
+.so-option[aria-selected="true"] {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--panel);
+}
+/* It keeps its place while nothing is chosen, so that nothing jumps under the pointer. */
+.so-about {
+  min-height: 1.4em;
+}
+.so-buttons,
+.so-field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.so-sheet {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+}
+.so-box > .link {
+  align-self: flex-start;
+}
+.so-more {
+  padding-top: 8px;
+  border-top: var(--stroke) solid var(--hair);
+}
+.so-kinds {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr));
+  gap: 5px;
+}
+.so-kinds .chosen {
+  border-color: var(--when);
+  box-shadow: inset 0 -3px var(--when);
+}
+.so-wave {
+  display: block;
+  width: 100%;
+  height: 3.5rem;
+  color: var(--when);
+}
+.so-sliders {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 6px 18px;
+}
+.so-sliders input {
+  display: block;
+  width: 100%;
+  height: 24px;
+  margin: 0;
+  accent-color: var(--when);
+}
+/* The way to keep it is always in sight, however small the pane is: it stands on the lower edge until the box ends. */
+.so-foot {
+  position: sticky;
+  bottom: 0;
+  z-index: 1;
+  padding: 8px 0;
+  background: var(--panel);
+  border-top: var(--stroke) solid var(--hair);
+}
+.dialog .so-foot {
+  bottom: -20px;
+}
+/* The list of rules has this much room at its end. */
+.rb-rules .so-foot {
+  bottom: -40px;
+}

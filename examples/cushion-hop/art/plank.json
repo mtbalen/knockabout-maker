@@ -1,0 +1,41 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 50,
+      "y": 2
+    },
+    "shape": {
+      "kind": "box",
+      "x": -48,
+      "y": 0,
+      "w": 96,
+      "h": 12
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 400,
+            "h": 80
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "plank.png",
+    "sha256": "b63993fc922e446b798ce0c7b3e37a220b97684c1c3c2210ba127b228fed8f22",
+    "width": 400,
+    "height": 80
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

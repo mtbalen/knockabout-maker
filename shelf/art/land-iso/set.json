@@ -1,0 +1,602 @@
+{
+ "set": "land-iso",
+ "title": "Landscape isometric",
+ "about": "Mountains, sky and weather, desert, jungle and swamp",
+ "source": "knockabout-art",
+ "style": "rendered",
+ "view": "isometric",
+ "density": 4,
+ "items": [
+  {
+   "id": "mountain",
+   "kind": "thing",
+   "name": "Mountain",
+   "description": "A grey mountain with snow on top",
+   "words": "nature landscape rock high climb snow alps",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mountain.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    140,
+    134
+   ],
+   "ground": [
+    -103.25,
+    -64.5,
+    212.5,
+    124.5
+   ],
+   "solidHeight": 130
+  },
+  {
+   "id": "mountain-red",
+   "kind": "thing",
+   "name": "Red mountain",
+   "description": "A red mountain of the desert",
+   "words": "nature landscape rock high canyon",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "mountain-red.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    96,
+    97
+   ],
+   "ground": [
+    -77,
+    -60.25,
+    152,
+    118.75
+   ],
+   "solidHeight": 83
+  },
+  {
+   "id": "hill",
+   "kind": "thing",
+   "name": "Hill",
+   "description": "A round green hill",
+   "words": "nature landscape grass meadow mound",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "hill.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    80,
+    61
+   ],
+   "ground": [
+    -62,
+    -46,
+    123.75,
+    92
+   ],
+   "solidHeight": 44
+  },
+  {
+   "id": "volcano",
+   "kind": "thing",
+   "name": "Volcano",
+   "description": "A volcano with red hot lava",
+   "words": "nature landscape lava fire eruption hot danger",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "volcano.png",
+      "count": 3
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    137,
+    143
+   ],
+   "ground": [
+    -97.75,
+    -89.5,
+    195.75,
+    178.75
+   ],
+   "solidHeight": 96
+  },
+  {
+   "id": "waterfall",
+   "kind": "thing",
+   "name": "Waterfall",
+   "description": "Water that falls over a cliff",
+   "words": "nature landscape water river cliff lake",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "waterfall.png",
+      "count": 5
+     }
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    68,
+    119
+   ],
+   "ground": [
+    -57,
+    -22,
+    114.5,
+    60.25
+   ],
+   "solidHeight": 103
+  },
+  {
+   "id": "rock-arch",
+   "kind": "thing",
+   "name": "Rock arch",
+   "description": "An arch of rock to walk through",
+   "words": "nature landscape gate stone way through canyon",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rock-arch.png"
+     ]
+    }
+   ],
+   "anchor": [
+    61,
+    75
+   ],
+   "ground": [
+    -51,
+    -18,
+    105,
+    35.75
+   ],
+   "solidHeight": 61
+  },
+  {
+   "id": "cave",
+   "kind": "thing",
+   "name": "Cave",
+   "description": "A dark cave in a rock",
+   "words": "nature landscape way in bear dark mountain",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cave.png"
+     ]
+    }
+   ],
+   "anchor": [
+    76,
+    75
+   ],
+   "ground": [
+    -53.25,
+    -32.75,
+    104.5,
+    65
+   ],
+   "solidHeight": 64
+  },
+  {
+   "id": "sun",
+   "kind": "thing",
+   "name": "Sun",
+   "description": "A yellow sun with rays that turn",
+   "words": "sky weather summer day shine warm",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "sun.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    42,
+    65
+   ],
+   "body": "none",
+   "solidHeight": 49
+  },
+  {
+   "id": "rainbow",
+   "kind": "thing",
+   "name": "Rainbow",
+   "description": "A rainbow in seven colours",
+   "words": "sky weather colours rain sun bow",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "rainbow.png"
+     ]
+    }
+   ],
+   "anchor": [
+    114,
+    99
+   ],
+   "body": "none",
+   "solidHeight": 70
+  },
+  {
+   "id": "fluffy-cloud",
+   "kind": "thing",
+   "name": "Fluffy cloud",
+   "description": "A white cloud",
+   "words": "sky weather white soft",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fluffy-cloud.png"
+     ]
+    }
+   ],
+   "anchor": [
+    47,
+    46
+   ],
+   "body": "none",
+   "solidHeight": 31
+  },
+  {
+   "id": "rain-cloud",
+   "kind": "thing",
+   "name": "Rain cloud",
+   "description": "A grey cloud with rain",
+   "words": "sky weather rain wet storm drops",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 8,
+     "frames": {
+      "strip": "rain-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    47,
+    76
+   ],
+   "body": "none",
+   "solidHeight": 50
+  },
+  {
+   "id": "thunder-cloud",
+   "kind": "thing",
+   "name": "Thunder cloud",
+   "description": "A dark cloud with a flash of lightning",
+   "words": "sky weather lightning storm flash electric danger",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "thunder-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    47,
+    82
+   ],
+   "body": "none",
+   "solidHeight": 66
+  },
+  {
+   "id": "snow-cloud",
+   "kind": "thing",
+   "name": "Snow cloud",
+   "description": "A cloud with snow",
+   "words": "sky weather snow winter flakes cold",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 5,
+     "frames": {
+      "strip": "snow-cloud.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    47,
+    76
+   ],
+   "body": "none",
+   "solidHeight": 49
+  },
+  {
+   "id": "tall-cactus",
+   "kind": "thing",
+   "name": "Tall cactus",
+   "description": "A tall cactus with two arms",
+   "words": "nature landscape desert cowboy plant prickly",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "tall-cactus.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    25,
+    67
+   ],
+   "ground": [
+    -8,
+    -8,
+    16,
+    16
+   ],
+   "solidHeight": 61
+  },
+  {
+   "id": "round-cactus",
+   "kind": "thing",
+   "name": "Round cactus",
+   "description": "A small round cactus with a flower",
+   "words": "nature landscape desert plant prickly",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "round-cactus.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    20,
+    29
+   ],
+   "ground": [
+    -11.75,
+    -11.75,
+    23.75,
+    23.75
+   ],
+   "solidHeight": 25
+  },
+  {
+   "id": "pyramid",
+   "kind": "thing",
+   "name": "Pyramid",
+   "description": "A great pyramid of yellow stone",
+   "words": "nature landscape egypt desert pharaoh tomb mummy",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "pyramid.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    153,
+    120
+   ],
+   "ground": [
+    -75,
+    -75,
+    150,
+    152.5
+   ],
+   "solidHeight": 110
+  },
+  {
+   "id": "cow-skull",
+   "kind": "thing",
+   "name": "Dry skull",
+   "description": "The skull of an animal with horns",
+   "words": "desert bones cowboy cactus",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "cow-skull.png"
+     ]
+    }
+   ],
+   "anchor": [
+    17,
+    28
+   ],
+   "body": "none",
+   "solidHeight": 16
+  },
+  {
+   "id": "jungle-tree",
+   "kind": "thing",
+   "name": "Jungle tree",
+   "description": "A giant tree with vines",
+   "words": "nature landscape jungle rainforest high wood monkey",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "jungle-tree.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    75,
+    160
+   ],
+   "ground": 8,
+   "solidHeight": 145
+  },
+  {
+   "id": "fern",
+   "kind": "thing",
+   "name": "Fern",
+   "description": "A bush with long leaves",
+   "words": "nature landscape jungle plant bush leaves",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "fern.png"
+     ]
+    }
+   ],
+   "anchor": [
+    39,
+    33
+   ],
+   "body": "none",
+   "solidHeight": 21
+  },
+  {
+   "id": "banana-plant",
+   "kind": "thing",
+   "name": "Banana plant",
+   "description": "A plant with big leaves and bananas",
+   "words": "nature landscape jungle fruit tree monkey",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "banana-plant.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    61,
+    99
+   ],
+   "ground": 8,
+   "solidHeight": 74
+  },
+  {
+   "id": "temple",
+   "kind": "thing",
+   "name": "Jungle temple",
+   "description": "An old temple with steps and a stone face",
+   "words": "nature landscape ruins ancient jungle treasure",
+   "group": "Buildings",
+   "looks": [
+    {
+     "name": "Usual",
+     "frames": [
+      "temple.png"
+     ]
+    }
+   ],
+   "traits": [
+    "solid"
+   ],
+   "anchor": [
+    117,
+    148
+   ],
+   "ground": [
+    -65,
+    -50,
+    130,
+    124.75
+   ],
+   "solidHeight": 137
+  },
+  {
+   "id": "swamp-pool",
+   "kind": "thing",
+   "name": "Swamp",
+   "description": "A green pool with bubbles, reeds and a lily",
+   "words": "nature landscape mud marsh bog frog water",
+   "group": "Nature",
+   "looks": [
+    {
+     "name": "Usual",
+     "fps": 4,
+     "frames": {
+      "strip": "swamp-pool.png",
+      "count": 4
+     }
+    }
+   ],
+   "anchor": [
+    51,
+    59
+   ],
+   "ground": [
+    -40,
+    -26.5,
+    80,
+    52.75
+   ],
+   "solidHeight": 6
+  }
+ ]
+}

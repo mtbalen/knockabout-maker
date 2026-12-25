@@ -1,0 +1,82 @@
+{
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 23,
+      "y": 40
+    },
+    "shape": {
+      "kind": "box",
+      "x": -14,
+      "y": -32,
+      "w": 28,
+      "h": 32
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          },
+          {
+            "x": 184,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          },
+          {
+            "x": 184,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      },
+      {
+        "mirrorOf": 0
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          },
+          {
+            "x": 184,
+            "y": 0,
+            "w": 184,
+            "h": 176
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "puff.png",
+    "sha256": "9d670cf572eca9ec1a2b1243e2ddc767d354c88d773f1a67d4869eb4f1ea0c93",
+    "width": 1104,
+    "height": 176
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

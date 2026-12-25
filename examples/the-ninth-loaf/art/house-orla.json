@@ -1,0 +1,83 @@
+{
+  "id": "house-orla",
+  "thing": "Orla's house",
+  "look": {
+    "name": "still",
+    "madeFor": "flat",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 68,
+      "y": 157
+    },
+    "shape": {
+      "kind": "box",
+      "x": -62,
+      "y": -86,
+      "w": 124,
+      "h": 86
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 544,
+            "h": 684
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "house-orla.webp",
+    "bytes": 41460,
+    "sha256": "b8e429269957bb19d50f834cea20ebfb28ed2a6b9dda155de7a46884ee77f562",
+    "width": 544,
+    "height": 684,
+    "drawnAs": {
+      "file": "house-orla.png",
+      "sha256": "f84b5290a6f4927cdf485aeab99cba09601cca7088c3578352fdbf24a7173662"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Orla's house",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "1a4c20eef470c7ca154ce529c96d28f7d0b5ee2d3d98328b4bea6fae4c0c2936"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

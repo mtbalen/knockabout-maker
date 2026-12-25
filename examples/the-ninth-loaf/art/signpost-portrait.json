@@ -1,0 +1,107 @@
+{
+  "id": "signpost-portrait",
+  "thing": "Signpost",
+  "look": {
+    "name": "portrait",
+    "madeFor": "flat",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 0,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "signpost-portrait.webp",
+    "bytes": 3002,
+    "sha256": "09b94752a14d19df9658e0d064fc0816d27a10f1fa2e8e8fc0bdf5200dec4dc3",
+    "width": 256,
+    "height": 256,
+    "drawnAs": {
+      "file": "signpost-portrait.png",
+      "sha256": "615e93d21591830eb9d6479565183adcaafed4975ee66260010496f1e467b43c"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Signpost",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "632f7fd2aac9587cf9ffbcfd64872bcca31a78951e7bdc5c939e7f1f43912ed5"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "144bfe2c1e99a535a2dacc757f56352ebfec2d66fb79ca3a3fc7dc394bf3ea9b"
+      },
+      {
+        "file": "tools/render/models/loaf-dog.mjs",
+        "sha256": "1a4c20eef470c7ca154ce529c96d28f7d0b5ee2d3d98328b4bea6fae4c0c2936"
+      },
+      {
+        "file": "tools/render/models/loaf-houses.mjs",
+        "sha256": "eac3fe3302bdcaf971bf362fc961f7b4f76f1caa5aaee80f91e040277fb4437a"
+      },
+      {
+        "file": "tools/render/models/loaf-ground.mjs",
+        "sha256": "c859e235995ffaecca7e95b5afb8063f3d0a7d2cc44f3c2b02b3f808315fe218"
+      },
+      {
+        "file": "tools/render/models/loaf-land.mjs",
+        "sha256": "4eb3bbf65dffd47a33727dace9e3f7cbb30e022631e891dc44a860b442cf97c6"
+      },
+      {
+        "file": "tools/render/models/loaf-village.mjs",
+        "sha256": "ca7cac959363334e526df0b8c338407eaa12ddffe767b9d7d272f6fd16a9d5f3"
+      },
+      {
+        "file": "tools/render/models/loaf-cellar.mjs",
+        "sha256": "79056bd52a7a5d68862dc031c7b661801370506d0c20263fa969423bdc1f046d"
+      },
+      {
+        "file": "tools/render/models/loaf-murk.mjs",
+        "sha256": "d6e37db45952293889ae845e87e67bf70618d5340ae9628087efc22daa56ca3d"
+      },
+      {
+        "file": "tools/render/models/loaf-things.mjs",
+        "sha256": "d5cebae0bed379d11a97b0ea92ffeecb579d996631c9f57c71d0467c6a38c152"
+      },
+      {
+        "file": "tools/render/models/loaf-title.mjs",
+        "sha256": "2f356c069549b01e4e8cf046392d75e4eb78019249534672a80d73defc0ba3fe"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "fe0ce93896f61148a77252e597d5abd987a11b8a95f9b9d3b7afdfd79f7c396a"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

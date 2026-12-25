@@ -1,0 +1,653 @@
+{
+  "format": 1,
+  "id": "p_moth",
+  "title": "Tiny Moth Supper",
+  "author": "",
+  "viewSize": {
+    "width": 640,
+    "height": 360
+  },
+  "picture": "pixel",
+  "barColour": "#1c1a24",
+  "firstScene": "s_wardrobe",
+  "scenes": [
+    {
+      "id": "s_wardrobe",
+      "name": "Wardrobe",
+      "view": {
+        "kind": "flat",
+        "tile": {
+          "width": 32,
+          "height": 32
+        }
+      },
+      "width": 640,
+      "height": 360,
+      "background": "#3a2f45",
+      "layers": [
+        {
+          "id": "l_main",
+          "name": "Main",
+          "fixed": false,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true
+        },
+        {
+          "id": "l_words",
+          "name": "Words",
+          "fixed": true,
+          "parallax": {
+            "x": 1,
+            "y": 1
+          },
+          "opacity": 100,
+          "visible": true
+        }
+      ],
+      "copies": [
+        {
+          "id": "c_crumb",
+          "thing": "t_crumb",
+          "layer": "l_main",
+          "x": 320,
+          "y": 180
+        },
+        {
+          "id": "c_jumper1",
+          "thing": "t_jumper",
+          "layer": "l_main",
+          "x": 90,
+          "y": 80
+        },
+        {
+          "id": "c_jumper2",
+          "thing": "t_jumper",
+          "layer": "l_main",
+          "x": 540,
+          "y": 290,
+          "values": {
+            "v_points": 25
+          }
+        },
+        {
+          "id": "c_ball",
+          "thing": "t_mothball",
+          "layer": "l_main",
+          "x": 60,
+          "y": 300,
+          "traits": {
+            "bouncer": {
+              "settings": {
+                "speed": 120
+              }
+            }
+          }
+        },
+        {
+          "id": "c_message",
+          "thing": "t_message",
+          "layer": "l_words",
+          "x": 320,
+          "y": 24
+        }
+      ],
+      "values": [
+        {
+          "id": "v_over",
+          "name": "Supper is over",
+          "type": "yesNo",
+          "start": false
+        }
+      ],
+      "useSharedRules": true,
+      "rules": {
+        "items": [
+          {
+            "kind": "note",
+            "id": "r_note",
+            "text": "Each Jumper has its own Points."
+          },
+          {
+            "kind": "rule",
+            "id": "r_eat",
+            "when": [
+              {
+                "id": "x_eat1",
+                "test": "copy.touches",
+                "with": {
+                  "a": {
+                    "ref": "t_crumb"
+                  },
+                  "b": {
+                    "ref": "t_jumper"
+                  }
+                }
+              }
+            ],
+            "do": [
+              {
+                "id": "x_eat2",
+                "act": "value.add",
+                "with": {
+                  "amount": {
+                    "f": "[t_jumper.v_points]"
+                  },
+                  "value": {
+                    "value": "v_score"
+                  }
+                }
+              },
+              {
+                "id": "x_eat3",
+                "act": "copy.remove",
+                "with": {
+                  "who": {
+                    "ref": "t_jumper"
+                  }
+                }
+              },
+              {
+                "id": "x_eat4",
+                "act": "copy.changeProperty",
+                "with": {
+                  "who": {
+                    "ref": "t_crumb"
+                  },
+                  "property": "size",
+                  "by": 20
+                }
+              }
+            ]
+          },
+          {
+            "kind": "section",
+            "id": "r_endings",
+            "name": "Endings",
+            "items": [
+              {
+                "kind": "rule",
+                "id": "r_lose",
+                "when": [
+                  {
+                    "id": "x_lose1",
+                    "test": "copy.touches",
+                    "with": {
+                      "a": {
+                        "ref": "t_mothball"
+                      },
+                      "b": {
+                        "ref": "t_crumb"
+                      }
+                    }
+                  },
+                  {
+                    "id": "x_lose2",
+                    "test": "value.isYes",
+                    "with": {
+                      "value": {
+                        "value": "v_over"
+                      }
+                    },
+                    "not": true
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_lose3",
+                    "act": "copy.remove",
+                    "with": {
+                      "who": {
+                        "ref": "t_crumb"
+                      }
+                    }
+                  },
+                  {
+                    "id": "x_lose4",
+                    "act": "text.set",
+                    "with": {
+                      "who": {
+                        "ref": "t_message"
+                      },
+                      "text": "Mothballed!"
+                    }
+                  },
+                  {
+                    "id": "x_lose5",
+                    "act": "value.set",
+                    "with": {
+                      "value": {
+                        "value": "v_over"
+                      },
+                      "to": true
+                    }
+                  },
+                  {
+                    "id": "x_lose6",
+                    "act": "timer.start",
+                    "with": {
+                      "name": "Again",
+                      "seconds": 2
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "rule",
+                "id": "r_win",
+                "when": [
+                  {
+                    "id": "x_win1",
+                    "test": "copy.noneLeft",
+                    "with": {
+                      "who": {
+                        "ref": "t_jumper"
+                      }
+                    }
+                  },
+                  {
+                    "id": "x_win2",
+                    "test": "value.isYes",
+                    "with": {
+                      "value": {
+                        "value": "v_over"
+                      }
+                    },
+                    "not": true
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_win3",
+                    "act": "text.set",
+                    "with": {
+                      "who": {
+                        "ref": "t_message"
+                      },
+                      "text": {
+                        "f": "\"All eaten! Score \" & [v_score]"
+                      }
+                    }
+                  },
+                  {
+                    "id": "x_win4",
+                    "act": "value.set",
+                    "with": {
+                      "value": {
+                        "value": "v_over"
+                      },
+                      "to": true
+                    }
+                  },
+                  {
+                    "id": "x_win5",
+                    "act": "timer.start",
+                    "with": {
+                      "name": "Again",
+                      "seconds": 2
+                    }
+                  }
+                ]
+              },
+              {
+                "kind": "rule",
+                "id": "r_again",
+                "when": [
+                  {
+                    "id": "x_again1",
+                    "test": "timer.finishes",
+                    "with": {
+                      "name": "Again"
+                    }
+                  }
+                ],
+                "do": [
+                  {
+                    "id": "x_again2",
+                    "act": "game.restart",
+                    "with": {}
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "cameraStart": {
+        "x": 320,
+        "y": 180
+      }
+    }
+  ],
+  "things": [
+    {
+      "id": "t_crumb",
+      "name": "Crumb",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_crumb",
+          "name": "Flutter",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_moth",
+                  "x": 0,
+                  "y": 0,
+                  "w": 24,
+                  "h": 24
+                },
+                {
+                  "image": "a_moth",
+                  "x": 24,
+                  "y": 0,
+                  "w": 24,
+                  "h": 24
+                }
+              ]
+            }
+          ],
+          "fps": 8,
+          "repeats": "loop",
+          "anchor": {
+            "x": 12,
+            "y": 12
+          },
+          "shape": {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "r": 9
+          },
+          "solidHeight": 16
+        }
+      ],
+      "traits": [
+        {
+          "type": "topDownMover",
+          "on": true,
+          "settings": {
+            "topSpeed": 160
+          }
+        },
+        {
+          "type": "screenWrap",
+          "on": true,
+          "settings": {}
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_jumper",
+      "name": "Jumper",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_jumper",
+          "name": "Woolly",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_jumper",
+                  "x": 0,
+                  "y": 0,
+                  "w": 32,
+                  "h": 32
+                }
+              ]
+            }
+          ],
+          "fps": 1,
+          "repeats": "loop",
+          "anchor": {
+            "x": 16,
+            "y": 16
+          },
+          "shape": {
+            "kind": "box",
+            "x": -14,
+            "y": -12,
+            "w": 28,
+            "h": 26
+          },
+          "solidHeight": 8
+        }
+      ],
+      "traits": [],
+      "values": [
+        {
+          "id": "v_points",
+          "name": "Points",
+          "type": "number",
+          "start": 10
+        }
+      ]
+    },
+    {
+      "id": "t_mothball",
+      "name": "Mothball",
+      "kind": "picture",
+      "looks": [
+        {
+          "id": "k_mothball",
+          "name": "Roll",
+          "madeFor": "flat",
+          "facings": [
+            {
+              "frames": [
+                {
+                  "image": "a_mothball",
+                  "x": 0,
+                  "y": 0,
+                  "w": 16,
+                  "h": 16
+                }
+              ]
+            }
+          ],
+          "fps": 1,
+          "repeats": "loop",
+          "anchor": {
+            "x": 8,
+            "y": 8
+          },
+          "shape": {
+            "kind": "circle",
+            "x": 0,
+            "y": 0,
+            "r": 8
+          },
+          "solidHeight": 16
+        }
+      ],
+      "traits": [
+        {
+          "type": "bouncer",
+          "on": true,
+          "settings": {
+            "speed": 90,
+            "startAngle": 45
+          }
+        }
+      ],
+      "values": []
+    },
+    {
+      "id": "t_message",
+      "name": "Message",
+      "kind": "text",
+      "looks": [],
+      "traits": [],
+      "values": [],
+      "text": {
+        "content": {
+          "f": "\"Score \" & [v_score] & \"   Best \" & [v_best]"
+        },
+        "size": 16,
+        "colour": "#ffffff",
+        "align": "centre",
+        "width": 600,
+        "height": 24
+      }
+    }
+  ],
+  "groups": [],
+  "values": [
+    {
+      "id": "v_score",
+      "name": "Score",
+      "type": "number",
+      "start": 0
+    },
+    {
+      "id": "v_best",
+      "name": "Best",
+      "type": "number",
+      "start": 0,
+      "saved": true
+    }
+  ],
+  "controls": [
+    {
+      "id": "i_left",
+      "name": "Left",
+      "player": 1,
+      "role": "left",
+      "keys": [
+        "ArrowLeft",
+        "KeyA"
+      ],
+      "gamepad": [
+        "dpadLeft"
+      ]
+    },
+    {
+      "id": "i_right",
+      "name": "Right",
+      "player": 1,
+      "role": "right",
+      "keys": [
+        "ArrowRight",
+        "KeyD"
+      ],
+      "gamepad": [
+        "dpadRight"
+      ]
+    },
+    {
+      "id": "i_up",
+      "name": "Up",
+      "player": 1,
+      "role": "up",
+      "keys": [
+        "ArrowUp",
+        "KeyW"
+      ],
+      "gamepad": [
+        "dpadUp"
+      ]
+    },
+    {
+      "id": "i_down",
+      "name": "Down",
+      "player": 1,
+      "role": "down",
+      "keys": [
+        "ArrowDown",
+        "KeyS"
+      ],
+      "gamepad": [
+        "dpadDown"
+      ]
+    }
+  ],
+  "paths": [],
+  "tilesets": [],
+  "palette": [],
+  "sharedRules": {
+    "items": [
+      {
+        "kind": "rule",
+        "id": "r_best",
+        "when": [
+          {
+            "id": "x_best1",
+            "test": "value.compare",
+            "with": {
+              "left": {
+                "f": "[v_score]"
+              },
+              "op": ">",
+              "right": {
+                "f": "[v_best]"
+              }
+            }
+          }
+        ],
+        "do": [
+          {
+            "id": "x_best2",
+            "act": "value.set",
+            "with": {
+              "value": {
+                "value": "v_best"
+              },
+              "to": {
+                "f": "[v_score]"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "assets": [
+    {
+      "id": "a_moth",
+      "name": "Moth",
+      "kind": "image",
+      "file": "assets/a7bd6196f4197aa89ead132ae0948f56759762566020b1c2d66f7865994f43b6.png",
+      "bytes": 412,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 48,
+      "height": 24
+    },
+    {
+      "id": "a_jumper",
+      "name": "Jumper",
+      "kind": "image",
+      "file": "assets/bf263da9cba1cbd2f4e4be2b830c1f226a9d357fd9e4184f476f67877993d7d4.png",
+      "bytes": 388,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "id": "a_mothball",
+      "name": "Mothball",
+      "kind": "image",
+      "file": "assets/84965e40b07c8df98b8951e181fd9bac87158ec74774afcee37d179b5b113209.png",
+      "bytes": 201,
+      "author": "Knockabout",
+      "sourceUrl": "",
+      "licence": "CC0-1.0",
+      "origin": "drawn",
+      "width": 16,
+      "height": 16
+    }
+  ]
+}

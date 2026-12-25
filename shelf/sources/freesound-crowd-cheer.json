@@ -1,0 +1,21 @@
+{
+  "id": "freesound-crowd-cheer",
+  "title": "Crowd Cheer",
+  "author": {
+    "name": "FoolBoyMedia",
+    "url": "https://freesound.org/people/FoolBoyMedia/"
+  },
+  "sourceUrl": "https://freesound.org/people/FoolBoyMedia/sounds/397434/",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "Page: \"Creative Commons 0\"; \"You can copy, modify, distribute and perform the sound, even for commercial purposes\".",
+    "pageCapture": "",
+    "archiveLicence": "the page of the sound",
+    "archiveSha256": "013fb6874fa3b7ee383755130a8dbb8d838327ea75186e32c78ac556e9360184",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "window-light",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 1,
+    "anchor": {
+      "x": 30,
+      "y": 30
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 60,
+            "h": 60
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "window-light.png",
+    "sha256": "3496cd0af1feeb92c99b5b6b40d593316ee18a681c664114e130c15f26360ccc",
+    "width": 60,
+    "height": 60
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "look": {
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 10,
+      "y": 10
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 9
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 80,
+            "h": 80
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "pie.png",
+    "sha256": "d2f66c247c8cc0bb74a5b54db71dddf73dc3549b6bc99ffd6d2b87de8c11467c",
+    "width": 80,
+    "height": 80
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

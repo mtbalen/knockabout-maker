@@ -1,0 +1,65 @@
+/* Under the Rulebook, which makes room for it. */
+.bench:has(> .challenges):not(.panes-stage) {
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.bench:has(> .challenges):not(.panes-stage) > :not(.challenges, .lesson, [data-pane="rulebook"]) {
+  grid-row: 1 / 3;
+}
+.bench > .challenges {
+  grid-row: 2;
+  grid-column: -2;
+  padding: 4px 8px 4px 12px;
+  background: var(--panel);
+  border-top: var(--stroke) solid var(--hair);
+}
+.panes-stage > .challenges {
+  display: none;
+}
+.challenges header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.challenges h2 {
+  margin: 0;
+  font: 700 var(--size-small) / 1.2 var(--font-head);
+}
+.challenges ul {
+  display: grid;
+  gap: 4px;
+  margin: 2px 0 8px;
+  padding: 0;
+  list-style: none;
+}
+.challenges li {
+  display: flex;
+  gap: 8px;
+  font-size: var(--size-small);
+  line-height: 1.35;
+}
+.challenges .mark {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  margin-top: 1px;
+  border: var(--stroke) solid var(--line);
+}
+.challenges .mark svg {
+  width: 12px;
+  height: 12px;
+}
+.challenges .done .mark {
+  color: var(--good);
+  border-color: var(--good);
+}
+/* Nobody can tell when it is done, so there is no box that would wait for a tick. */
+.challenges .free .mark {
+  width: 6px;
+  height: 6px;
+  margin: 7px 5px 0;
+  background: var(--quiet);
+  border: 0;
+  border-radius: 50%;
+}

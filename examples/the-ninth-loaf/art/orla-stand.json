@@ -1,0 +1,128 @@
+{
+  "id": "orla-stand",
+  "thing": "Orla",
+  "look": {
+    "name": "stand",
+    "madeFor": "flat",
+    "fps": 1.2,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 8,
+      "y": 34
+    },
+    "shape": {
+      "kind": "circle",
+      "x": 0,
+      "y": 0,
+      "r": 8
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 64,
+            "h": 152
+          },
+          {
+            "x": 64,
+            "y": 0,
+            "w": 64,
+            "h": 152
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 152,
+            "w": 64,
+            "h": 152
+          },
+          {
+            "x": 64,
+            "y": 152,
+            "w": 64,
+            "h": 152
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 304,
+            "w": 64,
+            "h": 152
+          },
+          {
+            "x": 64,
+            "y": 304,
+            "w": 64,
+            "h": 152
+          }
+        ]
+      },
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 456,
+            "w": 64,
+            "h": 152
+          },
+          {
+            "x": 64,
+            "y": 456,
+            "w": 64,
+            "h": 152
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "orla-stand.webp",
+    "bytes": 36500,
+    "sha256": "c697b82b2466aa467ee6f53fd9a9acd81ceee3ee8865f88646b1fe52f8babddc",
+    "width": 128,
+    "height": 608,
+    "drawnAs": {
+      "file": "orla-stand.png",
+      "sha256": "84db8143d5c200b7b356ad8ae0db773a8c4c387f736ede1484f1a1c729f85dec"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Orla",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

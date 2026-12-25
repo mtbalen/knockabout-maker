@@ -1,0 +1,38 @@
+{
+  "id": "dog-eyes",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 6,
+      "y": 3
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 48,
+            "h": 24
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "dog-eyes.png",
+    "sha256": "085dab4083c80c8847151613e08ee0499f5f1a5b5247e417d20d8c75320cefdd",
+    "width": 48,
+    "height": 24
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

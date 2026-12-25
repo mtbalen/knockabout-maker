@@ -1,0 +1,71 @@
+{
+  "id": "bram-portrait-pleased",
+  "thing": "Bram",
+  "look": {
+    "name": "portrait pleased",
+    "madeFor": "flat",
+    "fps": 8,
+    "repeats": "loop",
+    "density": 4,
+    "anchor": {
+      "x": 0,
+      "y": 0
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 256,
+            "h": 256
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "bram-portrait-pleased.webp",
+    "bytes": 17848,
+    "sha256": "5996828ba1d3ceceeb4f7e4c59a60ce431c61ca63a74430afd95e448a2107cb0",
+    "width": 256,
+    "height": 256,
+    "drawnAs": {
+      "file": "bram-portrait-pleased.png",
+      "sha256": "303a2f7431b25f7e6cfbe0d93a42962ce8c618b5f9f3e5fd6d33ecb371a21d45"
+    }
+  },
+  "source": {
+    "origin": "own",
+    "title": "Bram",
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0",
+    "models": [
+      {
+        "file": "tools/render/models/loaf-people.mjs",
+        "sha256": "7619c3ed9ba4a68ef7b757e662b535e4b0670f9d4862f335dae9c134f82c7f07"
+      },
+      {
+        "file": "tools/render/models/loaf-portraits.mjs",
+        "sha256": "c9afc68e9c6be60afe96f72f465254c86db9a5081c297f59d159f338a9871d80"
+      },
+      {
+        "file": "tools/render/models/coach.mjs",
+        "sha256": "548d58b68d3ad2a348da124ed8c382a87ac1d1af975756d7e035d8fba0efb281"
+      }
+    ]
+  },
+  "render": {
+    "tool": "@knockabout/render",
+    "version": "0.1.0",
+    "style": "ink",
+    "projection": "2:1 dimetric",
+    "groundSquare": 32,
+    "turn": 0,
+    "outline": "outer"
+  }
+}

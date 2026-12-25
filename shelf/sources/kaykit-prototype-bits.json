@@ -1,0 +1,21 @@
+{
+  "id": "kaykit-prototype-bits",
+  "title": "KayKit Prototype Bits",
+  "author": {
+    "name": "Kay Lousberg",
+    "url": "https://kaylousberg.com/"
+  },
+  "sourceUrl": "https://github.com/KayKit-Game-Assets/KayKit-Prototype-Bits-1.0",
+  "licence": "CC0-1.0",
+  "evidence": {
+    "quote": "License: (Creative Commons Zero, CC0)",
+    "pageCapture": "",
+    "archiveLicence": "files/addons/kaykit_prototype_bits/Assets/LICENSE.txt",
+    "archiveSha256": "7ad05d0a47fbe88d2ccdb18a679e5ff2904f6a42140f08f4823e0f3555d80db7",
+    "checkedOn": "2026-12-24",
+    "checkedBy": "an AI agent working for Knockabout"
+  },
+  "authorship": "original",
+  "ai": "none-declared",
+  "status": "active"
+}

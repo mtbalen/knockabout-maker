@@ -1,0 +1,24 @@
+{
+  "name": "@knockabout/shelf-tools",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.ts",
+    "check": "node check.ts",
+    "holes": "node holes.ts"
+  },
+  "devDependencies": {
+    "@jsquash/webp": "1.5.0",
+    "@knockabout/format": "0.0.0",
+    "@knockabout/model": "0.0.0",
+    "@knockabout/soundmaker": "0.0.0",
+    "@resvg/resvg-wasm": "2.6.2",
+    "@types/node": "26.6.12",
+    "@types/pngjs": "6.0.5",
+    "pngjs": "7.0.0",
+    "stb-vorbis": "0.0.8",
+    "wasm-media-encoders": "0.7.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "title.mp3",
+  "name": "Theme 2",
+  "from": "medieval-fantasy/music/theme-2.ogg",
+  "fromSha256": "56db90d38df2ebc39cd42137d1daec5fd5ce442680d493e7cf3f1960c6dbe00a",
+  "sha256": "364c5966de996dc56e0b6f0efb77ea18d5d367aa7edf33c0b8e1cf306117f1c2",
+  "bytes": 1161109,
+  "loopStart": 0.25,
+  "loopEnd": 72.25,
+  "seconds": 72.5,
+  "change": "Made an MP3, wrapped so that it goes round smoothly. Mixed: [0]volume=1.6",
+  "source": {
+    "schema": 1,
+    "id": "superpowers",
+    "title": "Superpowers Asset Packs (2D, sound, music)",
+    "author": "Pixel-boy (Sparklin Labs)",
+    "url": "https://github.com/sparklinlabs/superpowers-asset-packs",
+    "licence": "CC0-1.0",
+    "evidence": {
+      "file": "LICENSE.txt",
+      "quote": "CC0 1.0 Universal",
+      "found_in_archive": true
+    },
+    "retrieved": "2026-12-24",
+    "method": "GitHub API tarball",
+    "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+    "archive_sha256": "3b2e8168dc031f8f1052773b84ae03af7320fd3766557784f76fe3ed773a335c",
+    "archive_bytes": 85950119
+  }
+}

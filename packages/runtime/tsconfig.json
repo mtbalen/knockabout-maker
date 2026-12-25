@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/runtime.tsbuildinfo"
+  },
+  "include": ["src/*.ts", "src/presenter/**/*.ts", "src/history/**/*.ts"],
+  "exclude": ["src/**/*.test.ts"],
+  "references": [{ "path": "../model" }, { "path": "src/view" }, { "path": "src/sim" }]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "firefly-asleep",
+  "look": {
+    "fps": 4,
+    "repeats": "loop",
+    "density": 3,
+    "anchor": {
+      "x": 8.5,
+      "y": 8.5
+    },
+    "shape": {
+      "kind": "none"
+    },
+    "solidHeight": 0,
+    "facings": [
+      {
+        "frames": [
+          {
+            "x": 0,
+            "y": 0,
+            "w": 51,
+            "h": 51
+          }
+        ]
+      }
+    ]
+  },
+  "image": {
+    "file": "firefly-asleep.png",
+    "sha256": "6ed74073ffe00a6ab7107d84a7374b47eab62b425e3d961583e22ebf7ab57ce3",
+    "width": 51,
+    "height": 51
+  },
+  "source": {
+    "author": "Knockabout contributors",
+    "licence": "CC0-1.0"
+  }
+}

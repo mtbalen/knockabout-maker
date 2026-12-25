@@ -1,0 +1,159 @@
+{
+  "flat, Looks at many speeds": {
+    "all": "a16ab04f18dd3f3f",
+    "hashes": [
+      "51f4c30c7b9f26a4",
+      "bed7841afce836d4",
+      "6ca49a77b97d5958",
+      "07487384a331392e",
+      "edfd81e75c5068a6",
+      "47822f6cd5c1cf81",
+      "520c6a1245f053df",
+      "3f9cc346091284e1",
+      "feea4cd436a94864",
+      "630bf51fa614876e",
+      "d3403ad05f191741",
+      "97dbc3fdbc67c2a1",
+      "8f6bca36e4b4032b",
+      "3b2edd652603fb57",
+      "2c9798959cf280f9"
+    ],
+    "finalHash": "2c9798959cf280f9"
+  },
+  "flat, zooming": {
+    "all": "964f3bebb42542f6",
+    "hashes": [
+      "2fa69a491586ec74",
+      "653cdcb6f7c97e2f",
+      "4734093be5e77896",
+      "e18b27a66ac32ee4",
+      "a674cd7f51cb0d28",
+      "18e763eca11a0f11",
+      "77f9668537c4b8d2",
+      "a3fdb772caa123f0",
+      "3a2afee52f9222d5",
+      "adbeee13bec7ebd7",
+      "e2a38605755bbde2",
+      "c195ced38dfa57e6",
+      "1127e28b714d6fa9",
+      "c86c2a43dbd34e1d",
+      "8f65b1d7355d105e"
+    ],
+    "finalHash": "8f65b1d7355d105e"
+  },
+  "isometric, zooming": {
+    "all": "279885c8d98f2727",
+    "hashes": [
+      "a33dc5bfb7ea89a3",
+      "c83981addeeb7c16",
+      "6d3d0756c9b6a301",
+      "ca114ec4e22e6c83",
+      "6ca5ee2b144f2433",
+      "f1b09c09eb15826b",
+      "797515480388bfbc",
+      "06e6adcbe87c8c7c",
+      "f86f7639cb11e04c",
+      "b622f1b04c2b4bac",
+      "439c87b9a1b02db6",
+      "237c32248969863d",
+      "eb56dd472fe60aa1",
+      "746d5c391a385b11",
+      "ad67a522644f3a6b"
+    ],
+    "finalHash": "ad67a522644f3a6b"
+  },
+  "flat, all kinds of rules": {
+    "all": "471173b17a230279",
+    "hashes": [
+      "d392e2b1381f38ad",
+      "cf63cdd1616210ea",
+      "cd9652521065f182",
+      "1485c5c6e0adcc2a",
+      "363f1647f9711041",
+      "cf8b0e7e50152710",
+      "ec392fa85c3c72ea",
+      "15e9a700ed22ac23",
+      "d8d0ba29b0607e1b",
+      "23f383dc949786c1",
+      "80dca000b3ad45c3",
+      "9c99435b71af127d",
+      "cd1bc78c61cccdd6",
+      "517b57322ec68b71",
+      "bd8d4cbb1fc9caca",
+      "766935a8dcab99d7",
+      "be8c59dadcaac78c",
+      "2df4f1c33742b6a9",
+      "db88c42f5132de7f",
+      "d546e91ce0e1876a",
+      "1c37f197c55f2460",
+      "8c0aa6f843531ce6",
+      "b89c99972077c2d6",
+      "19e2bc51804a3496",
+      "a2e361f750f7c74f"
+    ],
+    "finalHash": "a2e361f750f7c74f"
+  },
+  "isometric, all kinds of rules": {
+    "all": "231ddfb2302b9233",
+    "hashes": [
+      "76f93d87ec0e4dc2",
+      "d6c86ae3211219a7",
+      "961b773620ba9204",
+      "67db0c2cd3de47ea",
+      "6ba37186a11350b2",
+      "833adf5c021c5b04",
+      "768dbbc47e44fe9e",
+      "6d095e06e3919ba2",
+      "96b4c6ffcc51aa8e",
+      "31f01d5e8afe6309",
+      "8b0f8c27fe86ab77",
+      "784d9cb24b19c499",
+      "32b7070282a9bf75",
+      "9f47b795ce07404d",
+      "35c7b5cb3ffb225b",
+      "a29178e98020ba4b",
+      "05a0e1666f953a2b",
+      "b70f96aa46059560",
+      "9485b6e09d8f4852",
+      "a2e266e5f17b8f6b",
+      "fceb99cbf3cbaed9",
+      "2dfcfc46149d8ab9",
+      "201ef2116206021d",
+      "c1db02b129c1a954",
+      "63d9f43734fbf85c"
+    ],
+    "finalHash": "63d9f43734fbf85c"
+  },
+  "flat, somewhere": {
+    "all": "cf55c74e00bb1373",
+    "hashes": [
+      "64980edc36d3acc9",
+      "c7970bce1b3a1239",
+      "3802ef63594380d8",
+      "a826c41fa9bc9e80",
+      "e2738f9774e4c862",
+      "4f490c7c14051ec7",
+      "1c8581b0392df99e",
+      "a7138764f8230cb5",
+      "5da7a31315ba934d",
+      "fa4ba8d53688044d"
+    ],
+    "finalHash": "fa4ba8d53688044d"
+  },
+  "isometric, somewhere": {
+    "all": "4edf86948f75d78a",
+    "hashes": [
+      "cd45359e713e7574",
+      "3d53db3d1840ad15",
+      "d73ad6b6297a3330",
+      "898749b3b06b6520",
+      "af0f70409a0521a5",
+      "fb00e10c8c621d9f",
+      "256c0c4175552ae2",
+      "cfa4ae2197681d25",
+      "ae476812483404f9",
+      "1afdf587a5d71b5b"
+    ],
+    "finalHash": "1afdf587a5d71b5b"
+  }
+}

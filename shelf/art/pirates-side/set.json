@@ -1,0 +1,1384 @@
+{
+  "set": "pirates-side",
+  "title": "Pirates from the side",
+  "about": "A ship to walk on, an island, treasure and sea creatures",
+  "source": "knockabout-art",
+  "style": "rendered",
+  "view": "side",
+  "density": 4,
+  "items": [
+    {
+      "id": "cabin-kid",
+      "kind": "thing",
+      "name": "Cabin kid",
+      "description": "A barefoot child in a striped shirt and a hat that is much too large, with a telescope",
+      "words": "hero player pirate sailor boy girl child ship",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "cabin-kid.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "cabin-kid-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Jump",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "cabin-kid-jump.png",
+            "count": 3
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "cabin-kid-hurt.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Down",
+          "fps": 8,
+          "repeats": "once",
+          "frames": {
+            "strip": "cabin-kid-down.png",
+            "count": 3
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        27.5,
+        12.75,
+        16,
+        34
+      ],
+      "anchor": [
+        35.5,
+        46.75
+      ]
+    },
+    {
+      "id": "ships-cook",
+      "kind": "thing",
+      "name": "Ship's cook",
+      "description": "A stout cook with a white cap, a ladle and a wooden leg",
+      "words": "chef pirate sailor man person kitchen soup",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ships-cook.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "ships-cook-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "ships-cook-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        17.75,
+        12.5,
+        18,
+        46
+      ],
+      "anchor": [
+        26.75,
+        58.5
+      ]
+    },
+    {
+      "id": "sailor",
+      "kind": "thing",
+      "name": "Sailor",
+      "description": "A sailor in a striped shirt with a red scarf and a white cap",
+      "words": "navy ship person man woman seaman",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "sailor.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "sailor-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "sailor-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "platformWalker"
+      ],
+      "body": [
+        14.75,
+        8.25,
+        18,
+        46
+      ],
+      "anchor": [
+        23.75,
+        54.25
+      ]
+    },
+    {
+      "id": "barrel-bandit",
+      "kind": "thing",
+      "name": "Barrel bandit",
+      "description": "A robber hidden in a barrel, with feet, eyes and a wooden spoon",
+      "words": "pirate enemy thief monster funny keg",
+      "group": "People",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "barrel-bandit.png",
+            "count": 2
+          }
+        },
+        {
+          "name": "Walk",
+          "fps": 16,
+          "frames": {
+            "strip": "barrel-bandit-walk.png",
+            "count": 8
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "barrel-bandit-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 50
+          }
+        }
+      ],
+      "body": [
+        10.5,
+        22,
+        26,
+        38
+      ],
+      "anchor": [
+        23.5,
+        60
+      ]
+    },
+    {
+      "id": "ghost-pirate",
+      "kind": "thing",
+      "name": "Ghost pirate",
+      "description": "A pale blue ghost with a beard and a captain's hat",
+      "words": "spirit spook captain enemy scary monster",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "ghost-pirate.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "ghost-pirate-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        {
+          "type": "platformWalker",
+          "settings": {
+            "controlledBy": "patrol",
+            "topSpeed": 45
+          }
+        }
+      ],
+      "body": [
+        9,
+        14,
+        24,
+        43
+      ],
+      "anchor": [
+        21,
+        60
+      ]
+    },
+    {
+      "id": "puffer-fish",
+      "kind": "thing",
+      "name": "Puffer fish",
+      "description": "A round yellow fish that blows itself up and shows its spikes",
+      "words": "sea ocean blowfish spiky enemy swim",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "puffer-fish.png",
+            "count": 4
+          }
+        },
+        {
+          "name": "Attack",
+          "fps": 8,
+          "repeats": "backAndForth",
+          "frames": {
+            "strip": "puffer-fish-attack.png",
+            "count": 3
+          }
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "puffer-fish-hurt.png"
+          ]
+        }
+      ],
+      "traits": [
+        "pathFollower"
+      ],
+      "body": [
+        11.5,
+        9.25,
+        18,
+        26
+      ],
+      "anchor": [
+        20.5,
+        35.25
+      ]
+    },
+    {
+      "id": "swordfish",
+      "kind": "thing",
+      "name": "Swordfish",
+      "description": "A quick blue fish with a long sharp nose",
+      "words": "sea ocean swim enemy blue fast",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "swordfish.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "pathFollower"
+      ],
+      "body": [
+        11.5,
+        9.25,
+        34,
+        22.5
+      ],
+      "anchor": [
+        28.5,
+        33.25
+      ]
+    },
+    {
+      "id": "sea-serpent",
+      "kind": "thing",
+      "name": "Sea serpent",
+      "description": "A long green sea monster with three humps in the water",
+      "words": "dragon monster lake ocean snake enemy big",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 7,
+          "frames": {
+            "strip": "sea-serpent.png",
+            "count": 6
+          }
+        },
+        {
+          "name": "Hurt",
+          "fps": 8,
+          "frames": {
+            "strip": "sea-serpent-hurt.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": "none",
+      "traits": [
+        "pathFollower"
+      ],
+      "anchor": [
+        82.5,
+        56.5
+      ]
+    },
+    {
+      "id": "seahorse",
+      "kind": "thing",
+      "name": "Seahorse",
+      "description": "A small golden seahorse",
+      "words": "sea ocean swim fish cute friend",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "seahorse.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        13.5,
+        38
+      ]
+    },
+    {
+      "id": "starfish",
+      "kind": "thing",
+      "name": "Starfish",
+      "description": "An orange starfish with yellow dots",
+      "words": "sea beach star ocean collect",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "starfish.png"
+          ]
+        }
+      ],
+      "anchor": [
+        12,
+        23
+      ]
+    },
+    {
+      "id": "sea-urchin",
+      "kind": "thing",
+      "name": "Sea urchin",
+      "description": "A round purple sea creature full of spikes",
+      "words": "spiky danger hurt ouch ocean",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "sea-urchin.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        17.5,
+        23.5
+      ]
+    },
+    {
+      "id": "giant-clam",
+      "kind": "thing",
+      "name": "Giant clam",
+      "description": "A big pink shell; open, there is a pearl in it",
+      "words": "sea shell oyster pearl open close",
+      "group": "Creatures",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "giant-clam.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "giant-clam-open.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        24.5,
+        28.25
+      ]
+    },
+    {
+      "id": "pirate-ship",
+      "kind": "thing",
+      "name": "Pirate ship",
+      "description": "A great wooden ship with striped sails, a fish bone flag and a deck to walk on",
+      "words": "boat sail sea galleon vessel captain",
+      "group": "Vehicles",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "pirate-ship.png",
+            "count": 3
+          }
+        }
+      ],
+      "body": [
+        58,
+        161,
+        116.5,
+        10
+      ],
+      "traits": [
+        "oneWayLedge"
+      ],
+      "anchor": [
+        109.5,
+        201.25
+      ]
+    },
+    {
+      "id": "shipwreck",
+      "kind": "thing",
+      "name": "Shipwreck",
+      "description": "The broken front of a wooden ship with a torn sail",
+      "words": "wreck boat ruin sunk sea old",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "shipwreck.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        63.25,
+        94.5
+      ]
+    },
+    {
+      "id": "lighthouse",
+      "kind": "thing",
+      "name": "Lighthouse",
+      "description": "A tall red and white tower on a rock, with a light",
+      "words": "tower lamp sea coast harbour building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "lighthouse.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        36.75,
+        158
+      ]
+    },
+    {
+      "id": "beach-hut",
+      "kind": "thing",
+      "name": "Beach hut",
+      "description": "A wooden hut on posts with a thick straw roof",
+      "words": "house home island cabin shop building",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "beach-hut.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        52.75,
+        104.75
+      ]
+    },
+    {
+      "id": "jetty",
+      "kind": "thing",
+      "name": "Jetty",
+      "description": "A wooden landing stage on posts, to be laid side by side",
+      "words": "pier dock harbour wood bridge boat",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "jetty.png"
+          ]
+        }
+      ],
+      "body": [
+        3.25,
+        10.75,
+        96,
+        7.5
+      ],
+      "traits": [
+        "oneWayLedge"
+      ],
+      "anchor": [
+        51.25,
+        36
+      ]
+    },
+    {
+      "id": "smugglers-cave",
+      "kind": "thing",
+      "name": "Smugglers' cave",
+      "description": "A dark way into the rock with two eyes in it",
+      "words": "hole tunnel rock entrance secret door",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "smugglers-cave.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        63.25,
+        68.25
+      ]
+    },
+    {
+      "id": "palm-tree",
+      "kind": "thing",
+      "name": "Palm tree",
+      "description": "A tall palm tree with coconuts",
+      "words": "beach island tropical coconut leaves",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "palm-tree.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        33.25,
+        98.25
+      ]
+    },
+    {
+      "id": "leaning-palm",
+      "kind": "thing",
+      "name": "Leaning palm",
+      "description": "A palm tree that leans far to one side",
+      "words": "beach island tropical coconut bent tree",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "leaning-palm.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        11,
+        72.25
+      ]
+    },
+    {
+      "id": "sea-rocks",
+      "kind": "thing",
+      "name": "Sea rocks",
+      "description": "Sharp grey rocks with foam around them",
+      "words": "stone cliff danger ocean water",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "sea-rocks.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        41.5,
+        36.75
+      ]
+    },
+    {
+      "id": "coral",
+      "kind": "thing",
+      "name": "Coral",
+      "description": "A pink branch of coral with white dots",
+      "words": "reef sea ocean plant underwater",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "coral.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        21.25,
+        38
+      ]
+    },
+    {
+      "id": "seaweed",
+      "kind": "thing",
+      "name": "Seaweed",
+      "description": "Tall green leaves that sway under water",
+      "words": "kelp plant ocean sea underwater",
+      "group": "Nature",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "seaweed.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        22.25,
+        43.75
+      ]
+    },
+    {
+      "id": "ship-cannon",
+      "kind": "thing",
+      "name": "Cannon",
+      "description": "A blue iron cannon on wooden wheels that fires with a puff",
+      "words": "gun shoot fire bang pirate weapon",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ship-cannon.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "fps": 10,
+          "repeats": "once",
+          "frames": {
+            "strip": "ship-cannon-attack.png",
+            "count": 4
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        30.25,
+        37
+      ]
+    },
+    {
+      "id": "cannonball",
+      "kind": "thing",
+      "name": "Cannonball",
+      "description": "A round black iron ball",
+      "words": "shot bullet iron shoot roll",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cannonball.png"
+          ]
+        }
+      ],
+      "traits": [
+        "projectile"
+      ],
+      "anchor": [
+        9.25,
+        15.25
+      ]
+    },
+    {
+      "id": "cannonballs",
+      "kind": "thing",
+      "name": "Pile of cannonballs",
+      "description": "Four iron balls in a heap",
+      "words": "shot ammunition stack iron heap",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cannonballs.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        14.75,
+        23.75
+      ]
+    },
+    {
+      "id": "powder-keg",
+      "kind": "thing",
+      "name": "Powder keg",
+      "description": "A small red barrel with a burning fuse",
+      "words": "bomb explode barrel tnt danger fire",
+      "group": "Dangers",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "powder-keg.png",
+            "count": 2
+          }
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        15.5,
+        43.75
+      ]
+    },
+    {
+      "id": "water-splash",
+      "kind": "thing",
+      "name": "Water splash",
+      "description": "Water that leaps up where something falls in",
+      "words": "sea drop wave effect wet",
+      "group": "Shots and effects",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 10,
+          "repeats": "once",
+          "frames": {
+            "strip": "water-splash.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "traits": [
+        "fades"
+      ],
+      "anchor": [
+        23.5,
+        24.75
+      ]
+    },
+    {
+      "id": "ship-anchor",
+      "kind": "thing",
+      "name": "Anchor",
+      "description": "A dark iron anchor with a rope",
+      "words": "boat sea heavy harbour metal",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "ship-anchor.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        20.75,
+        48.25
+      ]
+    },
+    {
+      "id": "ships-wheel",
+      "kind": "thing",
+      "name": "Ship's wheel",
+      "description": "A wooden wheel with eight handles that turns",
+      "words": "steer helm captain drive turn",
+      "group": "Machines",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "ships-wheel.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        25.5,
+        52.75
+      ]
+    },
+    {
+      "id": "sea-chest",
+      "kind": "thing",
+      "name": "Sea chest",
+      "description": "A sailor's chest; open, it is full of gold and jewels",
+      "words": "treasure box gold loot open close pirate",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "sea-chest.png"
+          ]
+        },
+        {
+          "name": "Open",
+          "letsThrough": true,
+          "frames": [
+            "sea-chest-open.png"
+          ]
+        }
+      ],
+      "traits": [
+        "solid"
+      ],
+      "anchor": [
+        21,
+        41.25
+      ]
+    },
+    {
+      "id": "crows-nest",
+      "kind": "thing",
+      "name": "Crow's nest",
+      "description": "A tall mast with a basket on top and a rope ladder",
+      "words": "lookout climb ladder mast ship",
+      "group": "Buildings",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "crows-nest.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        20.75,
+        148.25
+      ]
+    },
+    {
+      "id": "pirate-flag",
+      "kind": "thing",
+      "name": "Pirate flag",
+      "description": "A dark flag with a white fish bone on it, waving",
+      "words": "banner black sign ship goal",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 7,
+          "frames": {
+            "strip": "pirate-flag.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        8,
+        76.5
+      ]
+    },
+    {
+      "id": "hammock",
+      "kind": "thing",
+      "name": "Hammock",
+      "description": "A striped hammock between two posts",
+      "words": "bed sleep rest beach nap",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "hammock.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        46.5,
+        46.5
+      ]
+    },
+    {
+      "id": "fishing-net",
+      "kind": "thing",
+      "name": "Fishing net",
+      "description": "A net hung up to dry, with floats and one fish",
+      "words": "catch fish harbour rope dry",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "fishing-net.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        33,
+        48
+      ]
+    },
+    {
+      "id": "buoy",
+      "kind": "thing",
+      "name": "Buoy",
+      "description": "A red and white float with a light, rocking in the water",
+      "words": "sea marker float lamp harbour",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "buoy.png",
+            "count": 4
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        21,
+        46.5
+      ]
+    },
+    {
+      "id": "brass-lantern",
+      "kind": "thing",
+      "name": "Brass lantern",
+      "description": "A golden ship's lamp",
+      "words": "light lamp ship glow fire",
+      "group": "Furniture",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 6,
+          "frames": {
+            "strip": "brass-lantern.png",
+            "count": 2
+          }
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        11,
+        30.5
+      ]
+    },
+    {
+      "id": "buried-treasure",
+      "kind": "thing",
+      "name": "X on the sand",
+      "description": "A red cross on a heap of sand, with a spade",
+      "words": "mark dig treasure secret spot shovel",
+      "group": "Buttons and signs",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "buried-treasure.png"
+          ]
+        }
+      ],
+      "body": "none",
+      "anchor": [
+        26.25,
+        43.75
+      ]
+    },
+    {
+      "id": "doubloon",
+      "kind": "thing",
+      "name": "Doubloon",
+      "description": "A big old gold coin with an anchor on it, turning",
+      "words": "money gold treasure collect points",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "fps": 8,
+          "frames": {
+            "strip": "doubloon.png",
+            "count": 4
+          }
+        }
+      ],
+      "anchor": [
+        11.5,
+        20
+      ]
+    },
+    {
+      "id": "pearl",
+      "kind": "thing",
+      "name": "Pearl",
+      "description": "A round white pearl",
+      "words": "jewel gem sea treasure collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "pearl.png"
+          ]
+        }
+      ],
+      "anchor": [
+        10,
+        16.75
+      ]
+    },
+    {
+      "id": "spyglass",
+      "kind": "thing",
+      "name": "Spyglass",
+      "description": "A golden telescope",
+      "words": "look see far telescope captain",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "spyglass.png"
+          ]
+        }
+      ],
+      "anchor": [
+        8.25,
+        13.5
+      ]
+    },
+    {
+      "id": "compass",
+      "kind": "thing",
+      "name": "Compass",
+      "description": "A golden compass with a red needle",
+      "words": "direction north way navigate find",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "compass.png"
+          ]
+        }
+      ],
+      "anchor": [
+        10.75,
+        24
+      ]
+    },
+    {
+      "id": "message-bottle",
+      "kind": "thing",
+      "name": "Message in a bottle",
+      "description": "A green bottle with a rolled letter in it",
+      "words": "letter sea secret note collect",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "message-bottle.png"
+          ]
+        }
+      ],
+      "anchor": [
+        11.5,
+        15.75
+      ]
+    },
+    {
+      "id": "coconut",
+      "kind": "thing",
+      "name": "Coconut",
+      "description": "A brown hairy coconut",
+      "words": "fruit food nut palm throw",
+      "group": "Food",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "coconut.png"
+          ]
+        }
+      ],
+      "anchor": [
+        10,
+        18.25
+      ]
+    },
+    {
+      "id": "cutlass",
+      "kind": "thing",
+      "name": "Cutlass",
+      "description": "A short curved sword with a golden handle",
+      "words": "sword blade pirate fight weapon",
+      "group": "Pick-ups",
+      "looks": [
+        {
+          "name": "Usual",
+          "frames": [
+            "cutlass.png"
+          ]
+        }
+      ],
+      "anchor": [
+        8.25,
+        18.75
+      ]
+    },
+    {
+      "id": "beach-ground",
+      "kind": "tiles",
+      "name": "Beach ground",
+      "description": "Yellow sand with stones and shells, and wooden ledges",
+      "words": "sand island platform desert shore",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "beach-ground.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "ship-planks",
+      "kind": "tiles",
+      "name": "Ship planks",
+      "description": "Brown planks of a ship with a round window, ledges and a dark wall behind",
+      "words": "wood boat platform wall floor deck",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "ship-planks.png",
+      "tiles": [
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "ledge",
+        "ledge",
+        "ledge",
+        "open",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full",
+        "full"
+      ],
+      "first": 4
+    },
+    {
+      "id": "sea-water",
+      "kind": "tiles",
+      "name": "Sea water",
+      "description": "Waves, deep water with bubbles, and the sandy bottom of the sea",
+      "words": "ocean wave swim lake blue underwater",
+      "group": "Tiles",
+      "tile": [
+        32,
+        32
+      ],
+      "columns": 8,
+      "file": "sea-water.png",
+      "tiles": [
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open",
+        "open"
+      ],
+      "first": 1
+    },
+    {
+      "id": "sunny-sea",
+      "kind": "backdrop",
+      "name": "Sunny sea",
+      "description": "A blue sea with islands, white clouds and a ship far away",
+      "words": "ocean sky beach summer background water",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#8fcbe6",
+      "layers": [
+        {
+          "file": "sunny-sea-1.png",
+          "follows": 0
+        },
+        {
+          "file": "sunny-sea-2.png",
+          "follows": 0.2
+        },
+        {
+          "file": "sunny-sea-3.png",
+          "follows": 0.5
+        }
+      ]
+    },
+    {
+      "id": "under-the-sea",
+      "kind": "backdrop",
+      "name": "Under the sea",
+      "description": "Blue water with rays of light and a dark reef",
+      "words": "ocean underwater deep background swim reef",
+      "group": "Backdrops",
+      "size": [
+        640,
+        360
+      ],
+      "colour": "#5599bb",
+      "layers": [
+        {
+          "file": "under-the-sea-1.png",
+          "follows": 0
+        },
+        {
+          "file": "under-the-sea-2.png",
+          "follows": 0.4
+        }
+      ]
+    }
+  ]
+}

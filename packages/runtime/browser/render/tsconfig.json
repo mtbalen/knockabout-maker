@@ -1,0 +1,17 @@
+{
+  "extends": "../../../../tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2024", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "rootDir": "../..",
+    "outDir": "../../dist/browser-render-types",
+    "tsBuildInfoFile": "../../dist/browser-render-types/browser.tsbuildinfo"
+  },
+  "include": ["**/*.ts"],
+  "references": [
+    { "path": "../../../model" },
+    { "path": "../../src/view" },
+    { "path": "../../src/sim" },
+    { "path": "../.." }
+  ]
+}
